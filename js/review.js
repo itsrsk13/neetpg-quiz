@@ -49,6 +49,18 @@
     '<a class="btn small" href="quiz.html?set=' + encodeURIComponent(a.setId) + '">Re-take this test</a>' +
     '</div></div>';
 
+  /* ---- section-wise breakdown ---- */
+  if (a.bySection) {
+    html += '<div class="section"><h3 class="page-title" style="font-size:17px">Section-wise breakdown</h3>';
+    html += '<table><thead><tr><th>Section</th><th>Correct</th><th>Wrong</th><th>Unattempted</th><th>Marks</th></tr></thead><tbody>';
+    Object.keys(a.bySection).forEach(function (s) {
+      var b = a.bySection[s];
+      html += '<tr><td><b>' + esc(s) + '</b></td><td>' + b.correct + '</td><td>' + b.wrong +
+              '</td><td>' + b.unattempted + '</td><td><b>' + b.marks + '</b></td></tr>';
+    });
+    html += '</tbody></table></div>';
+  }
+
   /* ---- subject-wise breakdown ---- */
   html += '<div class="section"><h3 class="page-title" style="font-size:17px">Subject-wise breakdown</h3>';
   html += '<table><thead><tr><th>Subject</th><th>Correct</th><th>Wrong</th><th>Unattempted</th><th>Marks</th></tr></thead><tbody>';
@@ -70,7 +82,9 @@
 
     html += '<div class="review-q">';
     html += '<div style="display:flex;justify-content:space-between;gap:10px;align-items:center">' +
-            '<span class="muted small">Q' + (i + 1) + ' &middot; ' + esc(ans.subject) + '</span>' +
+            '<span class="muted small">Q' + (i + 1) +
+            (ans.section ? ' &middot; Section ' + esc(ans.section) : '') +
+            ' &middot; ' + esc(ans.subject) + '</span>' +
             '<span class="tag ' + tagCls + '">' + tagTxt + '</span></div>';
     html += '<div class="qtext" style="font-size:15px;margin:8px 0">' + esc(ans.question) + '</div>';
 

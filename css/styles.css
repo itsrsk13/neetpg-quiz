@@ -78,8 +78,16 @@ a{color:var(--nb-blue2)}
 .badge.new{background:#fff3cd;color:#8a6d00}
 .test-card .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
 
+/* ---------- section bar ---------- */
+.sectionbar{display:flex;gap:8px;padding:10px 22px;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap;align-items:center}
+.sectab{padding:6px 16px;border-radius:8px;border:1px solid var(--line);font-weight:700;font-size:14px;background:#fff;color:#647587;display:flex;align-items:center;gap:6px}
+.sectab.current{background:var(--nb-blue);color:#fff;border-color:var(--nb-blue)}
+.sectab.done{background:#e6f5ec;color:var(--green);border-color:#bfe6cd}
+.sectab.done::after{content:"\2713"}
+.sectab.locked{opacity:.6}
+
 /* ---------- quiz layout ---------- */
-.quiz-shell{display:flex;min-height:calc(100vh - 56px)}
+.quiz-shell{display:flex;min-height:calc(100vh - 96px)}
 .quiz-main{flex:1;padding:18px 22px;overflow:auto}
 .quiz-side{width:280px;background:#fff;border-left:1px solid var(--line);padding:16px;display:flex;flex-direction:column}
 .qmeta{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:8px}

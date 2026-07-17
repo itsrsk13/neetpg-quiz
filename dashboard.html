@@ -17,9 +17,11 @@
   </div>
 
   <div class="container">
-    <h2 class="page-title">Your Test Sets</h2>
-    <p class="muted">Take them one at a time, at your own pace. Each set is a timed
-       36-question session that mirrors the real NEET PG 2026 pattern.</p>
+    <h2 class="page-title">Your Mock Exams</h2>
+    <p class="muted">Take them one at a time, at your own pace. Each exam is a full
+       NEET PG 2026-style test: <b>180 questions in 5 sections (A–E) of 36</b>, each
+       section time-bound at <b>36 minutes</b>. When a section's time ends it locks and
+       moves on — no going back, just like the real exam.</p>
 
     <div class="section" id="summaryBox">
       <div class="stat-row">
@@ -62,7 +64,8 @@
           card.innerHTML =
             '<div style="display:flex;justify-content:space-between;align-items:start;gap:8px">' +
               '<h3>' + set.title + '</h3>' + statusHtml + '</div>' +
-            '<div class="meta">' + set.count + ' questions &middot; ' + set.durationMinutes + ' min &middot; +4 / −1</div>' +
+            '<div class="meta">' + set.count + ' questions &middot; ' + (set.sections || 5) +
+              ' sections &times; ' + (set.sectionDurationMinutes || 36) + ' min &middot; +4 / −1</div>' +
             (count ? '<div class="meta small">Attempts: ' + count + '</div>' : '') +
             '<div class="row">' +
               '<a class="btn" href="quiz.html?set=' + encodeURIComponent(set.id) + '">' + btnLabel + '</a>' +

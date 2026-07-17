@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NEET PG 2026 — Test</title>
+<title>NEET PG 2026 — Exam</title>
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -12,6 +12,8 @@
     <div class="who"><span id="whoName"></span></div>
   </div>
 
+  <div id="sectionbar" class="sectionbar"></div>
+
   <div class="quiz-shell" id="shell">
     <div class="quiz-main">
       <div class="qmeta">
@@ -19,7 +21,10 @@
           <span class="qnum" id="qPos"></span>
           <span class="subject" id="qSubject"></span>
         </div>
-        <div class="timer" id="timer">--:--</div>
+        <div style="display:flex;align-items:center;gap:12px">
+          <span class="muted small" id="secLabel"></span>
+          <div class="timer" id="timer">--:--</div>
+        </div>
       </div>
       <div class="qtext" id="qText"></div>
       <div class="options" id="options"></div>
@@ -27,12 +32,12 @@
         <button class="btn ghost" id="clearBtn">Clear Response</button>
         <button class="btn purple" id="markBtn">Mark for Review &amp; Next</button>
         <button class="btn green" id="saveNextBtn">Save &amp; Next</button>
-        <button class="btn red" id="submitBtn" style="margin-left:auto">Submit Test</button>
+        <button class="btn red" id="submitBtn" style="margin-left:auto">Submit Section</button>
       </div>
     </div>
 
     <div class="quiz-side">
-      <div class="palette-title">Question Palette</div>
+      <div class="palette-title" id="paletteTitle">Question Palette</div>
       <div class="legend">
         <span><i class="dot answered"></i> Answered</span>
         <span><i class="dot notans"></i> Not answered</span>

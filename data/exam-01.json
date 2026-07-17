@@ -1,0 +1,2377 @@
+{
+  "id": "exam-01",
+  "title": "NEET PG 2026 — Full Mock Test 1",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A",
+      "questions": [
+        {
+          "id": "a1",
+          "subject": "Medicine",
+          "question": "A 55-year-old man with crushing retrosternal chest pain has ST-segment elevation in leads II, III, and aVF. Which coronary artery is most likely occluded?",
+          "options": [
+            "Left anterior descending artery",
+            "Left circumflex artery",
+            "Right coronary artery",
+            "Left main coronary artery"
+          ],
+          "answer": 2,
+          "explanation": "Inferior wall MI (II, III, aVF) is most often due to right coronary artery occlusion. LAD causes anterior (V1-V4) changes and LCx causes lateral changes."
+        },
+        {
+          "id": "a2",
+          "subject": "Medicine",
+          "question": "A 30-year-old woman has fatigue, cold intolerance, weight gain, and constipation. TSH is elevated with low free T4 and positive anti-TPO antibodies. Most likely diagnosis?",
+          "options": [
+            "Graves disease",
+            "Toxic multinodular goiter",
+            "Subacute (de Quervain) thyroiditis",
+            "Hashimoto thyroiditis"
+          ],
+          "answer": 3,
+          "explanation": "Hypothyroidism with anti-TPO antibodies indicates Hashimoto thyroiditis. Graves and toxic MNG cause hyperthyroidism; de Quervain causes painful transient thyrotoxicosis."
+        },
+        {
+          "id": "a3",
+          "subject": "Medicine",
+          "question": "The most common cause of chronic kidney disease worldwide is:",
+          "options": [
+            "Diabetic nephropathy",
+            "Chronic glomerulonephritis",
+            "Polycystic kidney disease",
+            "Chronic pyelonephritis"
+          ],
+          "answer": 0,
+          "explanation": "Diabetic nephropathy is the leading cause of CKD and ESRD globally, followed by hypertension. The other conditions contribute far fewer cases."
+        },
+        {
+          "id": "a4",
+          "subject": "Medicine",
+          "question": "A patient with megaloblastic anemia has glossitis and symmetric paresthesias with loss of vibration sense. Which deficiency best explains both hematologic and neurologic findings?",
+          "options": [
+            "Folate deficiency",
+            "Iron deficiency",
+            "Vitamin B12 deficiency",
+            "Vitamin B6 deficiency"
+          ],
+          "answer": 2,
+          "explanation": "Vitamin B12 deficiency causes megaloblastic anemia plus subacute combined degeneration (neurologic signs). Folate deficiency causes megaloblastic anemia without neurologic deficits."
+        },
+        {
+          "id": "a5",
+          "subject": "Medicine",
+          "question": "A 25-year-old presents with hemoptysis and acute glomerulonephritis. Serum shows anti-glomerular basement membrane antibodies. Diagnosis?",
+          "options": [
+            "Goodpasture syndrome",
+            "Granulomatosis with polyangiitis",
+            "IgA nephropathy",
+            "Post-streptococcal glomerulonephritis"
+          ],
+          "answer": 0,
+          "explanation": "Anti-GBM antibodies with pulmonary-renal syndrome define Goodpasture syndrome. GPA is ANCA-associated; IgA nephropathy and PSGN do not cause anti-GBM antibodies."
+        },
+        {
+          "id": "a6",
+          "subject": "Medicine",
+          "question": "The drug of choice for status epilepticus as first-line agent is:",
+          "options": [
+            "Phenytoin",
+            "Intravenous lorazepam",
+            "Valproate",
+            "Levetiracetam"
+          ],
+          "answer": 1,
+          "explanation": "IV lorazepam is the first-line benzodiazepine for terminating status epilepticus. Phenytoin, valproate, and levetiracetam are second-line agents given after benzodiazepines."
+        },
+        {
+          "id": "a7",
+          "subject": "Surgery",
+          "question": "A 40-year-old woman has episodic right upper quadrant pain after fatty meals. Ultrasound shows gallstones with a thickened gallbladder wall. Best definitive management for symptomatic cholelithiasis?",
+          "options": [
+            "Oral ursodeoxycholic acid",
+            "ERCP with stone extraction",
+            "Extracorporeal shock wave lithotripsy",
+            "Laparoscopic cholecystectomy"
+          ],
+          "answer": 3,
+          "explanation": "Laparoscopic cholecystectomy is the definitive treatment for symptomatic gallstones. Ursodeoxycholic acid and lithotripsy have high recurrence; ERCP treats bile duct (not gallbladder) stones."
+        },
+        {
+          "id": "a8",
+          "subject": "Surgery",
+          "question": "A young man presents with sudden severe testicular pain and a high-riding testis with absent cremasteric reflex. Most appropriate next step?",
+          "options": [
+            "Antibiotics and observation",
+            "Doppler ultrasound then discharge",
+            "Immediate surgical exploration",
+            "Scrotal support and analgesia"
+          ],
+          "answer": 2,
+          "explanation": "Testicular torsion is a surgical emergency; immediate exploration and detorsion within 6 hours saves the testis. Delay for imaging or conservative care risks irreversible ischemia."
+        },
+        {
+          "id": "a9",
+          "subject": "Surgery",
+          "question": "Migratory pain beginning periumbilically and localizing to the right iliac fossa with rebound tenderness at McBurney point suggests:",
+          "options": [
+            "Acute appendicitis",
+            "Acute cholecystitis",
+            "Ureteric colic",
+            "Diverticulitis"
+          ],
+          "answer": 0,
+          "explanation": "Periumbilical-to-RIF migratory pain with McBurney point tenderness is classic for acute appendicitis. Cholecystitis affects the RUQ; ureteric colic radiates loin to groin."
+        },
+        {
+          "id": "a10",
+          "subject": "Surgery",
+          "question": "The most common type of tracheoesophageal fistula in neonates is:",
+          "options": [
+            "Isolated esophageal atresia without fistula",
+            "H-type fistula without atresia",
+            "Esophageal atresia with proximal TEF",
+            "Esophageal atresia with distal TEF"
+          ],
+          "answer": 3,
+          "explanation": "Esophageal atresia with a distal tracheoesophageal fistula accounts for about 85% of cases. Isolated atresia, H-type, and proximal-fistula variants are far less common."
+        },
+        {
+          "id": "a11",
+          "subject": "Surgery",
+          "question": "A patient with a burn injury has erythema and painful blistering with intact sensation and blanching. This depth of burn is classified as:",
+          "options": [
+            "Superficial partial-thickness (second degree)",
+            "Superficial (first degree)",
+            "Full-thickness (third degree)",
+            "Fourth-degree burn"
+          ],
+          "answer": 0,
+          "explanation": "Painful blistering with blanching and preserved sensation is superficial partial-thickness. First-degree burns lack blisters; full-thickness burns are painless and non-blanching."
+        },
+        {
+          "id": "a12",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A pregnant woman at 34 weeks presents with painless vaginal bleeding. Ultrasound shows the placenta covering the internal cervical os. Diagnosis?",
+          "options": [
+            "Abruptio placentae",
+            "Placenta previa",
+            "Vasa previa",
+            "Uterine rupture"
+          ],
+          "answer": 1,
+          "explanation": "Painless third-trimester bleeding with the placenta over the os is placenta previa. Abruption causes painful bleeding with a tense uterus; vasa previa presents with fetal bleeding at membrane rupture."
+        },
+        {
+          "id": "a13",
+          "subject": "Obstetrics & Gynecology",
+          "question": "First-line drug for eclampsia to prevent and control seizures is:",
+          "options": [
+            "Diazepam",
+            "Phenytoin",
+            "Magnesium sulfate",
+            "Labetalol"
+          ],
+          "answer": 2,
+          "explanation": "Magnesium sulfate is the drug of choice for seizure control in eclampsia (Pritchard/Zuspan regimens). Labetalol controls blood pressure but not seizures; diazepam and phenytoin are inferior."
+        },
+        {
+          "id": "a14",
+          "subject": "Obstetrics & Gynecology",
+          "question": "The most common site of ectopic pregnancy is the:",
+          "options": [
+            "Ampulla of the fallopian tube",
+            "Isthmus of the fallopian tube",
+            "Ovary",
+            "Cervix"
+          ],
+          "answer": 0,
+          "explanation": "The ampulla is the most common ectopic site (~70%). The isthmus, ovary, and cervix are far less frequent locations."
+        },
+        {
+          "id": "a15",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A 28-year-old with oligomenorrhea, hirsutism, and polycystic ovaries on ultrasound wants to conceive. First-line ovulation induction agent is:",
+          "options": [
+            "Metformin",
+            "Human menopausal gonadotropin",
+            "Bromocriptine",
+            "Letrozole"
+          ],
+          "answer": 3,
+          "explanation": "Letrozole is now first-line for ovulation induction in PCOS, with higher live-birth rates than clomiphene. Metformin is adjunctive; gonadotropins are second-line; bromocriptine treats hyperprolactinemia."
+        },
+        {
+          "id": "a16",
+          "subject": "Pathology",
+          "question": "Reed-Sternberg cells are the diagnostic hallmark of:",
+          "options": [
+            "Burkitt lymphoma",
+            "Hodgkin lymphoma",
+            "Chronic lymphocytic leukemia",
+            "Multiple myeloma"
+          ],
+          "answer": 1,
+          "explanation": "Reed-Sternberg cells (owl-eye binucleate cells) are pathognomonic of Hodgkin lymphoma. Burkitt shows a starry-sky pattern; myeloma shows plasma cells; CLL shows smudge cells."
+        },
+        {
+          "id": "a17",
+          "subject": "Pathology",
+          "question": "The most common type of renal cell carcinoma is:",
+          "options": [
+            "Papillary carcinoma",
+            "Chromophobe carcinoma",
+            "Clear cell carcinoma",
+            "Collecting duct carcinoma"
+          ],
+          "answer": 2,
+          "explanation": "Clear cell (conventional) renal cell carcinoma accounts for ~70-80% of cases and is linked to VHL gene inactivation. Papillary, chromophobe, and collecting duct types are less common."
+        },
+        {
+          "id": "a18",
+          "subject": "Pathology",
+          "question": "Psammoma bodies are characteristically seen in all EXCEPT:",
+          "options": [
+            "Papillary thyroid carcinoma",
+            "Serous ovarian cystadenocarcinoma",
+            "Meningioma",
+            "Follicular thyroid carcinoma"
+          ],
+          "answer": 3,
+          "explanation": "Psammoma bodies (laminated calcifications) occur in papillary thyroid carcinoma, serous ovarian tumors, and meningiomas. Follicular thyroid carcinoma does not typically show them."
+        },
+        {
+          "id": "a19",
+          "subject": "Pharmacology",
+          "question": "Which antitubercular drug most commonly causes optic neuritis with loss of color vision?",
+          "options": [
+            "Isoniazid",
+            "Rifampicin",
+            "Ethambutol",
+            "Pyrazinamide"
+          ],
+          "answer": 2,
+          "explanation": "Ethambutol causes dose-dependent retrobulbar optic neuritis with red-green color loss. Isoniazid causes peripheral neuropathy; rifampicin causes orange secretions; pyrazinamide causes hyperuricemia."
+        },
+        {
+          "id": "a20",
+          "subject": "Pharmacology",
+          "question": "The specific antidote for acetaminophen (paracetamol) overdose is:",
+          "options": [
+            "N-acetylcysteine",
+            "Naloxone",
+            "Flumazenil",
+            "Deferoxamine"
+          ],
+          "answer": 0,
+          "explanation": "N-acetylcysteine replenishes glutathione and prevents hepatotoxicity in paracetamol overdose. Naloxone reverses opioids, flumazenil benzodiazepines, and deferoxamine iron."
+        },
+        {
+          "id": "a21",
+          "subject": "Pharmacology",
+          "question": "Which drug is a selective COX-2 inhibitor?",
+          "options": [
+            "Aspirin",
+            "Indomethacin",
+            "Celecoxib",
+            "Naproxen"
+          ],
+          "answer": 2,
+          "explanation": "Celecoxib is a selective COX-2 inhibitor with reduced GI toxicity. Aspirin, indomethacin, and naproxen are non-selective COX inhibitors."
+        },
+        {
+          "id": "a22",
+          "subject": "Microbiology",
+          "question": "A child has a grey pseudomembrane over the tonsils and pharynx with bull-neck lymphadenopathy. The causative organism is:",
+          "options": [
+            "Streptococcus pyogenes",
+            "Corynebacterium diphtheriae",
+            "Bordetella pertussis",
+            "Haemophilus influenzae"
+          ],
+          "answer": 1,
+          "explanation": "A grey adherent pseudomembrane with bull-neck appearance is classic diphtheria caused by Corynebacterium diphtheriae. The exotoxin also causes myocarditis and neuropathy."
+        },
+        {
+          "id": "a23",
+          "subject": "Microbiology",
+          "question": "The classic cause of \"rice-water stools\" with rapid dehydration is:",
+          "options": [
+            "Vibrio cholerae",
+            "Shigella dysenteriae",
+            "Entamoeba histolytica",
+            "Campylobacter jejuni"
+          ],
+          "answer": 0,
+          "explanation": "Vibrio cholerae causes profuse watery rice-water stools via cholera toxin activating adenylate cyclase. Shigella and Entamoeba cause bloody dysentery."
+        },
+        {
+          "id": "a24",
+          "subject": "Microbiology",
+          "question": "Which organism is the most common cause of community-acquired lobar pneumonia?",
+          "options": [
+            "Klebsiella pneumoniae",
+            "Mycoplasma pneumoniae",
+            "Legionella pneumophila",
+            "Streptococcus pneumoniae"
+          ],
+          "answer": 3,
+          "explanation": "Streptococcus pneumoniae is the leading cause of community-acquired lobar pneumonia. Klebsiella causes pneumonia in alcoholics; Mycoplasma causes atypical pneumonia."
+        },
+        {
+          "id": "a25",
+          "subject": "Community Medicine",
+          "question": "Which of the following is a measure of central tendency least affected by extreme values (outliers)?",
+          "options": [
+            "Mean",
+            "Median",
+            "Standard deviation",
+            "Range"
+          ],
+          "answer": 1,
+          "explanation": "The median is resistant to outliers because it is the middle value. The mean is pulled by extremes; standard deviation and range are measures of dispersion, not central tendency."
+        },
+        {
+          "id": "a26",
+          "subject": "Community Medicine",
+          "question": "The BCG vaccine is given at birth to protect primarily against severe forms of tuberculosis. It is which type of vaccine?",
+          "options": [
+            "Live attenuated vaccine",
+            "Killed (inactivated) vaccine",
+            "Toxoid",
+            "Subunit vaccine"
+          ],
+          "answer": 0,
+          "explanation": "BCG is a live attenuated vaccine derived from Mycobacterium bovis. Toxoids (tetanus/diphtheria) and killed/subunit vaccines are different categories."
+        },
+        {
+          "id": "a27",
+          "subject": "Community Medicine",
+          "question": "Which epidemiological study design is best suited to study a rare disease with a long latency?",
+          "options": [
+            "Cross-sectional study",
+            "Randomized controlled trial",
+            "Case-control study",
+            "Cohort study"
+          ],
+          "answer": 2,
+          "explanation": "A case-control study is efficient for rare diseases and yields odds ratios. Cohort studies are impractical for rare/long-latency diseases; RCTs and cross-sectional designs are unsuitable here."
+        },
+        {
+          "id": "a28",
+          "subject": "Anatomy",
+          "question": "Injury to which nerve results in wrist drop?",
+          "options": [
+            "Median nerve",
+            "Ulnar nerve",
+            "Radial nerve",
+            "Axillary nerve"
+          ],
+          "answer": 2,
+          "explanation": "The radial nerve supplies the forearm extensors; its injury (e.g., mid-humeral fracture) causes wrist drop. Median injury causes ape hand and ulnar injury causes claw hand."
+        },
+        {
+          "id": "a29",
+          "subject": "Anatomy",
+          "question": "The structure passing through the foramen ovale of the skull is the:",
+          "options": [
+            "Maxillary nerve (V2)",
+            "Mandibular nerve (V3)",
+            "Middle meningeal artery",
+            "Internal carotid artery"
+          ],
+          "answer": 1,
+          "explanation": "The mandibular nerve (V3) passes through the foramen ovale. V2 exits via foramen rotundum, the middle meningeal artery via foramen spinosum, and the ICA via the carotid canal."
+        },
+        {
+          "id": "a30",
+          "subject": "Physiology",
+          "question": "The hormone primarily responsible for increasing plasma calcium levels is:",
+          "options": [
+            "Calcitonin",
+            "Insulin",
+            "Aldosterone",
+            "Parathyroid hormone"
+          ],
+          "answer": 3,
+          "explanation": "Parathyroid hormone raises plasma calcium via bone resorption, renal reabsorption, and activation of vitamin D. Calcitonin lowers calcium; insulin and aldosterone are unrelated."
+        },
+        {
+          "id": "a31",
+          "subject": "Physiology",
+          "question": "Which lung volume cannot be measured by simple spirometry?",
+          "options": [
+            "Tidal volume",
+            "Inspiratory reserve volume",
+            "Residual volume",
+            "Expiratory reserve volume"
+          ],
+          "answer": 2,
+          "explanation": "Residual volume cannot be exhaled and requires helium dilution or body plethysmography. Tidal, inspiratory reserve, and expiratory reserve volumes are all measurable by spirometry."
+        },
+        {
+          "id": "a32",
+          "subject": "Biochemistry",
+          "question": "The rate-limiting enzyme of glycolysis is:",
+          "options": [
+            "Hexokinase",
+            "Phosphofructokinase-1",
+            "Pyruvate kinase",
+            "Aldolase"
+          ],
+          "answer": 1,
+          "explanation": "Phosphofructokinase-1 is the key rate-limiting, committed step of glycolysis, allosterically regulated by ATP and fructose-2,6-bisphosphate. Hexokinase and pyruvate kinase are also regulated but not rate-limiting."
+        },
+        {
+          "id": "a33",
+          "subject": "Pediatrics",
+          "question": "A neonate develops bilious vomiting on day 2 of life with an abdominal X-ray showing a \"double bubble\" sign. The most likely diagnosis is:",
+          "options": [
+            "Duodenal atresia",
+            "Hypertrophic pyloric stenosis",
+            "Hirschsprung disease",
+            "Necrotizing enterocolitis"
+          ],
+          "answer": 0,
+          "explanation": "The double-bubble sign with bilious vomiting indicates duodenal atresia, often associated with Down syndrome. Pyloric stenosis causes non-bilious vomiting at 3-6 weeks."
+        },
+        {
+          "id": "a34",
+          "subject": "Forensic Medicine",
+          "question": "In an adult, rigor mortis typically appears first in which muscle group?",
+          "options": [
+            "Muscles of the lower limbs",
+            "Involuntary muscles of the eyelids and jaw",
+            "Muscles of the trunk",
+            "Muscles of the upper limbs"
+          ],
+          "answer": 1,
+          "explanation": "Rigor mortis follows a cephalocaudal order, appearing first in the small involuntary muscles (eyelids, jaw) then progressing downward. It disappears in the same sequence."
+        },
+        {
+          "id": "a35",
+          "subject": "ENT",
+          "question": "A child has recurrent otitis media and a conductive hearing loss with a retracted, dull tympanic membrane and fluid behind it. Most likely diagnosis?",
+          "options": [
+            "Otitis media with effusion (glue ear)",
+            "Acute suppurative otitis media",
+            "Otosclerosis",
+            "Cholesteatoma"
+          ],
+          "answer": 0,
+          "explanation": "A retracted dull drum with middle-ear fluid and conductive loss in a child is otitis media with effusion (glue ear). Acute suppurative OM is painful/bulging; otosclerosis affects adults."
+        },
+        {
+          "id": "a36",
+          "subject": "Ophthalmology",
+          "question": "A patient presents with sudden painful red eye, a mid-dilated fixed pupil, halos around lights, and a rock-hard eyeball. Diagnosis?",
+          "options": [
+            "Acute anterior uveitis",
+            "Acute angle-closure glaucoma",
+            "Bacterial conjunctivitis",
+            "Central retinal artery occlusion"
+          ],
+          "answer": 1,
+          "explanation": "Painful red eye with a mid-dilated fixed pupil, halos, and high intraocular pressure indicates acute angle-closure glaucoma. Uveitis causes a small pupil; conjunctivitis is not painful; CRAO is painless."
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B",
+      "questions": [
+        {
+          "id": "b1",
+          "subject": "Medicine",
+          "question": "A 60-year-old smoker has a chronic productive cough and an FEV1/FVC ratio of 0.60 that is not fully reversible with bronchodilators. Diagnosis?",
+          "options": [
+            "Chronic obstructive pulmonary disease",
+            "Bronchial asthma",
+            "Bronchiectasis",
+            "Idiopathic pulmonary fibrosis"
+          ],
+          "answer": 0,
+          "explanation": "A post-bronchodilator FEV1/FVC below 0.70 that is not fully reversible in a smoker defines COPD. Asthma is reversible; IPF is a restrictive pattern with a normal/high ratio."
+        },
+        {
+          "id": "b2",
+          "subject": "Medicine",
+          "question": "A patient with type 2 diabetes needs an oral agent that reduces cardiovascular events and promotes weight loss. Which class is preferred?",
+          "options": [
+            "Sulfonylureas",
+            "Thiazolidinediones",
+            "SGLT2 inhibitors",
+            "Meglitinides"
+          ],
+          "answer": 2,
+          "explanation": "SGLT2 inhibitors reduce cardiovascular and heart-failure outcomes and cause weight loss. Sulfonylureas and thiazolidinediones cause weight gain; meglitinides lack cardiovascular benefit."
+        },
+        {
+          "id": "b3",
+          "subject": "Medicine",
+          "question": "A young woman has a malar rash, arthritis, and positive anti-dsDNA antibodies. The most specific autoantibody for this condition is:",
+          "options": [
+            "Antinuclear antibody (ANA)",
+            "Anti-dsDNA / anti-Smith",
+            "Rheumatoid factor",
+            "Anti-centromere antibody"
+          ],
+          "answer": 1,
+          "explanation": "Anti-dsDNA and anti-Smith antibodies are highly specific for SLE. ANA is sensitive but not specific; RF and anti-centromere point to RA and limited scleroderma respectively."
+        },
+        {
+          "id": "b4",
+          "subject": "Medicine",
+          "question": "A patient presents with a resting tremor, bradykinesia, cogwheel rigidity, and a shuffling gait. First-line drug for symptomatic Parkinson disease is:",
+          "options": [
+            "Levodopa-carbidopa",
+            "Amantadine",
+            "Selegiline",
+            "Trihexyphenidyl"
+          ],
+          "answer": 0,
+          "explanation": "Levodopa combined with carbidopa is the most effective symptomatic therapy for Parkinson disease. Amantadine, selegiline, and anticholinergics are adjuncts with more limited efficacy."
+        },
+        {
+          "id": "b5",
+          "subject": "Medicine",
+          "question": "A 45-year-old man with a long history of alcohol use presents with epigastric pain radiating to the back, and serum lipase is markedly elevated. Diagnosis?",
+          "options": [
+            "Perforated peptic ulcer",
+            "Acute cholecystitis",
+            "Mesenteric ischemia",
+            "Acute pancreatitis"
+          ],
+          "answer": 3,
+          "explanation": "Epigastric pain radiating to the back with markedly raised lipase in an alcoholic indicates acute pancreatitis. Lipase is more specific than amylase; the other conditions do not typically elevate lipase."
+        },
+        {
+          "id": "b6",
+          "subject": "Medicine",
+          "question": "The earliest sign of diabetic nephropathy detectable in urine is:",
+          "options": [
+            "Gross proteinuria",
+            "Microalbuminuria",
+            "Hematuria",
+            "Glycosuria"
+          ],
+          "answer": 1,
+          "explanation": "Microalbuminuria (30-300 mg/day) is the earliest marker of diabetic nephropathy. Overt proteinuria appears later; hematuria and glycosuria are not early nephropathy markers."
+        },
+        {
+          "id": "b7",
+          "subject": "Surgery",
+          "question": "The most common site of a peptic ulcer perforation is the:",
+          "options": [
+            "Anterior wall of the first part of the duodenum",
+            "Posterior wall of the stomach",
+            "Second part of the duodenum",
+            "Gastric fundus"
+          ],
+          "answer": 0,
+          "explanation": "Perforation most commonly occurs in the anterior wall of the first part of the duodenum. Posterior duodenal ulcers tend to bleed (gastroduodenal artery) rather than perforate."
+        },
+        {
+          "id": "b8",
+          "subject": "Surgery",
+          "question": "A 65-year-old man has painless progressive obstructive jaundice with a palpable, non-tender gallbladder. Courvoisier's law suggests:",
+          "options": [
+            "Gallstone obstruction of the cystic duct",
+            "Acute cholecystitis",
+            "Hepatocellular carcinoma",
+            "Carcinoma of the head of the pancreas"
+          ],
+          "answer": 3,
+          "explanation": "A palpable non-tender gallbladder with painless jaundice (Courvoisier's law) suggests malignant distal biliary obstruction, most often pancreatic head carcinoma. Stones usually cause a fibrotic, non-distensible gallbladder."
+        },
+        {
+          "id": "b9",
+          "subject": "Surgery",
+          "question": "The most common type of hernia in both men and women is the:",
+          "options": [
+            "Femoral hernia",
+            "Indirect inguinal hernia",
+            "Umbilical hernia",
+            "Incisional hernia"
+          ],
+          "answer": 1,
+          "explanation": "The indirect inguinal hernia is the most common hernia overall in both sexes. Femoral hernias are commoner in women but overall less frequent than inguinal hernias."
+        },
+        {
+          "id": "b10",
+          "subject": "Surgery",
+          "question": "Which classification is used to assess the depth/severity of hemorrhage in trauma based on blood loss and vital signs?",
+          "options": [
+            "Glasgow Coma Scale",
+            "APACHE II score",
+            "ATLS hemorrhagic shock classes I-IV",
+            "Ranson criteria"
+          ],
+          "answer": 2,
+          "explanation": "The ATLS classification (Classes I-IV) grades hemorrhagic shock by percentage blood loss and physiologic parameters. GCS assesses consciousness; Ranson grades pancreatitis; APACHE II grades ICU severity."
+        },
+        {
+          "id": "b11",
+          "subject": "Surgery",
+          "question": "A patient with acute limb ischemia presents with the '6 Ps.' Which finding indicates the most advanced, potentially irreversible stage?",
+          "options": [
+            "Pallor",
+            "Pulselessness",
+            "Paralysis and paraesthesia",
+            "Pain"
+          ],
+          "answer": 2,
+          "explanation": "Paralysis and paraesthesia indicate advanced neurological injury and impending irreversible ischemia requiring urgent revascularization. Pain, pallor, and pulselessness are earlier signs."
+        },
+        {
+          "id": "b12",
+          "subject": "Obstetrics & Gynecology",
+          "question": "The most common cause of primary postpartum hemorrhage is:",
+          "options": [
+            "Retained placenta",
+            "Uterine atony",
+            "Genital tract trauma",
+            "Coagulopathy"
+          ],
+          "answer": 1,
+          "explanation": "Uterine atony accounts for ~80% of primary PPH; management begins with uterotonics like oxytocin. Retained tissue, trauma, and coagulopathy (the other 'T's) are less common causes."
+        },
+        {
+          "id": "b13",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A woman at 12 weeks has a uterus larger than dates, markedly elevated beta-hCG, and a 'snowstorm' appearance on ultrasound with no fetus. Diagnosis?",
+          "options": [
+            "Complete hydatidiform mole",
+            "Threatened abortion",
+            "Twin pregnancy",
+            "Missed abortion"
+          ],
+          "answer": 0,
+          "explanation": "A snowstorm/bunch-of-grapes ultrasound with very high beta-hCG and no fetus indicates a complete hydatidiform mole. The absence of fetal parts distinguishes it from twin or missed abortion."
+        },
+        {
+          "id": "b14",
+          "subject": "Obstetrics & Gynecology",
+          "question": "Which contraceptive method is contraindicated in a woman with active breast cancer?",
+          "options": [
+            "Copper intrauterine device",
+            "Barrier method (condom)",
+            "Tubal ligation",
+            "Combined oral contraceptive pills"
+          ],
+          "answer": 3,
+          "explanation": "Combined (and progestin) hormonal contraceptives are contraindicated in current breast cancer (WHO category 4). Copper IUD, barrier methods, and sterilization are hormone-free and acceptable."
+        },
+        {
+          "id": "b15",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A postmenopausal woman presents with new-onset vaginal bleeding. The most important investigation to exclude malignancy is:",
+          "options": [
+            "Pap smear",
+            "Serum CA-125",
+            "Endometrial biopsy",
+            "Colposcopy"
+          ],
+          "answer": 2,
+          "explanation": "Postmenopausal bleeding requires endometrial sampling to exclude endometrial carcinoma. Pap smear screens for cervical disease; CA-125 and colposcopy do not evaluate the endometrium directly."
+        },
+        {
+          "id": "b16",
+          "subject": "Pathology",
+          "question": "The tumor marker alpha-fetoprotein (AFP) is most characteristically elevated in:",
+          "options": [
+            "Colorectal carcinoma",
+            "Hepatocellular carcinoma",
+            "Prostate carcinoma",
+            "Medullary thyroid carcinoma"
+          ],
+          "answer": 1,
+          "explanation": "AFP is elevated in hepatocellular carcinoma and yolk-sac tumors. CEA marks colorectal cancer, PSA prostate cancer, and calcitonin medullary thyroid carcinoma."
+        },
+        {
+          "id": "b17",
+          "subject": "Pathology",
+          "question": "Auer rods in the cytoplasm of blast cells are characteristic of:",
+          "options": [
+            "Acute lymphoblastic leukemia",
+            "Chronic myeloid leukemia",
+            "Hairy cell leukemia",
+            "Acute myeloid leukemia"
+          ],
+          "answer": 3,
+          "explanation": "Auer rods (needle-shaped azurophilic inclusions) are seen in acute myeloid leukemia, especially APML. ALL blasts lack Auer rods; CML shows a spectrum of myeloid cells."
+        },
+        {
+          "id": "b18",
+          "subject": "Pathology",
+          "question": "Which cellular adaptation describes a reversible replacement of one differentiated cell type by another, as in Barrett esophagus?",
+          "options": [
+            "Hyperplasia",
+            "Metaplasia",
+            "Dysplasia",
+            "Anaplasia"
+          ],
+          "answer": 1,
+          "explanation": "Metaplasia is the reversible change of one mature cell type to another (squamous to columnar in Barrett esophagus). Dysplasia is disordered growth and anaplasia denotes malignancy."
+        },
+        {
+          "id": "b19",
+          "subject": "Pharmacology",
+          "question": "Which drug is a direct oral anticoagulant that acts as a factor Xa inhibitor?",
+          "options": [
+            "Rivaroxaban",
+            "Warfarin",
+            "Heparin",
+            "Dabigatran"
+          ],
+          "answer": 0,
+          "explanation": "Rivaroxaban directly inhibits factor Xa. Warfarin inhibits vitamin K-dependent factor synthesis, heparin activates antithrombin, and dabigatran is a direct thrombin (IIa) inhibitor."
+        },
+        {
+          "id": "b20",
+          "subject": "Pharmacology",
+          "question": "A patient on an antihypertensive develops a persistent dry cough. Which drug class is most likely responsible?",
+          "options": [
+            "Calcium channel blockers",
+            "Thiazide diuretics",
+            "ACE inhibitors",
+            "Beta blockers"
+          ],
+          "answer": 2,
+          "explanation": "ACE inhibitors cause a dry cough via bradykinin accumulation; switching to an ARB avoids it. Calcium channel blockers, thiazides, and beta blockers do not typically cause cough."
+        },
+        {
+          "id": "b21",
+          "subject": "Pharmacology",
+          "question": "Which aminoglycoside adverse effect is dose-related and potentially irreversible?",
+          "options": [
+            "Hepatotoxicity",
+            "Bone marrow suppression",
+            "Pulmonary fibrosis",
+            "Ototoxicity and nephrotoxicity"
+          ],
+          "answer": 3,
+          "explanation": "Aminoglycosides (e.g., gentamicin) cause dose-dependent ototoxicity and nephrotoxicity. They are not classically associated with hepatotoxicity, marrow suppression, or pulmonary fibrosis."
+        },
+        {
+          "id": "b22",
+          "subject": "Microbiology",
+          "question": "A gram-negative diplococcus grown on Thayer-Martin medium from a urethral discharge is most likely:",
+          "options": [
+            "Neisseria gonorrhoeae",
+            "Streptococcus pneumoniae",
+            "Haemophilus ducreyi",
+            "Chlamydia trachomatis"
+          ],
+          "answer": 0,
+          "explanation": "Gram-negative diplococci on Thayer-Martin medium from urethral discharge indicate Neisseria gonorrhoeae. Chlamydia is an obligate intracellular organism not seen on Gram stain or this medium."
+        },
+        {
+          "id": "b23",
+          "subject": "Microbiology",
+          "question": "Negri bodies found in neurons (hippocampus/Purkinje cells) are diagnostic of infection with:",
+          "options": [
+            "Herpes simplex virus",
+            "Rabies virus",
+            "Poliovirus",
+            "Japanese encephalitis virus"
+          ],
+          "answer": 1,
+          "explanation": "Negri bodies are eosinophilic cytoplasmic inclusions pathognomonic of rabies. HSV encephalitis shows Cowdry A inclusions and temporal-lobe involvement."
+        },
+        {
+          "id": "b24",
+          "subject": "Microbiology",
+          "question": "Which organism is the most common cause of urinary tract infection in young, otherwise healthy women?",
+          "options": [
+            "Staphylococcus saprophyticus",
+            "Proteus mirabilis",
+            "Escherichia coli",
+            "Klebsiella pneumoniae"
+          ],
+          "answer": 2,
+          "explanation": "Escherichia coli causes the majority (~80%) of uncomplicated UTIs. Staphylococcus saprophyticus is the second most common in young women; Proteus and Klebsiella are less frequent."
+        },
+        {
+          "id": "b25",
+          "subject": "Community Medicine",
+          "question": "The infant mortality rate is defined as deaths under 1 year of age per:",
+          "options": [
+            "1000 mid-year population",
+            "100000 population",
+            "1000 women of reproductive age",
+            "1000 live births in the same year"
+          ],
+          "answer": 3,
+          "explanation": "IMR is the number of deaths of infants under one year per 1000 live births in a given year. It is a sensitive indicator of the overall health status of a community."
+        },
+        {
+          "id": "b26",
+          "subject": "Community Medicine",
+          "question": "In screening test evaluation, the proportion of truly diseased persons correctly identified as positive is the:",
+          "options": [
+            "Specificity",
+            "Sensitivity",
+            "Positive predictive value",
+            "Negative predictive value"
+          ],
+          "answer": 1,
+          "explanation": "Sensitivity is the ability to correctly identify those with disease (true positive rate). Specificity identifies those without disease; predictive values depend on prevalence."
+        },
+        {
+          "id": "b27",
+          "subject": "Community Medicine",
+          "question": "Chlorination of drinking water primarily achieves:",
+          "options": [
+            "Disinfection (killing pathogenic organisms)",
+            "Removal of turbidity",
+            "Removal of hardness",
+            "Removal of fluoride"
+          ],
+          "answer": 0,
+          "explanation": "Chlorination disinfects water by killing pathogenic microorganisms; a free residual chlorine of 0.5 mg/L after 1 hour contact is recommended. It does not remove turbidity, hardness, or fluoride."
+        },
+        {
+          "id": "b28",
+          "subject": "Anatomy",
+          "question": "The recurrent laryngeal nerve, at risk during thyroid surgery, supplies all intrinsic laryngeal muscles EXCEPT the:",
+          "options": [
+            "Posterior cricoarytenoid",
+            "Lateral cricoarytenoid",
+            "Cricothyroid",
+            "Thyroarytenoid"
+          ],
+          "answer": 2,
+          "explanation": "The cricothyroid is supplied by the external laryngeal nerve, not the recurrent laryngeal nerve. All other intrinsic laryngeal muscles are supplied by the recurrent laryngeal nerve."
+        },
+        {
+          "id": "b29",
+          "subject": "Anatomy",
+          "question": "Which structure forms the posterior boundary of the epiploic foramen (of Winslow)?",
+          "options": [
+            "Inferior vena cava (with caudate lobe above)",
+            "Free edge of the lesser omentum",
+            "First part of the duodenum",
+            "Quadrate lobe of the liver"
+          ],
+          "answer": 0,
+          "explanation": "The inferior vena cava (with the caudate lobe superiorly) lies posterior to the epiploic foramen. The lesser omentum with the portal triad forms its anterior boundary."
+        },
+        {
+          "id": "b30",
+          "subject": "Physiology",
+          "question": "The oxygen-hemoglobin dissociation curve shifts to the RIGHT (reduced affinity) with:",
+          "options": [
+            "Decreased temperature",
+            "Increased pH (alkalosis)",
+            "Fetal hemoglobin",
+            "Increased 2,3-BPG and increased CO2"
+          ],
+          "answer": 3,
+          "explanation": "Increased 2,3-BPG, CO2, temperature, and H+ shift the curve rightward, favoring oxygen unloading to tissues. Alkalosis, low temperature, and fetal Hb shift it leftward."
+        },
+        {
+          "id": "b31",
+          "subject": "Physiology",
+          "question": "The primary pacemaker of the heart with the highest intrinsic rate of automaticity is the:",
+          "options": [
+            "Atrioventricular node",
+            "Sinoatrial node",
+            "Bundle of His",
+            "Purkinje fibers"
+          ],
+          "answer": 1,
+          "explanation": "The sinoatrial node has the fastest intrinsic rate (~60-100/min) and sets the heart rhythm. The AV node, His bundle, and Purkinje fibers have slower backup rates."
+        },
+        {
+          "id": "b32",
+          "subject": "Biochemistry",
+          "question": "A deficiency of glucose-6-phosphate dehydrogenase predisposes red cells to hemolysis because of impaired production of:",
+          "options": [
+            "ATP",
+            "NADH",
+            "NADPH (and reduced glutathione)",
+            "2,3-BPG"
+          ],
+          "answer": 2,
+          "explanation": "G6PD generates NADPH in the pentose phosphate pathway, needed to regenerate reduced glutathione and protect RBCs from oxidative stress. Its deficiency causes oxidant-induced hemolysis."
+        },
+        {
+          "id": "b33",
+          "subject": "Pediatrics",
+          "question": "A 6-month-old exclusively breastfed infant should be started on complementary feeding at what age, per WHO/IYCF guidelines?",
+          "options": [
+            "6 months",
+            "4 months",
+            "9 months",
+            "12 months"
+          ],
+          "answer": 0,
+          "explanation": "WHO recommends exclusive breastfeeding for the first 6 months, with complementary feeding introduced at 6 months while continuing breastfeeding. Earlier introduction increases infection risk."
+        },
+        {
+          "id": "b34",
+          "subject": "Forensic Medicine",
+          "question": "A gunshot entry wound with a surrounding zone of blackening and tattooing (stippling) that cannot be wiped off indicates firing from:",
+          "options": [
+            "Contact range",
+            "Close (intermediate) range",
+            "Distant range",
+            "A shotgun only"
+          ],
+          "answer": 1,
+          "explanation": "Tattooing/stippling from unburnt powder embedding in skin indicates close/intermediate range fire. Contact wounds show muzzle imprint and cavitation; distant wounds lack powder deposition."
+        },
+        {
+          "id": "b35",
+          "subject": "ENT",
+          "question": "A patient has recurrent brief episodes of vertigo triggered by head position changes, with a positive Dix-Hallpike test and no hearing loss. Diagnosis?",
+          "options": [
+            "Meniere disease",
+            "Vestibular neuritis",
+            "Acoustic neuroma",
+            "Benign paroxysmal positional vertigo"
+          ],
+          "answer": 3,
+          "explanation": "Brief positional vertigo with a positive Dix-Hallpike test and normal hearing is BPPV, treated with the Epley maneuver. Meniere disease causes hearing loss and tinnitus; vestibular neuritis causes prolonged vertigo."
+        },
+        {
+          "id": "b36",
+          "subject": "Ophthalmology",
+          "question": "A diabetic patient develops sudden painless loss of vision; fundus shows scattered dot-blot hemorrhages and neovascularization. Diagnosis?",
+          "options": [
+            "Proliferative diabetic retinopathy",
+            "Central retinal artery occlusion",
+            "Open-angle glaucoma",
+            "Age-related macular degeneration"
+          ],
+          "answer": 0,
+          "explanation": "Neovascularization with hemorrhages in a diabetic indicates proliferative diabetic retinopathy, treated with panretinal photocoagulation. CRAO shows a cherry-red spot; ARMD affects the macula in the elderly."
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C",
+      "questions": [
+        {
+          "id": "c1",
+          "subject": "Medicine",
+          "question": "A 58-year-old man presents with crushing central chest pain for 40 minutes. ECG shows ST elevation in leads II, III, and aVF. Which additional lead should be recorded to assess right ventricular involvement?",
+          "options": [
+            "V4R",
+            "V7",
+            "aVL",
+            "V1 only"
+          ],
+          "answer": 0,
+          "explanation": "Inferior wall MI (II, III, aVF) warrants right-sided leads; V4R best detects RV infarction. V7 assesses posterior wall, aVL is a high-lateral lead, and V1 alone is insufficient."
+        },
+        {
+          "id": "c2",
+          "subject": "Medicine",
+          "question": "A 30-year-old woman has weight loss, palpitations, and a diffuse goitre with a bruit. TSH is suppressed and there is bilateral proptosis. What is the most specific antibody?",
+          "options": [
+            "Anti-thyroglobulin",
+            "Anti-TPO",
+            "TSH receptor antibody (TRAb)",
+            "Anti-Na/I symporter"
+          ],
+          "answer": 2,
+          "explanation": "Graves' disease is caused by stimulating TSH receptor antibodies (TRAb), which are most specific. Anti-TPO and anti-thyroglobulin are more typical of Hashimoto's and are nonspecific."
+        },
+        {
+          "id": "c3",
+          "subject": "Medicine",
+          "question": "A diabetic presents with Kussmaul breathing, blood glucose 480 mg/dL, pH 7.1, and positive urine ketones. After fluids, what is the immediate priority before starting insulin infusion?",
+          "options": [
+            "Give sodium bicarbonate",
+            "Correct serum potassium if <3.3 mEq/L",
+            "Start broad-spectrum antibiotics",
+            "Administer glucagon"
+          ],
+          "answer": 1,
+          "explanation": "In DKA, insulin drives K+ intracellularly; if K+ <3.3 mEq/L, insulin can cause fatal hypokalaemia, so potassium is replaced first. Bicarbonate is reserved for pH <6.9, and glucagon would worsen hyperglycaemia."
+        },
+        {
+          "id": "c4",
+          "subject": "Medicine",
+          "question": "A 65-year-old presents with acute severe dyspnoea, pink frothy sputum, and bilateral crepitations. BP is 190/110 mmHg. Which drug provides the fastest symptomatic relief in acute cardiogenic pulmonary oedema?",
+          "options": [
+            "Oral metoprolol",
+            "Oral digoxin",
+            "IV amiodarone",
+            "IV nitroglycerin"
+          ],
+          "answer": 3,
+          "explanation": "IV nitroglycerin rapidly reduces preload/afterload in flash pulmonary oedema with hypertension. Beta-blockers and digoxin do not relieve acute congestion quickly, and amiodarone is for arrhythmias."
+        },
+        {
+          "id": "c5",
+          "subject": "Medicine",
+          "question": "A 25-year-old man has recurrent episodes of haemoptysis and haematuria. Renal biopsy shows linear IgG deposition along the glomerular basement membrane. What is the target antigen?",
+          "options": [
+            "PLA2R",
+            "DNA topoisomerase",
+            "Alpha-3 chain of type IV collagen",
+            "Phospholipid"
+          ],
+          "answer": 2,
+          "explanation": "Goodpasture (anti-GBM) disease targets the alpha-3 chain of type IV collagen, giving linear IgG deposition. PLA2R is the target in membranous nephropathy."
+        },
+        {
+          "id": "c6",
+          "subject": "Medicine",
+          "question": "A 40-year-old alcoholic presents with confusion, ophthalmoplegia, and ataxia. Which is the immediate management?",
+          "options": [
+            "IV thiamine before glucose",
+            "IV glucose then thiamine",
+            "Oral folic acid",
+            "IV magnesium only"
+          ],
+          "answer": 0,
+          "explanation": "Wernicke encephalopathy requires thiamine before glucose, since a glucose load can precipitate or worsen the deficiency. Folate and magnesium alone do not treat the acute triad."
+        },
+        {
+          "id": "c7",
+          "subject": "Surgery",
+          "question": "A 55-year-old man with painless progressive obstructive jaundice has a palpable, non-tender gallbladder. Which law explains this finding?",
+          "options": [
+            "Charcot's triad",
+            "Reynolds pentad",
+            "Saint's triad",
+            "Courvoisier's law"
+          ],
+          "answer": 3,
+          "explanation": "Courvoisier's law: a palpable non-tender gallbladder with jaundice suggests a cause other than stones (e.g., periampullary/pancreatic head carcinoma). Charcot's triad and Reynolds pentad describe cholangitis."
+        },
+        {
+          "id": "c8",
+          "subject": "Surgery",
+          "question": "A 22-year-old presents with 6 hours of periumbilical pain now localized to the right iliac fossa with McBurney point tenderness. What is the best initial imaging in an adult male?",
+          "options": [
+            "Plain abdominal X-ray",
+            "Ultrasound / CT abdomen",
+            "MRI abdomen",
+            "Barium enema"
+          ],
+          "answer": 1,
+          "explanation": "Acute appendicitis is best confirmed with ultrasound or CT; CT is highly sensitive in adults. Plain films and barium studies have poor yield, and MRI is reserved for pregnancy."
+        },
+        {
+          "id": "c9",
+          "subject": "Surgery",
+          "question": "A 60-year-old smoker has a 6.0 cm infrarenal abdominal aortic aneurysm found incidentally. What is the recommended management?",
+          "options": [
+            "Elective repair (open or EVAR)",
+            "Observation with annual scan",
+            "Beta-blocker and repeat scan in 5 years",
+            "No intervention unless symptomatic"
+          ],
+          "answer": 0,
+          "explanation": "AAA ≥5.5 cm warrants elective repair due to high rupture risk. Surveillance is appropriate only for smaller aneurysms (<5.5 cm)."
+        },
+        {
+          "id": "c10",
+          "subject": "Surgery",
+          "question": "A patient with a large bleeding gastric ulcer on the lesser curvature is bleeding from erosion of which artery?",
+          "options": [
+            "Gastroduodenal artery",
+            "Splenic artery",
+            "Superior mesenteric artery",
+            "Left gastric artery"
+          ],
+          "answer": 3,
+          "explanation": "Lesser-curvature gastric ulcers erode the left gastric artery. The gastroduodenal artery is classically eroded by posterior duodenal ulcers."
+        },
+        {
+          "id": "c11",
+          "subject": "Surgery",
+          "question": "A 45-year-old presents with severe epigastric pain radiating to the back, vomiting, and serum lipase 5 times the upper limit. Which scoring system predicts severity of acute pancreatitis?",
+          "options": [
+            "Child-Pugh score",
+            "Glasgow Coma Scale",
+            "Ranson's criteria",
+            "Alvarado score"
+          ],
+          "answer": 2,
+          "explanation": "Ranson's criteria assess acute pancreatitis severity. Child-Pugh grades cirrhosis, GCS grades consciousness, and Alvarado score is for appendicitis."
+        },
+        {
+          "id": "c12",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A 32-week pregnant woman presents with BP 165/115 mmHg, headache, and 3+ proteinuria. Which drug is first-line to prevent eclamptic seizures?",
+          "options": [
+            "Phenytoin",
+            "Magnesium sulfate",
+            "Diazepam",
+            "Levetiracetam"
+          ],
+          "answer": 1,
+          "explanation": "Magnesium sulfate is the drug of choice for seizure prophylaxis and treatment in severe pre-eclampsia/eclampsia. Phenytoin and diazepam are inferior for this indication."
+        },
+        {
+          "id": "c13",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A woman at 30 weeks presents with painless, bright-red vaginal bleeding. Ultrasound shows the placenta covering the internal os. What is the diagnosis?",
+          "options": [
+            "Placental abruption",
+            "Vasa previa",
+            "Uterine rupture",
+            "Placenta previa"
+          ],
+          "answer": 3,
+          "explanation": "Painless bright-red bleeding with placenta over the os is placenta previa. Abruption is typically painful with a tense uterus; vasa previa bleeding follows membrane rupture."
+        },
+        {
+          "id": "c14",
+          "subject": "Obstetrics & Gynecology",
+          "question": "During the third stage of labour a woman has brisk bleeding; the uterus is soft and boggy despite delivery of the placenta. What is the first-line uterotonic?",
+          "options": [
+            "Oxytocin",
+            "Methylergometrine in hypertensives",
+            "Carboprost in asthmatics",
+            "Tranexamic acid alone"
+          ],
+          "answer": 0,
+          "explanation": "Uterine atony (most common cause of PPH) is treated first with oxytocin. Methylergometrine is contraindicated in hypertension and carboprost in asthma."
+        },
+        {
+          "id": "c15",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A 28-year-old at 39 weeks has a fetal heart tracing showing recurrent late decelerations with minimal variability. What does this most likely indicate?",
+          "options": [
+            "Head compression",
+            "Uteroplacental insufficiency",
+            "Cord compression",
+            "Normal variant"
+          ],
+          "answer": 1,
+          "explanation": "Late decelerations reflect uteroplacental insufficiency (fetal hypoxia). Early decelerations are from head compression and variable decelerations from cord compression."
+        },
+        {
+          "id": "c16",
+          "subject": "Pathology",
+          "question": "A biopsy of a breast lump shows sheets of cells with loss of E-cadherin and a single-file infiltrative pattern. What is the diagnosis?",
+          "options": [
+            "Invasive ductal carcinoma",
+            "Medullary carcinoma",
+            "Invasive lobular carcinoma",
+            "Mucinous carcinoma"
+          ],
+          "answer": 2,
+          "explanation": "Loss of E-cadherin with single-file infiltration is characteristic of invasive lobular carcinoma. Ductal carcinoma forms ducts/nests and retains E-cadherin."
+        },
+        {
+          "id": "c17",
+          "subject": "Pathology",
+          "question": "A peripheral blood smear shows numerous smudge cells and mature lymphocytes; flow cytometry is CD5+ CD23+. What is the most likely diagnosis?",
+          "options": [
+            "Acute lymphoblastic leukaemia",
+            "Hairy cell leukaemia",
+            "Chronic lymphocytic leukaemia",
+            "Follicular lymphoma"
+          ],
+          "answer": 2,
+          "explanation": "Smudge cells with CD5+/CD23+ mature B cells define CLL/SLL. ALL shows blasts, and hairy cell leukaemia is TRAP+ CD11c+ CD103+."
+        },
+        {
+          "id": "c18",
+          "subject": "Pathology",
+          "question": "Which tumour marker is most useful for monitoring recurrence of medullary carcinoma of the thyroid?",
+          "options": [
+            "Thyroglobulin",
+            "Alpha-fetoprotein",
+            "CA-125",
+            "Calcitonin"
+          ],
+          "answer": 3,
+          "explanation": "Medullary thyroid carcinoma arises from parafollicular C cells and secretes calcitonin, the key marker. Thyroglobulin monitors differentiated (papillary/follicular) carcinoma."
+        },
+        {
+          "id": "c19",
+          "subject": "Pharmacology",
+          "question": "A patient on warfarin needs urgent reversal before emergency surgery. Which agent provides the most rapid correction of the INR?",
+          "options": [
+            "Prothrombin complex concentrate (PCC)",
+            "Vitamin K orally",
+            "Fresh frozen plasma",
+            "Protamine sulfate"
+          ],
+          "answer": 0,
+          "explanation": "PCC rapidly replaces vitamin-K-dependent factors and reverses warfarin fastest. Oral vitamin K is slow, FFP requires large volumes, and protamine reverses heparin, not warfarin."
+        },
+        {
+          "id": "c20",
+          "subject": "Pharmacology",
+          "question": "A patient develops a dry cough after starting an antihypertensive. Which drug class is responsible, and what is the mechanism?",
+          "options": [
+            "ARBs; bradykinin accumulation",
+            "ACE inhibitors; bradykinin accumulation",
+            "Calcium channel blockers; reflex tachycardia",
+            "Thiazides; hypokalaemia"
+          ],
+          "answer": 1,
+          "explanation": "ACE inhibitors reduce bradykinin breakdown, causing a dry cough. ARBs do not raise bradykinin and are the usual substitute."
+        },
+        {
+          "id": "c21",
+          "subject": "Pharmacology",
+          "question": "Which antitubercular drug most commonly causes a dose-dependent optic neuritis with loss of red-green colour vision?",
+          "options": [
+            "Isoniazid",
+            "Ethambutol",
+            "Rifampicin",
+            "Pyrazinamide"
+          ],
+          "answer": 1,
+          "explanation": "Ethambutol causes dose-related optic neuritis with red-green dyschromatopsia. Isoniazid causes peripheral neuropathy and rifampicin causes orange discoloration of secretions."
+        },
+        {
+          "id": "c22",
+          "subject": "Microbiology",
+          "question": "A 4-year-old unimmunized child has a grey pseudomembrane over the tonsils and a bull neck. Which organism produces the toxin responsible?",
+          "options": [
+            "Streptococcus pyogenes",
+            "Bordetella pertussis",
+            "Corynebacterium diphtheriae",
+            "Haemophilus influenzae"
+          ],
+          "answer": 2,
+          "explanation": "The grey pseudomembrane and bull neck are classic diphtheria, caused by toxin-producing Corynebacterium diphtheriae. The toxin inhibits protein synthesis via EF-2 ADP-ribosylation."
+        },
+        {
+          "id": "c23",
+          "subject": "Microbiology",
+          "question": "A febrile patient returning from a malaria-endemic area has a blood smear showing banana-shaped gametocytes. Which species is implicated?",
+          "options": [
+            "Plasmodium vivax",
+            "Plasmodium ovale",
+            "Plasmodium malariae",
+            "Plasmodium falciparum"
+          ],
+          "answer": 3,
+          "explanation": "Crescent/banana-shaped gametocytes are diagnostic of Plasmodium falciparum. The other species have round gametocytes."
+        },
+        {
+          "id": "c24",
+          "subject": "Microbiology",
+          "question": "Which biochemical test is used to differentiate Staphylococcus aureus from coagulase-negative staphylococci?",
+          "options": [
+            "Coagulase test",
+            "Catalase test",
+            "Oxidase test",
+            "Optochin sensitivity"
+          ],
+          "answer": 0,
+          "explanation": "The coagulase test (clumping/tube coagulase) distinguishes S. aureus (positive) from CoNS. Catalase separates staph from strep, and optochin tests pneumococci."
+        },
+        {
+          "id": "c25",
+          "subject": "Community Medicine",
+          "question": "In a 2x2 table for a diagnostic test, which value represents the proportion of truly diseased people correctly identified by the test?",
+          "options": [
+            "Specificity",
+            "Positive predictive value",
+            "Negative predictive value",
+            "Sensitivity"
+          ],
+          "answer": 3,
+          "explanation": "Sensitivity = TP/(TP+FN), the ability to correctly identify those with disease. Specificity refers to those without disease, and predictive values depend on prevalence."
+        },
+        {
+          "id": "c26",
+          "subject": "Community Medicine",
+          "question": "Under India's Universal Immunization Programme, at what age is the first dose of measles-containing vaccine (MCV1) recommended?",
+          "options": [
+            "At birth",
+            "9-12 months",
+            "6 weeks",
+            "5 years"
+          ],
+          "answer": 1,
+          "explanation": "MCV1 is given at 9-12 months in India. BCG/OPV/HepB are given at birth and the pentavalent series starts at 6 weeks."
+        },
+        {
+          "id": "c27",
+          "subject": "Community Medicine",
+          "question": "Which epidemiological study design is best suited to investigate the cause of an acute food-poisoning outbreak at a wedding?",
+          "options": [
+            "Retrospective cohort or case-control study",
+            "Cohort study",
+            "Randomized controlled trial",
+            "Ecological study"
+          ],
+          "answer": 0,
+          "explanation": "For point-source outbreaks in a defined group, a retrospective cohort (attack rates) or case-control study rapidly identifies the offending food. RCTs are unethical and impractical here."
+        },
+        {
+          "id": "c28",
+          "subject": "Anatomy",
+          "question": "A patient cannot abduct the arm beyond the initial 15 degrees. Injury to which nerve/muscle is responsible for initiating abduction?",
+          "options": [
+            "Axillary nerve / deltoid",
+            "Long thoracic nerve / serratus anterior",
+            "Suprascapular nerve / supraspinatus",
+            "Spinal accessory / trapezius"
+          ],
+          "answer": 2,
+          "explanation": "The supraspinatus (suprascapular nerve) initiates the first 15 degrees of abduction; the deltoid (axillary nerve) takes over from 15 to 90 degrees."
+        },
+        {
+          "id": "c29",
+          "subject": "Anatomy",
+          "question": "Which structure passes through the foramen ovale of the sphenoid bone?",
+          "options": [
+            "Maxillary nerve (V2)",
+            "Mandibular nerve (V3)",
+            "Middle meningeal artery",
+            "Internal carotid artery"
+          ],
+          "answer": 1,
+          "explanation": "The mandibular nerve (V3) exits through the foramen ovale. V2 passes through foramen rotundum, and the middle meningeal artery goes through foramen spinosum."
+        },
+        {
+          "id": "c30",
+          "subject": "Physiology",
+          "question": "Which part of the nephron is responsible for reabsorbing the largest fraction of filtered sodium and water?",
+          "options": [
+            "Thick ascending limb",
+            "Distal convoluted tubule",
+            "Collecting duct",
+            "Proximal convoluted tubule"
+          ],
+          "answer": 3,
+          "explanation": "The proximal convoluted tubule reabsorbs about 65% of filtered Na+ and water. The thick ascending limb, DCT, and collecting duct handle smaller, regulated fractions."
+        },
+        {
+          "id": "c31",
+          "subject": "Physiology",
+          "question": "During which phase of the cardiac cycle are all four heart valves closed and ventricular volume constant?",
+          "options": [
+            "Rapid ejection",
+            "Rapid filling",
+            "Isovolumetric contraction",
+            "Atrial systole"
+          ],
+          "answer": 2,
+          "explanation": "In isovolumetric contraction, all valves are shut and volume is constant while pressure rises. During ejection and filling, semilunar or AV valves are open respectively."
+        },
+        {
+          "id": "c32",
+          "subject": "Biochemistry",
+          "question": "A child presents with hepatomegaly, fasting hypoglycaemia, and lactic acidosis. Enzyme assay shows deficient glucose-6-phosphatase. Which disorder is this?",
+          "options": [
+            "von Gierke disease (Type I GSD)",
+            "Pompe disease",
+            "McArdle disease",
+            "Cori disease"
+          ],
+          "answer": 0,
+          "explanation": "Glucose-6-phosphatase deficiency causes von Gierke disease (GSD I) with fasting hypoglycaemia, hepatomegaly, and lactic acidosis. Pompe is acid maltase deficiency and McArdle affects muscle phosphorylase."
+        },
+        {
+          "id": "c33",
+          "subject": "Pediatrics",
+          "question": "A neonate develops bilious vomiting on day 2 of life. An upper GI contrast study shows the duodenojejunal junction on the right side. What is the diagnosis?",
+          "options": [
+            "Malrotation with midgut volvulus",
+            "Hypertrophic pyloric stenosis",
+            "Duodenal atresia",
+            "Necrotizing enterocolitis"
+          ],
+          "answer": 0,
+          "explanation": "Bilious vomiting with an abnormally placed DJ flexure indicates malrotation with midgut volvulus, a surgical emergency. Pyloric stenosis causes non-bilious vomiting; duodenal atresia shows a double bubble."
+        },
+        {
+          "id": "c34",
+          "subject": "Forensic Medicine",
+          "question": "A body recovered from water shows fine white lathery froth at the mouth and nostrils. What does this finding indicate?",
+          "options": [
+            "Postmortem submersion only",
+            "Strangulation",
+            "Antemortem drowning",
+            "Decomposition artefact"
+          ],
+          "answer": 2,
+          "explanation": "Fine, tenacious, white leathery froth (from water, air, and surfactant churning) at the mouth/nostrils indicates antemortem drowning. It does not form if the body was submerged after death."
+        },
+        {
+          "id": "c35",
+          "subject": "ENT",
+          "question": "A 40-year-old presents with episodic vertigo lasting hours, fluctuating sensorineural hearing loss, tinnitus, and aural fullness. What is the likely diagnosis?",
+          "options": [
+            "Benign paroxysmal positional vertigo",
+            "Vestibular neuritis",
+            "Acoustic neuroma",
+            "Meniere's disease"
+          ],
+          "answer": 3,
+          "explanation": "The tetrad of episodic vertigo, fluctuating hearing loss, tinnitus, and aural fullness is Meniere's disease (endolymphatic hydrops). BPPV vertigo lasts seconds and vestibular neuritis lacks hearing loss."
+        },
+        {
+          "id": "c36",
+          "subject": "Ophthalmology",
+          "question": "A patient with sudden painful loss of vision has a red eye, mid-dilated fixed pupil, a hazy cornea, and a rock-hard eyeball. What is the diagnosis?",
+          "options": [
+            "Open-angle glaucoma",
+            "Acute angle-closure glaucoma",
+            "Anterior uveitis",
+            "Central retinal vein occlusion"
+          ],
+          "answer": 1,
+          "explanation": "A painful red eye with mid-dilated fixed pupil, corneal haze, and very high IOP is acute angle-closure glaucoma. Open-angle glaucoma is painless and uveitis causes a small pupil."
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D",
+      "questions": [
+        {
+          "id": "d1",
+          "subject": "Medicine",
+          "question": "A 70-year-old presents with sudden-onset severe tearing chest pain radiating to the back and a BP difference between both arms. CT shows an intimal flap in the ascending aorta. What is the initial pharmacological goal?",
+          "options": [
+            "Reduce heart rate and blood pressure (IV beta-blocker)",
+            "Increase heart rate",
+            "Thrombolysis",
+            "Start dobutamine"
+          ],
+          "answer": 0,
+          "explanation": "Aortic dissection management targets reduction of shear stress with IV beta-blockers to lower heart rate and BP. Thrombolysis is contraindicated and inotropes worsen shear."
+        },
+        {
+          "id": "d2",
+          "subject": "Medicine",
+          "question": "A 45-year-old woman has fatigue, hyperpigmentation, hypotension, hyponatraemia, and hyperkalaemia. A short Synacthen test shows a subnormal cortisol response. What is the diagnosis?",
+          "options": [
+            "Cushing syndrome",
+            "Secondary hypothyroidism",
+            "Primary adrenal insufficiency (Addison's)",
+            "Conn syndrome"
+          ],
+          "answer": 2,
+          "explanation": "Hyperpigmentation with low cortisol, hyponatraemia, and hyperkalaemia indicates primary adrenal insufficiency (Addison's). Cushing and Conn cause excess hormone, not deficiency."
+        },
+        {
+          "id": "d3",
+          "subject": "Medicine",
+          "question": "A 60-year-old with COPD presents with drowsiness, headache, and flapping tremor. ABG shows pH 7.28, PaCO2 70 mmHg, HCO3 32 mEq/L. What is the acid-base disturbance?",
+          "options": [
+            "Metabolic alkalosis",
+            "Acute respiratory acidosis with metabolic compensation",
+            "Acute respiratory alkalosis",
+            "Anion gap metabolic acidosis"
+          ],
+          "answer": 1,
+          "explanation": "Low pH with high PaCO2 and elevated HCO3 indicates respiratory acidosis with renal (metabolic) compensation, typical of a COPD exacerbation. The pattern is not primary metabolic alkalosis."
+        },
+        {
+          "id": "d4",
+          "subject": "Medicine",
+          "question": "A young woman presents with a malar rash, arthritis, oral ulcers, and proteinuria. Which autoantibody is most specific for systemic lupus erythematosus?",
+          "options": [
+            "ANA",
+            "Rheumatoid factor",
+            "Anti-CCP",
+            "Anti-dsDNA / anti-Smith"
+          ],
+          "answer": 3,
+          "explanation": "Anti-dsDNA and anti-Smith antibodies are highly specific for SLE. ANA is sensitive but nonspecific, and anti-CCP/RF are for rheumatoid arthritis."
+        },
+        {
+          "id": "d5",
+          "subject": "Medicine",
+          "question": "A 55-year-old presents with resting tremor, bradykinesia, and cogwheel rigidity. Which neurotransmitter pathway is primarily affected?",
+          "options": [
+            "Mesolimbic pathway",
+            "Cholinergic basal forebrain",
+            "Nigrostriatal dopaminergic pathway",
+            "Serotonergic raphe nuclei"
+          ],
+          "answer": 2,
+          "explanation": "Parkinson's disease results from degeneration of the nigrostriatal dopaminergic pathway (substantia nigra). The other pathways relate to psychosis, dementia, and mood respectively."
+        },
+        {
+          "id": "d6",
+          "subject": "Medicine",
+          "question": "A patient with atrial fibrillation is being assessed for stroke risk. Which scoring system is used to guide anticoagulation?",
+          "options": [
+            "CHA2DS2-VASc score",
+            "Wells score",
+            "GRACE score",
+            "MELD score"
+          ],
+          "answer": 0,
+          "explanation": "CHA2DS2-VASc estimates stroke risk in AF and guides anticoagulation. Wells is for VTE, GRACE for ACS, and MELD for liver disease."
+        },
+        {
+          "id": "d7",
+          "subject": "Surgery",
+          "question": "A 50-year-old presents with dysphagia to solids and liquids, regurgitation, and a barium swallow showing a bird-beak narrowing at the gastro-oesophageal junction. What is the underlying defect?",
+          "options": [
+            "Malignant stricture",
+            "Diffuse oesophageal spasm",
+            "Zenker's diverticulum",
+            "Failure of LES relaxation with loss of peristalsis"
+          ],
+          "answer": 3,
+          "explanation": "Achalasia cardia shows a bird-beak sign from failure of LES relaxation and absent peristalsis due to myenteric plexus degeneration. Malignant strictures give irregular narrowing and shouldering."
+        },
+        {
+          "id": "d8",
+          "subject": "Surgery",
+          "question": "A 35-year-old presents with intermittent bright-red rectal bleeding on defecation and second-degree haemorrhoids not controlled by diet. What is the recommended office procedure?",
+          "options": [
+            "Excisional haemorrhoidectomy",
+            "Rubber band ligation",
+            "Lateral internal sphincterotomy",
+            "Lord's dilatation"
+          ],
+          "answer": 1,
+          "explanation": "Rubber band ligation is first-line for second-degree internal haemorrhoids failing conservative therapy. Excisional surgery is for third/fourth-degree, and sphincterotomy treats anal fissure."
+        },
+        {
+          "id": "d9",
+          "subject": "Surgery",
+          "question": "A patient with a colonic carcinoma of the sigmoid colon undergoes surgery. Which artery is the primary vascular supply that must be ligated?",
+          "options": [
+            "Inferior mesenteric artery",
+            "Superior mesenteric artery",
+            "Coeliac trunk",
+            "Internal iliac artery"
+          ],
+          "answer": 0,
+          "explanation": "The sigmoid colon is supplied by branches of the inferior mesenteric artery, ligated during resection. The SMA supplies the midgut up to the proximal two-thirds of the transverse colon."
+        },
+        {
+          "id": "d10",
+          "subject": "Surgery",
+          "question": "A trauma patient is hypotensive with distended neck veins and muffled heart sounds after penetrating chest injury. What is the immediate life-saving intervention?",
+          "options": [
+            "Needle thoracostomy",
+            "Chest compressions",
+            "IV adrenaline",
+            "Pericardiocentesis / pericardial window"
+          ],
+          "answer": 3,
+          "explanation": "Beck's triad (hypotension, distended neck veins, muffled heart sounds) indicates cardiac tamponade, relieved by pericardiocentesis or a pericardial window. Needle thoracostomy treats tension pneumothorax."
+        },
+        {
+          "id": "d11",
+          "subject": "Surgery",
+          "question": "A 30-year-old sustains a mid-shaft humerus fracture and cannot extend the wrist (wrist drop). Which nerve is injured?",
+          "options": [
+            "Median nerve",
+            "Ulnar nerve",
+            "Radial nerve",
+            "Axillary nerve"
+          ],
+          "answer": 2,
+          "explanation": "The radial nerve runs in the spiral groove of the humerus; mid-shaft fractures cause wrist drop. Median injury causes ape hand and ulnar causes claw hand."
+        },
+        {
+          "id": "d12",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A multigravida in prolonged labour suddenly develops severe abdominal pain, cessation of contractions, and fetal parts felt easily per abdomen. What is the diagnosis?",
+          "options": [
+            "Placental abruption",
+            "Uterine rupture",
+            "Amniotic fluid embolism",
+            "Cord prolapse"
+          ],
+          "answer": 1,
+          "explanation": "Sudden abdominal pain, loss of contractions, and easily palpable fetal parts indicate uterine rupture, an obstetric emergency. Abruption keeps the uterus tense and contracting."
+        },
+        {
+          "id": "d13",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A pregnant woman at 24 weeks has a 75 g OGTT with a 2-hour value of 165 mg/dL. What is the first-line management if diet fails to control glucose?",
+          "options": [
+            "Glibenclamide",
+            "Metformin only",
+            "Acarbose",
+            "Insulin"
+          ],
+          "answer": 3,
+          "explanation": "Insulin is the drug of choice for gestational diabetes when medical nutrition therapy fails, as it does not cross the placenta. Oral agents are second-line and less preferred."
+        },
+        {
+          "id": "d14",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A woman with a prior classical caesarean section is counselled about the mode of delivery. Why is elective repeat caesarean recommended?",
+          "options": [
+            "High risk of uterine rupture with a classical scar",
+            "Low risk of rupture",
+            "Better neonatal Apgar with vaginal delivery",
+            "Reduced blood loss with vaginal delivery"
+          ],
+          "answer": 0,
+          "explanation": "A classical (vertical upper-segment) caesarean scar carries a high risk of uterine rupture in labour, so elective repeat caesarean is advised. VBAC is only considered after a prior low-transverse incision."
+        },
+        {
+          "id": "d15",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A 26-year-old presents at 8 weeks with vaginal bleeding, a uterus larger than dates, and ultrasound showing a snowstorm appearance with markedly raised beta-hCG. What is the diagnosis?",
+          "options": [
+            "Threatened abortion",
+            "Complete hydatidiform mole",
+            "Ectopic pregnancy",
+            "Missed abortion"
+          ],
+          "answer": 1,
+          "explanation": "A snowstorm/cluster-of-grapes appearance with a uterus larger than dates and very high beta-hCG is a complete hydatidiform mole. Ectopic pregnancy shows an empty uterus with an adnexal mass."
+        },
+        {
+          "id": "d16",
+          "subject": "Pathology",
+          "question": "A renal biopsy in a child with nephrotic syndrome shows normal glomeruli on light microscopy but effacement of foot processes on electron microscopy. What is the diagnosis?",
+          "options": [
+            "Membranous nephropathy",
+            "Focal segmental glomerulosclerosis",
+            "Minimal change disease",
+            "Membranoproliferative GN"
+          ],
+          "answer": 2,
+          "explanation": "Minimal change disease shows normal light microscopy with diffuse podocyte foot-process effacement on EM and responds to steroids. Membranous shows subepithelial deposits and spike-and-dome."
+        },
+        {
+          "id": "d17",
+          "subject": "Pathology",
+          "question": "A liver biopsy shows Mallory-Denk bodies, neutrophilic infiltration, and ballooning degeneration of hepatocytes. What is the most likely cause?",
+          "options": [
+            "Viral hepatitis",
+            "Autoimmune hepatitis",
+            "Alcoholic hepatitis",
+            "Wilson disease"
+          ],
+          "answer": 2,
+          "explanation": "Mallory-Denk bodies with neutrophils and ballooning are hallmarks of alcoholic (steato)hepatitis. Viral hepatitis shows lymphocytic infiltrate and apoptotic Councilman bodies."
+        },
+        {
+          "id": "d18",
+          "subject": "Pathology",
+          "question": "Which of the following is the most specific histological feature of Hodgkin lymphoma?",
+          "options": [
+            "Auer rods",
+            "Russell bodies",
+            "Psammoma bodies",
+            "Reed-Sternberg cells"
+          ],
+          "answer": 3,
+          "explanation": "Reed-Sternberg cells (CD15+ CD30+ owl-eye cells) are the hallmark of Hodgkin lymphoma. Auer rods are in AML and psammoma bodies in papillary thyroid/ovarian cancers."
+        },
+        {
+          "id": "d19",
+          "subject": "Pharmacology",
+          "question": "A patient on long-term therapy develops gingival hyperplasia, hirsutism, and ataxia. Which anti-epileptic drug is most likely responsible?",
+          "options": [
+            "Phenytoin",
+            "Valproate",
+            "Lamotrigine",
+            "Levetiracetam"
+          ],
+          "answer": 0,
+          "explanation": "Gingival hyperplasia, hirsutism, and cerebellar signs are classic phenytoin adverse effects. Valproate causes weight gain and hepatotoxicity, not gum hypertrophy."
+        },
+        {
+          "id": "d20",
+          "subject": "Pharmacology",
+          "question": "Which opioid antagonist is used to reverse acute opioid overdose presenting with respiratory depression and pinpoint pupils?",
+          "options": [
+            "Flumazenil",
+            "Naloxone",
+            "Naltrexone",
+            "Atropine"
+          ],
+          "answer": 1,
+          "explanation": "Naloxone is a short-acting opioid antagonist used for acute opioid overdose. Flumazenil reverses benzodiazepines, and naltrexone is for maintenance/relapse prevention."
+        },
+        {
+          "id": "d21",
+          "subject": "Pharmacology",
+          "question": "A patient on a statin plus a fibrate develops muscle pain and a markedly raised creatine kinase. What is this adverse effect?",
+          "options": [
+            "Hepatotoxicity",
+            "Rhabdomyolysis / myopathy",
+            "Peripheral neuropathy",
+            "Pancreatitis"
+          ],
+          "answer": 1,
+          "explanation": "Combined statin and fibrate therapy increases the risk of myopathy and rhabdomyolysis (raised CK, muscle pain). This can cause acute kidney injury from myoglobinuria."
+        },
+        {
+          "id": "d22",
+          "subject": "Microbiology",
+          "question": "A patient with watery, rice-water stool and rapid dehydration is diagnosed with cholera. What is the mechanism of the cholera toxin?",
+          "options": [
+            "Inhibits protein synthesis via EF-2",
+            "Blocks acetylcholine release",
+            "Permanent activation of adenylate cyclase (Gs) increasing cAMP",
+            "Cleaves 28S rRNA"
+          ],
+          "answer": 2,
+          "explanation": "Cholera toxin ADP-ribosylates Gs, permanently activating adenylate cyclase and raising cAMP, causing massive chloride and water secretion. EF-2 inhibition is the diphtheria/Pseudomonas mechanism."
+        },
+        {
+          "id": "d23",
+          "subject": "Microbiology",
+          "question": "Which virus is the most common cause of severe dehydrating diarrhoea in children under 2 years worldwide?",
+          "options": [
+            "Norovirus",
+            "Adenovirus",
+            "Astrovirus",
+            "Rotavirus"
+          ],
+          "answer": 3,
+          "explanation": "Rotavirus is the leading cause of severe dehydrating gastroenteritis in young children, preventable by oral vaccine. Norovirus more often causes outbreaks in older children and adults."
+        },
+        {
+          "id": "d24",
+          "subject": "Microbiology",
+          "question": "A patient with a prosthetic heart valve develops endocarditis. Blood cultures grow gram-positive cocci in clusters that are coagulase-negative and novobiocin-sensitive. Which organism is most likely?",
+          "options": [
+            "Staphylococcus epidermidis",
+            "Staphylococcus aureus",
+            "Staphylococcus saprophyticus",
+            "Streptococcus viridans"
+          ],
+          "answer": 0,
+          "explanation": "Coagulase-negative, novobiocin-sensitive staphylococci causing prosthetic device infection point to S. epidermidis, which forms biofilms. S. saprophyticus is novobiocin-resistant and causes UTIs."
+        },
+        {
+          "id": "d25",
+          "subject": "Community Medicine",
+          "question": "Which measure of disease frequency represents the number of new cases occurring in a population at risk over a specified period?",
+          "options": [
+            "Prevalence",
+            "Attack rate",
+            "Case fatality rate",
+            "Incidence"
+          ],
+          "answer": 3,
+          "explanation": "Incidence measures new cases over time in a population at risk. Prevalence counts all existing cases at a point, and case fatality rate is deaths among cases."
+        },
+        {
+          "id": "d26",
+          "subject": "Community Medicine",
+          "question": "According to WHO growth standards, which anthropometric indicator best reflects acute malnutrition (wasting) in children?",
+          "options": [
+            "Height-for-age",
+            "Weight-for-height",
+            "Weight-for-age",
+            "Head circumference"
+          ],
+          "answer": 1,
+          "explanation": "Weight-for-height reflects wasting (acute malnutrition). Height-for-age indicates stunting (chronic) and weight-for-age indicates underweight (mixed)."
+        },
+        {
+          "id": "d27",
+          "subject": "Community Medicine",
+          "question": "Which type of vaccine immunity is conferred by administering preformed antibodies, such as tetanus immunoglobulin?",
+          "options": [
+            "Passive immunity",
+            "Active natural immunity",
+            "Active artificial immunity",
+            "Herd immunity"
+          ],
+          "answer": 0,
+          "explanation": "Preformed antibodies provide passive immunity, which is immediate but short-lived. Active immunity requires the host to mount its own response after antigen exposure."
+        },
+        {
+          "id": "d28",
+          "subject": "Anatomy",
+          "question": "A patient with a fracture of the surgical neck of the humerus loses sensation over the regimental badge area of the shoulder. Which nerve is injured?",
+          "options": [
+            "Radial nerve",
+            "Musculocutaneous nerve",
+            "Axillary nerve",
+            "Median nerve"
+          ],
+          "answer": 2,
+          "explanation": "The axillary nerve winds around the surgical neck of the humerus and supplies sensation to the regimental badge area (deltoid). Radial injury occurs at the mid-shaft/spiral groove."
+        },
+        {
+          "id": "d29",
+          "subject": "Anatomy",
+          "question": "Which of the following is a content of the femoral triangle from lateral to medial?",
+          "options": [
+            "Vein, artery, nerve",
+            "Nerve, artery, vein (NAVEL)",
+            "Artery, vein, nerve",
+            "Lymphatics, nerve, artery"
+          ],
+          "answer": 1,
+          "explanation": "From lateral to medial the femoral triangle contains Nerve, Artery, Vein, Empty space, Lymphatics (NAVEL). The femoral nerve lies most laterally, outside the femoral sheath."
+        },
+        {
+          "id": "d30",
+          "subject": "Physiology",
+          "question": "Which of the following shifts the oxygen-haemoglobin dissociation curve to the right, favouring oxygen unloading in tissues?",
+          "options": [
+            "Decreased 2,3-BPG",
+            "Decreased temperature",
+            "Fetal haemoglobin",
+            "Increased CO2 and decreased pH"
+          ],
+          "answer": 3,
+          "explanation": "Increased CO2, H+ (low pH), temperature, and 2,3-BPG shift the curve rightward (Bohr effect), aiding oxygen delivery. Fetal haemoglobin and low 2,3-BPG shift it leftward."
+        },
+        {
+          "id": "d31",
+          "subject": "Physiology",
+          "question": "Stimulation of which receptor by acetylcholine on the postganglionic parasympathetic effector organ decreases heart rate?",
+          "options": [
+            "Nicotinic Nm",
+            "Beta-1 adrenergic",
+            "Muscarinic M2",
+            "Alpha-1 adrenergic"
+          ],
+          "answer": 2,
+          "explanation": "Vagal acetylcholine acts on cardiac M2 muscarinic receptors to slow the heart rate. Beta-1 receptors increase heart rate and Nm receptors are at the neuromuscular junction."
+        },
+        {
+          "id": "d32",
+          "subject": "Biochemistry",
+          "question": "A malnourished infant on a corn-based diet develops dermatitis, diarrhoea, and dementia. Deficiency of which vitamin causes pellagra?",
+          "options": [
+            "Niacin (B3)",
+            "Thiamine (B1)",
+            "Riboflavin (B2)",
+            "Pyridoxine (B6)"
+          ],
+          "answer": 0,
+          "explanation": "Pellagra (the three Ds: dermatitis, diarrhoea, dementia) results from niacin (B3) deficiency, common with maize-based diets. Thiamine deficiency causes beriberi/Wernicke."
+        },
+        {
+          "id": "d33",
+          "subject": "Pediatrics",
+          "question": "A 6-month-old presents with delayed milestones, coarse facial features, hepatosplenomegaly, and a cherry-red spot; enzyme assay shows hexosaminidase A deficiency. What is the diagnosis?",
+          "options": [
+            "Tay-Sachs disease",
+            "Gaucher disease",
+            "Niemann-Pick disease",
+            "Hurler syndrome"
+          ],
+          "answer": 0,
+          "explanation": "Hexosaminidase A deficiency with a cherry-red macular spot and neurodegeneration is Tay-Sachs disease. Notably, Tay-Sachs lacks hepatosplenomegaly, unlike Niemann-Pick and Gaucher."
+        },
+        {
+          "id": "d34",
+          "subject": "Forensic Medicine",
+          "question": "In a case of hanging, which finding differentiates antemortem hanging from postmortem suspension?",
+          "options": [
+            "Position of the knot",
+            "Colour of the rope",
+            "Vital reaction in the ligature mark (ecchymosis, congestion)",
+            "Length of the ligature"
+          ],
+          "answer": 2,
+          "explanation": "A vital reaction (extravasation, congestion, ecchymosis) in the ligature mark indicates the injury occurred during life (antemortem hanging). Rope colour, knot position, and length are not signs of vitality."
+        },
+        {
+          "id": "d35",
+          "subject": "ENT",
+          "question": "A 6-year-old with recurrent otitis media presents with conductive hearing loss and a retracted, immobile tympanic membrane with fluid behind it. What is the diagnosis?",
+          "options": [
+            "Otitis externa",
+            "Acute suppurative otitis media",
+            "Cholesteatoma",
+            "Otitis media with effusion (glue ear)"
+          ],
+          "answer": 3,
+          "explanation": "A retracted, immobile drum with middle-ear fluid and conductive loss without acute infection is otitis media with effusion (glue ear). Acute suppurative OM presents with a bulging, red, painful drum."
+        },
+        {
+          "id": "d36",
+          "subject": "Ophthalmology",
+          "question": "A diabetic patient has new vessels on the optic disc and vitreous haemorrhage on fundoscopy. What stage of diabetic retinopathy is this?",
+          "options": [
+            "Mild non-proliferative",
+            "Proliferative diabetic retinopathy",
+            "Moderate non-proliferative",
+            "Diabetic macular oedema only"
+          ],
+          "answer": 1,
+          "explanation": "Neovascularisation (new vessels) and vitreous haemorrhage define proliferative diabetic retinopathy, treated with panretinal photocoagulation. Non-proliferative stages lack neovascularisation."
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Section E",
+      "questions": [
+        {
+          "id": "e1",
+          "subject": "Medicine",
+          "question": "A 58-year-old man with acute anterior STEMI develops sudden hypotension, a new harsh pansystolic murmur, and a step-up in oxygen saturation from the right atrium to the right ventricle on catheterization. What is the most likely mechanical complication?",
+          "options": [
+            "Ventricular septal rupture",
+            "Acute mitral regurgitation from papillary muscle rupture",
+            "Free wall rupture with tamponade",
+            "Right ventricular infarction"
+          ],
+          "answer": 0,
+          "explanation": "An oxygen step-up in the RV indicates a left-to-right shunt from ventricular septal rupture. Papillary muscle rupture causes acute MR but no oxygen step-up; free wall rupture causes tamponade/PEA without a shunt."
+        },
+        {
+          "id": "e2",
+          "subject": "Medicine",
+          "question": "A 34-year-old woman has facial rash, arthralgia, and 3+ proteinuria. Renal biopsy shows diffuse endocapillary proliferation with wire-loop lesions and subendothelial deposits. Which class of lupus nephritis and which agent is first-line induction?",
+          "options": [
+            "Class II — hydroxychloroquine alone",
+            "Class V — calcineurin inhibitor alone",
+            "Class IV — mycophenolate mofetil or cyclophosphamide",
+            "Class VI — no immunosuppression"
+          ],
+          "answer": 2,
+          "explanation": "Wire-loop lesions with diffuse proliferation define Class IV (diffuse proliferative) lupus nephritis, treated with MMF or cyclophosphamide plus steroids. Class V is membranous, Class VI is advanced sclerosis."
+        },
+        {
+          "id": "e3",
+          "subject": "Medicine",
+          "question": "A 45-year-old man presents with recurrent flushing, secretory diarrhea, and right-sided valvular heart disease. Urinary 5-HIAA is markedly elevated. The cardiac lesion is most characteristically:",
+          "options": [
+            "Mitral stenosis",
+            "Tricuspid regurgitation and pulmonary stenosis",
+            "Aortic regurgitation",
+            "Left-sided endocarditis"
+          ],
+          "answer": 1,
+          "explanation": "Carcinoid heart disease deposits fibrous plaques on right-sided valves causing tricuspid regurgitation and pulmonary stenosis; the lungs inactivate serotonin, sparing the left heart unless a shunt or bronchial carcinoid is present."
+        },
+        {
+          "id": "e4",
+          "subject": "Medicine",
+          "question": "A 27-year-old woman has episodic headache, palpitations, and sweating with paroxysmal hypertension. Plasma free metanephrines are elevated. Before surgical resection of the adrenal mass, the FIRST drug to start is:",
+          "options": [
+            "Propranolol",
+            "Phenoxybenzamine",
+            "Metoprolol",
+            "Amlodipine"
+          ],
+          "answer": 1,
+          "explanation": "In pheochromocytoma, alpha-blockade with phenoxybenzamine must precede beta-blockade to avoid unopposed alpha vasoconstriction and hypertensive crisis; starting a beta-blocker first is dangerous."
+        },
+        {
+          "id": "e5",
+          "subject": "Medicine",
+          "question": "A 40-year-old man with a long history of GERD undergoes endoscopy showing salmon-colored mucosa extending above the gastroesophageal junction; biopsy shows intestinal metaplasia with goblet cells but no dysplasia. The most appropriate management is:",
+          "options": [
+            "Immediate esophagectomy",
+            "PPI therapy and endoscopic surveillance",
+            "Radiofrequency ablation now regardless",
+            "Antireflux surgery only, no surveillance"
+          ],
+          "answer": 1,
+          "explanation": "Non-dysplastic Barrett esophagus is managed with PPI and periodic endoscopic surveillance; ablation is reserved for dysplasia and esophagectomy for cancer, so aggressive intervention is not warranted here."
+        },
+        {
+          "id": "e6",
+          "subject": "Medicine",
+          "question": "A 62-year-old smoker presents with hyponatremia, and workup shows inappropriately concentrated urine, low serum osmolality, euvolemia, and normal cortisol/thyroid function. Chest CT reveals a central lung mass. The most likely tumor and mechanism is:",
+          "options": [
+            "Squamous cell carcinoma causing PTHrP secretion",
+            "Adenocarcinoma causing hypertrophic osteoarthropathy",
+            "Small cell carcinoma causing ectopic ADH (SIADH)",
+            "Large cell carcinoma causing gynecomastia"
+          ],
+          "answer": 2,
+          "explanation": "Euvolemic hyponatremia with concentrated urine and normal endocrine axes is SIADH, classically from small cell lung carcinoma. Squamous cell causes hypercalcemia via PTHrP, not hyponatremia."
+        },
+        {
+          "id": "e7",
+          "subject": "Surgery",
+          "question": "A 55-year-old man has painless obstructive jaundice, a palpable non-tender gallbladder, and weight loss. Courvoisier's law suggests the cause is:",
+          "options": [
+            "Gallstone impacted in the cystic duct",
+            "Acute cholecystitis",
+            "Periampullary/pancreatic head malignancy",
+            "Chronic cholecystitis with a shrunken gallbladder"
+          ],
+          "answer": 2,
+          "explanation": "Courvoisier's law states a palpable, non-tender gallbladder with jaundice is unlikely due to stones (which cause chronic fibrosis/shrinkage) and points to malignant distal biliary obstruction such as pancreatic head cancer."
+        },
+        {
+          "id": "e8",
+          "subject": "Surgery",
+          "question": "A trauma patient is hypotensive with distended neck veins, muffled heart sounds, and a rising CVP after a stab wound to the left chest. The immediate life-saving intervention is:",
+          "options": [
+            "Needle pericardiocentesis / pericardial decompression",
+            "Chest tube in the 5th intercostal space",
+            "Immediate CT thorax",
+            "Bolus of vasopressors alone"
+          ],
+          "answer": 0,
+          "explanation": "Beck's triad (hypotension, distended neck veins, muffled heart sounds) indicates cardiac tamponade requiring emergent pericardial decompression; a chest tube treats hemo/pneumothorax and imaging delays care in an unstable patient."
+        },
+        {
+          "id": "e9",
+          "subject": "Surgery",
+          "question": "A 30-year-old man has a firm, painless testicular mass. Serum AFP is elevated. Which testicular tumor is essentially excluded by an elevated AFP?",
+          "options": [
+            "Yolk sac tumor",
+            "Embryonal carcinoma",
+            "Teratoma component",
+            "Pure seminoma"
+          ],
+          "answer": 3,
+          "explanation": "Pure seminomas do not secrete AFP; an elevated AFP indicates a nonseminomatous germ cell element (yolk sac tumor), which changes staging and management. This distinction is high-yield for testicular oncology."
+        },
+        {
+          "id": "e10",
+          "subject": "Surgery",
+          "question": "A 68-year-old presents with rectal bleeding and a mass 4 cm from the anal verge on digital rectal exam. Biopsy confirms adenocarcinoma. Staging MRI shows a T3 lesion. The preferred initial treatment is:",
+          "options": [
+            "Upfront abdominoperineal resection",
+            "Chemotherapy alone",
+            "Neoadjuvant chemoradiotherapy followed by surgery",
+            "Local excision only"
+          ],
+          "answer": 2,
+          "explanation": "Locally advanced (T3/T4 or node-positive) low rectal cancer is treated with neoadjuvant chemoradiotherapy to downstage the tumor and reduce local recurrence before total mesorectal excision; upfront surgery alone has higher recurrence."
+        },
+        {
+          "id": "e11",
+          "subject": "Surgery",
+          "question": "A patient with severe acute pancreatitis has a CT severity index showing >50% pancreatic necrosis. On day 12 he develops fever, leukocytosis, and gas within the necrotic collection. Best next step is:",
+          "options": [
+            "CT-guided FNA/aspiration and antibiotics with step-up drainage",
+            "Immediate open necrosectomy",
+            "Observation only",
+            "ERCP with stenting"
+          ],
+          "answer": 0,
+          "explanation": "Infected pancreatic necrosis is managed by a step-up approach (percutaneous/endoscopic drainage first, escalating to minimally invasive necrosectomy) with antibiotics; early open necrosectomy carries high mortality."
+        },
+        {
+          "id": "e12",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A 52-year-old postmenopausal woman presents with painless vaginal bleeding. Transvaginal ultrasound shows an endometrial thickness of 9 mm. The most appropriate next step is:",
+          "options": [
+            "Reassurance and repeat scan in 6 months",
+            "Start hormone replacement therapy",
+            "Endometrial biopsy/sampling",
+            "Immediate hysterectomy"
+          ],
+          "answer": 2,
+          "explanation": "Postmenopausal bleeding with endometrial thickness >4-5 mm requires endometrial sampling to exclude endometrial carcinoma; reassurance or empiric treatment risks missing malignancy, and hysterectomy is premature without tissue diagnosis."
+        },
+        {
+          "id": "e13",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A 30-year-old woman has an elevated serum CA-125 and an adnexal mass. Which histologic type of epithelial ovarian cancer is most strongly associated with endometriosis?",
+          "options": [
+            "Serous carcinoma",
+            "Brenner tumor",
+            "Mucinous carcinoma",
+            "Clear cell and endometrioid carcinoma"
+          ],
+          "answer": 3,
+          "explanation": "Clear cell and endometrioid ovarian carcinomas arise in the setting of endometriosis (atypical endometriosis is a precursor). High-grade serous arises from the fallopian tube fimbria, and mucinous/Brenner tumors are not endometriosis-linked."
+        },
+        {
+          "id": "e14",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A primigravida at 39 weeks in active labor arrests at 6 cm dilation for 4 hours despite adequate contractions and ruptured membranes. This is best classified as:",
+          "options": [
+            "Prolonged latent phase",
+            "Normal labor",
+            "Precipitate labor",
+            "Active phase arrest"
+          ],
+          "answer": 3,
+          "explanation": "Arrest of dilation at ≥6 cm with ruptured membranes and adequate contractions for ≥4 hours defines active phase arrest, an indication for cesarean delivery. The latent phase is before 6 cm and precipitate labor is excessively rapid."
+        },
+        {
+          "id": "e15",
+          "subject": "Obstetrics & Gynecology",
+          "question": "A woman with recurrent second-trimester pregnancy losses is diagnosed with antiphospholipid syndrome. The recommended treatment in the next pregnancy is:",
+          "options": [
+            "Warfarin throughout pregnancy",
+            "No treatment, bed rest only",
+            "Corticosteroids alone",
+            "Low-dose aspirin plus prophylactic low-molecular-weight heparin"
+          ],
+          "answer": 3,
+          "explanation": "Obstetric APS is managed with low-dose aspirin and LMWH to reduce pregnancy loss; warfarin is teratogenic in the first trimester and corticosteroids are not standard. This is a classic NEET PG recall point."
+        },
+        {
+          "id": "e16",
+          "subject": "Pathology",
+          "question": "A renal biopsy in a diabetic patient shows nodular glomerulosclerosis with acellular, PAS-positive nodules in the mesangium. These are known as:",
+          "options": [
+            "Councilman bodies",
+            "Kimmelstiel-Wilson nodules",
+            "Verocay bodies",
+            "Aschoff bodies"
+          ],
+          "answer": 1,
+          "explanation": "Kimmelstiel-Wilson nodules are the pathognomonic nodular glomerulosclerosis of diabetic nephropathy. Councilman bodies occur in viral hepatitis, Verocay bodies in schwannoma, and Aschoff bodies in rheumatic carditis."
+        },
+        {
+          "id": "e17",
+          "subject": "Pathology",
+          "question": "A bone marrow shows >20% blasts with Auer rods, and cytogenetics reveal t(15;17). The diagnosis and specific therapy are:",
+          "options": [
+            "Chronic myeloid leukemia — imatinib",
+            "Acute promyelocytic leukemia — all-trans retinoic acid",
+            "Acute lymphoblastic leukemia — vincristine",
+            "Burkitt lymphoma — rituximab"
+          ],
+          "answer": 1,
+          "explanation": "t(15;17) (PML-RARA) defines acute promyelocytic leukemia (AML-M3), treated with all-trans retinoic acid and arsenic trioxide; it carries risk of DIC. CML has t(9;22)/BCR-ABL treated with imatinib."
+        },
+        {
+          "id": "e18",
+          "subject": "Pathology",
+          "question": "Immunohistochemistry of a breast tumor shows ER-negative, PR-negative, and HER2-negative status. This triple-negative subtype is most strongly associated with mutation in:",
+          "options": [
+            "VHL",
+            "RET",
+            "APC",
+            "BRCA1"
+          ],
+          "answer": 3,
+          "explanation": "Triple-negative breast cancers are frequently associated with BRCA1 mutations and have a basal-like phenotype with poorer prognosis and no hormonal/HER2 targeted therapy. RET, APC, and VHL relate to MEN2, FAP, and von Hippel-Lindau respectively."
+        },
+        {
+          "id": "e19",
+          "subject": "Pharmacology",
+          "question": "A patient on a chemotherapeutic agent develops a dose-dependent, irreversible dilated cardiomyopathy mediated by free-radical generation. The drug and its cardioprotective agent are:",
+          "options": [
+            "Doxorubicin — dexrazoxane",
+            "Cisplatin — amifostine",
+            "Bleomycin — no antidote",
+            "Vincristine — leucovorin"
+          ],
+          "answer": 0,
+          "explanation": "Anthracyclines such as doxorubicin cause cumulative dose-dependent cardiotoxicity via free radicals; dexrazoxane (an iron chelator) is cardioprotective. Bleomycin causes pulmonary fibrosis and cisplatin causes nephrotoxicity/ototoxicity."
+        },
+        {
+          "id": "e20",
+          "subject": "Pharmacology",
+          "question": "A patient with atrial fibrillation on warfarin needs urgent reversal for major bleeding. The fastest and most complete reversal is achieved with:",
+          "options": [
+            "Four-factor prothrombin complex concentrate plus IV vitamin K",
+            "Fresh frozen plasma alone",
+            "Oral vitamin K alone",
+            "Protamine sulfate"
+          ],
+          "answer": 0,
+          "explanation": "Major warfarin-associated bleeding is reversed with 4-factor PCC (rapid factor replacement) plus IV vitamin K for sustained effect; FFP is slower and volume-heavy, and protamine reverses heparin, not warfarin."
+        },
+        {
+          "id": "e21",
+          "subject": "Pharmacology",
+          "question": "A hypertensive diabetic with proteinuria is started on an ACE inhibitor. Which combination is contraindicated due to risk of hyperkalemia and worsening renal function?",
+          "options": [
+            "ACE inhibitor plus thiazide",
+            "ACE inhibitor plus amlodipine",
+            "ACE inhibitor plus beta-blocker",
+            "ACE inhibitor plus an angiotensin receptor blocker (dual RAAS blockade)"
+          ],
+          "answer": 3,
+          "explanation": "Combining an ACE inhibitor with an ARB (dual RAAS blockade) increases hyperkalemia, hypotension, and acute kidney injury without outcome benefit. Combinations with thiazides, amlodipine, or beta-blockers are acceptable."
+        },
+        {
+          "id": "e22",
+          "subject": "Microbiology",
+          "question": "A young adult presents with fever, headache, and neck stiffness. CSF shows low glucose, high protein, and gram-negative diplococci. The organism and empiric therapy are:",
+          "options": [
+            "Streptococcus pneumoniae — vancomycin",
+            "Neisseria meningitidis — ceftriaxone",
+            "Listeria monocytogenes — ampicillin",
+            "Haemophilus influenzae — chloramphenicol"
+          ],
+          "answer": 1,
+          "explanation": "Gram-negative diplococci in CSF with meningitis indicate Neisseria meningitidis, treated empirically with ceftriaxone (plus prophylaxis for close contacts). Pneumococci are gram-positive diplococci and Listeria are gram-positive rods."
+        },
+        {
+          "id": "e23",
+          "subject": "Microbiology",
+          "question": "A patient with AIDS and a CD4 count of 40 cells/µL develops progressive headache. CSF India ink preparation shows encapsulated budding yeast. The organism is:",
+          "options": [
+            "Cryptococcus neoformans",
+            "Histoplasma capsulatum",
+            "Candida albicans",
+            "Aspergillus fumigatus"
+          ],
+          "answer": 0,
+          "explanation": "Encapsulated budding yeast on India ink in an AIDS patient indicates Cryptococcus neoformans meningitis; it is also confirmed by cryptococcal antigen (CrAg) and treated with amphotericin B plus flucytosine."
+        },
+        {
+          "id": "e24",
+          "subject": "Microbiology",
+          "question": "A 25-year-old develops watery, non-bloody diarrhea described as 'rice-water stools' with severe dehydration after drinking contaminated water. The comma-shaped, oxidase-positive organism produces a toxin that acts by:",
+          "options": [
+            "Inhibiting the 60S ribosomal subunit",
+            "Inhibiting elongation factor 2",
+            "Blocking acetylcholine release",
+            "Activating adenylate cyclase via ADP-ribosylation of Gs"
+          ],
+          "answer": 3,
+          "explanation": "Vibrio cholerae toxin ADP-ribosylates the Gs alpha subunit, permanently activating adenylate cyclase and raising cAMP, causing massive chloride/water secretion (rice-water stools). EF-2 inhibition is diphtheria/Pseudomonas exotoxin A."
+        },
+        {
+          "id": "e25",
+          "subject": "Community Medicine",
+          "question": "In a screening test evaluation, increasing the cut-off value to require a higher result for a positive test will:",
+          "options": [
+            "Increase sensitivity and decrease specificity",
+            "Increase both sensitivity and specificity",
+            "Increase specificity and decrease sensitivity",
+            "Have no effect on either"
+          ],
+          "answer": 2,
+          "explanation": "Raising the diagnostic cut-off makes the test more stringent, so fewer false positives (higher specificity) but more false negatives (lower sensitivity). Sensitivity and specificity trade off inversely as the threshold moves."
+        },
+        {
+          "id": "e26",
+          "subject": "Community Medicine",
+          "question": "The infant mortality rate is defined as the number of deaths under 1 year of age per:",
+          "options": [
+            "1000 live births in the same year",
+            "1000 mid-year population",
+            "100000 live births",
+            "1000 women of reproductive age"
+          ],
+          "answer": 0,
+          "explanation": "IMR = deaths under 1 year per 1000 live births in a given year; it is a sensitive index of a community's health. Maternal mortality ratio uses 100000 live births as the denominator."
+        },
+        {
+          "id": "e27",
+          "subject": "Community Medicine",
+          "question": "According to the epidemiological triad, a factor that facilitates disease transmission by connecting the agent and host (e.g., mosquito for malaria) is termed the:",
+          "options": [
+            "Reservoir",
+            "Vector",
+            "Vehicle",
+            "Fomite"
+          ],
+          "answer": 1,
+          "explanation": "A vector is a living carrier (e.g., Anopheles mosquito) that transmits an infectious agent to a host. A reservoir maintains the agent, a vehicle is inanimate (food/water), and a fomite is a contaminated inanimate object."
+        },
+        {
+          "id": "e28",
+          "subject": "Anatomy",
+          "question": "A patient cannot abduct the arm beyond the initial 15 degrees and has weakness of external rotation. Injury to which nerve is most likely?",
+          "options": [
+            "Axillary nerve",
+            "Suprascapular nerve",
+            "Long thoracic nerve",
+            "Musculocutaneous nerve"
+          ],
+          "answer": 1,
+          "explanation": "The suprascapular nerve supplies supraspinatus (initiates abduction 0-15 degrees) and infraspinatus (external rotation). The axillary nerve supplies deltoid (abduction 15-90 degrees) and long thoracic supplies serratus anterior (winging)."
+        },
+        {
+          "id": "e29",
+          "subject": "Anatomy",
+          "question": "The structure that passes through the foramen ovale of the sphenoid bone is the:",
+          "options": [
+            "Maxillary nerve (V2)",
+            "Middle meningeal artery",
+            "Mandibular nerve (V3)",
+            "Internal carotid artery"
+          ],
+          "answer": 2,
+          "explanation": "The mandibular division of the trigeminal nerve (V3) exits through the foramen ovale. The maxillary nerve (V2) passes through foramen rotundum and the middle meningeal artery through foramen spinosum."
+        },
+        {
+          "id": "e30",
+          "subject": "Physiology",
+          "question": "During the cardiac cycle, the second heart sound (S2) corresponds to which event?",
+          "options": [
+            "Closure of the aortic and pulmonary (semilunar) valves",
+            "Closure of the mitral and tricuspid (AV) valves",
+            "Opening of the AV valves",
+            "Atrial contraction"
+          ],
+          "answer": 0,
+          "explanation": "S2 is produced by closure of the aortic and pulmonary valves at the onset of diastole. S1 corresponds to AV (mitral/tricuspid) valve closure at the start of systole, and atrial contraction produces the S4 when audible."
+        },
+        {
+          "id": "e31",
+          "subject": "Physiology",
+          "question": "The oxygen-hemoglobin dissociation curve shifts to the RIGHT (decreased affinity, promoting O2 unloading) with:",
+          "options": [
+            "Decreased 2,3-BPG",
+            "Carbon monoxide binding",
+            "Fetal hemoglobin",
+            "Increased CO2, increased H+ (low pH), and increased temperature"
+          ],
+          "answer": 3,
+          "explanation": "A rightward shift (Bohr effect) occurs with increased CO2, H+ (acidosis), temperature, and 2,3-BPG, favoring oxygen release to tissues. Fetal hemoglobin and CO shift the curve leftward, increasing affinity."
+        },
+        {
+          "id": "e32",
+          "subject": "Biochemistry",
+          "question": "A newborn develops cataracts, hepatomegaly, and E. coli sepsis after breast milk feeding. Reducing substances are present in urine but the glucose oxidase test is negative. The deficient enzyme is:",
+          "options": [
+            "Galactose-1-phosphate uridyltransferase",
+            "Fructokinase",
+            "Glucose-6-phosphate dehydrogenase",
+            "Phenylalanine hydroxylase"
+          ],
+          "answer": 0,
+          "explanation": "Classic galactosemia is due to galactose-1-phosphate uridyltransferase deficiency, causing accumulation of galactose (a reducing sugar not detected by glucose-specific oxidase), leading to cataracts, liver disease, and E. coli sepsis."
+        },
+        {
+          "id": "e33",
+          "subject": "Pediatrics",
+          "question": "A 2-year-old presents with an abdominal mass that crosses the midline, periorbital ecchymoses, opsoclonus-myoclonus, and elevated urinary vanillylmandelic acid (VMA). The most likely diagnosis is:",
+          "options": [
+            "Wilms tumor",
+            "Neuroblastoma",
+            "Hepatoblastoma",
+            "Rhabdomyosarcoma"
+          ],
+          "answer": 1,
+          "explanation": "Neuroblastoma is a catecholamine-secreting tumor (elevated VMA/HVA) that crosses the midline and causes periorbital 'raccoon eye' metastases and opsoclonus-myoclonus. Wilms tumor typically does not cross the midline and lacks catecholamine elevation."
+        },
+        {
+          "id": "e34",
+          "subject": "Forensic Medicine",
+          "question": "A body recovered from water shows fine white lather (froth) around the mouth and nostrils, and diatoms are found in the bone marrow. This finding is most consistent with:",
+          "options": [
+            "Postmortem submersion of a body",
+            "Strangulation",
+            "Antemortem drowning",
+            "Hanging"
+          ],
+          "answer": 2,
+          "explanation": "Fine persistent froth at the mouth/nostrils and diatoms in bone marrow (from inhaled water reaching systemic circulation while the heart still beats) indicate antemortem drowning. A body submerged after death shows no such vital reactions."
+        },
+        {
+          "id": "e35",
+          "subject": "ENT",
+          "question": "A 40-year-old woman has progressive conductive hearing loss, a normal tympanic membrane, and paradoxically hears better in noisy environments (paracusis of Willis). Otosclerosis characteristically fixes which structure?",
+          "options": [
+            "Malleus at the umbo",
+            "Tympanic membrane",
+            "Incus at the incudostapedial joint",
+            "Stapes footplate at the oval window"
+          ],
+          "answer": 3,
+          "explanation": "Otosclerosis causes fixation of the stapes footplate at the oval window, producing conductive hearing loss with an intact drum and paracusis willisii. Treatment is stapedectomy or a hearing aid; the malleus/incus are not the primary site."
+        },
+        {
+          "id": "e36",
+          "subject": "Ophthalmology",
+          "question": "A diabetic patient develops sudden painless loss of vision. Fundus examination shows a 'blood and thunder' appearance with diffuse retinal hemorrhages in all four quadrants and a swollen disc. The diagnosis is:",
+          "options": [
+            "Central retinal artery occlusion",
+            "Retinal detachment",
+            "Central retinal vein occlusion",
+            "Vitreous hemorrhage"
+          ],
+          "answer": 2,
+          "explanation": "A 'blood and thunder' fundus with widespread hemorrhages, dilated tortuous veins, and disc edema is central retinal vein occlusion. Central retinal artery occlusion instead shows a pale retina with a cherry-red spot and no hemorrhages."
+        }
+      ]
+    }
+  ]
+}
