@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEET PG 2026 — Admin</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand"><div class="logo">PG</div> Admin — Results on this device</div>
+    <div class="who">
+      <span id="whoName"></span>
+      <a class="btn secondary small" href="dashboard.html">Dashboard</a>
+      <button class="btn secondary small" onclick="Auth.logout()">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="section">
+      <p class="muted" style="margin-top:0">
+        This is a <b>client-only</b> app: it only shows attempts saved in <b>this</b> browser.
+        To collect results from students, ask each student to use <b>Export</b> on their result
+        screen and send you the file. (For a true central gradebook across devices, add a
+        Firebase / Google-Sheet backend — see README.)
+      </p>
+      <button class="btn small" id="expAll">Export all results (CSV)</button>
+    </div>
+    <div class="section">
+      <h3 class="page-title" style="font-size:17px">All attempts on this device</h3>
+      <div id="tableWrap"><p class="muted">Loading…</p></div>
+    </div>
+  </div>
+
+  <script src="js/users.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/storage.js"></script>
+  <script>
+    var user = Auth.requireAuth();
+    if (user) {
+      document.getElementById("whoName").textContent = "👤 " + user.name;
+      if (!Auth.isAdmin()) { document.getElementById("whoName").textContent += " (view: your own)"; }
+
+      var all = Store.getAllAttemptsFlat();
+      // Non-admins only see their own attempts.
+      if (!Auth.isAdmin()) all = all.filter(function (a) { return a.studentId === user.id; });
+      all.sort(function (x, y) { return new Date(y.submittedAt) - new Date(x.submittedAt); });
+
+      function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+      function csvCell(v){v=String(v==null?"":v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}
+
+      var wrap = document.getElementById("tableWrap");
+      if (!all.length) {
+        wrap.innerHTML = '<p class="muted">No attempts recorded on this device yet.</p>';
+      } else {
+        var h = '<table><thead><tr><th>Student</th><th>ID</th><th>Test</th><th>Marks</th>' +
+                '<th>Correct</th><th>Wrong</th><th>Skipped</th><th>Submitted</th><th></th></tr></thead><tbody>';
+        all.forEach(function (a) {
+          h += '<tr><td>' + esc(a.studentName) + '</td><td>' + esc(a.studentId) + '</td><td>' +
+               esc(a.setTitle) + '</td><td><b>' + a.marks + '/' + a.maxMarks + '</b></td><td>' +
+               a.correct + '</td><td>' + a.wrong + '</td><td>' + a.unattempted + '</td><td>' +
+               new Date(a.submittedAt).toLocaleString() + '</td>' +
+               '<td><a class="small" href="result.html?attempt=' + encodeURIComponent(a.attemptId) + '">view</a></td></tr>';
+        });
+        h += '</tbody></table>';
+        wrap.innerHTML = h;
+      }
+
+      document.getElementById("expAll").addEventListener("click", function () {
+        var rows = [["Student","StudentID","Test","SetID","Marks","MaxMarks","Correct","Wrong","Unattempted","SubmittedAt","AutoSubmitted"]];
+        all.forEach(function (a) {
+          rows.push([a.studentName,a.studentId,a.setTitle,a.setId,a.marks,a.maxMarks,
+                     a.correct,a.wrong,a.unattempted,a.submittedAt,a.autoSubmitted]);
+        });
+        var csv = rows.map(function (r){return r.map(csvCell).join(",");}).join("\n");
+        var blob = new Blob([csv], {type:"text/csv"});
+        var url = URL.createObjectURL(blob);
+        var link = document.createElement("a");
+        link.href = url; link.download = "neetpg_all_results.csv";
+        document.body.appendChild(link); link.click(); document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "exam": "NEET PG 2026 — Practice",
+  "pattern": {
+    "questionsPerSection": 36,
+    "durationMinutes": 42,
+    "markCorrect": 4,
+    "markWrong": -1,
+    "markUnattempted": 0,
+    "note": "Real NEET PG 2026: 180 Qs in 5 sections of 36, each section time-bound (42 min). Each set here = one such section."
+  },
+  "sets": [
+    { "id": "set-01", "title": "NEET PG 2026 — Mock Test 1", "count": 36, "durationMinutes": 42 },
+    { "id": "set-02", "title": "NEET PG 2026 — Mock Test 2", "count": 36, "durationMinutes": 42 },
+    { "id": "set-03", "title": "NEET PG 2026 — Mock Test 3", "count": 36, "durationMinutes": 42 },
+    { "id": "set-04", "title": "NEET PG 2026 — Mock Test 4", "count": 36, "durationMinutes": 42 },
+    { "id": "set-05", "title": "NEET PG 2026 — Mock Test 5", "count": 36, "durationMinutes": 42 },
+    { "id": "set-06", "title": "NEET PG 2026 — Mock Test 6", "count": 36, "durationMinutes": 42 },
+    { "id": "set-07", "title": "NEET PG 2026 — Mock Test 7", "count": 36, "durationMinutes": 42 },
+    { "id": "set-08", "title": "NEET PG 2026 — Mock Test 8", "count": 36, "durationMinutes": 42 },
+    { "id": "set-09", "title": "NEET PG 2026 — Mock Test 9", "count": 36, "durationMinutes": 42 },
+    { "id": "set-10", "title": "NEET PG 2026 — Mock Test 10", "count": 36, "durationMinutes": 42 }
+  ]
+}

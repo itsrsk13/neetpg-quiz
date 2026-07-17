@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEET PG 2026 Quiz — Login</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="login-wrap">
+    <div class="card login-card">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px">
+        <div class="topbar" style="padding:0;background:none;box-shadow:none">
+          <div class="brand" style="color:var(--nb-blue)">
+            <div class="logo">PG</div>
+          </div>
+        </div>
+        <div>
+          <h1 style="margin:0">NEET PG 2026</h1>
+          <div class="muted small">Practice Test Portal</div>
+        </div>
+      </div>
+      <p class="sub">Sign in with the ID &amp; password shared by your mentor.</p>
+      <form id="loginForm" autocomplete="off">
+        <div class="field">
+          <label for="uid">Student ID</label>
+          <input id="uid" type="text" placeholder="e.g. student1" required>
+        </div>
+        <div class="field">
+          <label for="pwd">Password</label>
+          <input id="pwd" type="password" placeholder="••••••" required>
+        </div>
+        <div class="err" id="err"></div>
+        <button class="btn" type="submit" style="width:100%">Login</button>
+      </form>
+      <p class="muted small center" style="margin-top:16px">
+        180 questions • 5 sections × 36 • 42 min each • +4 / −1 marking
+      </p>
+    </div>
+  </div>
+
+  <script src="js/users.js"></script>
+  <script src="js/auth.js"></script>
+  <script>
+    // If already logged in, go straight to dashboard.
+    if (window.Auth.getCurrentUser()) window.location.href = "dashboard.html";
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var id = document.getElementById("uid").value;
+      var pw = document.getElementById("pwd").value;
+      var s = window.Auth.login(id, pw);
+      if (s) { window.location.href = "dashboard.html"; }
+      else { document.getElementById("err").textContent = "Invalid ID or password. Please try again."; }
+    });
+  </script>
+</body>
+</html>

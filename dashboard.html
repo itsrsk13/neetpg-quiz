@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEET PG 2026 — Dashboard</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand"><div class="logo">PG</div> NEET PG 2026 Practice</div>
+    <div class="who">
+      <span id="whoName"></span>
+      <a id="adminLink" class="btn ghost small hidden" href="admin.html">Admin</a>
+      <button class="btn secondary small" onclick="Auth.logout()">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2 class="page-title">Your Test Sets</h2>
+    <p class="muted">Take them one at a time, at your own pace. Each set is a timed
+       36-question session that mirrors the real NEET PG 2026 pattern.</p>
+
+    <div class="section" id="summaryBox">
+      <div class="stat-row">
+        <div class="stat"><div class="n" id="sTaken">0</div><div class="l">Tests attempted</div></div>
+        <div class="stat"><div class="n" id="sAvg">—</div><div class="l">Average marks</div></div>
+        <div class="stat"><div class="n" id="sBest">—</div><div class="l">Best marks</div></div>
+      </div>
+    </div>
+
+    <div id="grid" class="grid"></div>
+  </div>
+
+  <script src="js/users.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/storage.js"></script>
+  <script>
+    var user = Auth.requireAuth();
+    if (user) {
+      document.getElementById("whoName").textContent = "👤 " + user.name;
+      if (Auth.isAdmin()) document.getElementById("adminLink").classList.remove("hidden");
+
+      fetch("data/manifest.json").then(function (r) { return r.json(); }).then(function (manifest) {
+        var grid = document.getElementById("grid");
+        var attempts = Store.getAttempts(user.id);
+        var totalMarks = 0, taken = 0, best = -Infinity;
+
+        manifest.sets.forEach(function (set) {
+          var b = Store.getBestForSet(user.id, set.id);
+          var count = attempts.filter(function (a) { return a.setId === set.id; }).length;
+          if (b) { totalMarks += b.marks; taken++; if (b.marks > best) best = b.marks; }
+
+          var maxMarks = set.count * 4;
+          var statusHtml = b
+            ? '<span class="badge done">Best: ' + b.marks + '/' + maxMarks + '</span>'
+            : '<span class="badge new">Not attempted</span>';
+          var btnLabel = b ? "Re-take" : "Start Test";
+
+          var card = document.createElement("div");
+          card.className = "test-card";
+          card.innerHTML =
+            '<div style="display:flex;justify-content:space-between;align-items:start;gap:8px">' +
+              '<h3>' + set.title + '</h3>' + statusHtml + '</div>' +
+            '<div class="meta">' + set.count + ' questions &middot; ' + set.durationMinutes + ' min &middot; +4 / −1</div>' +
+            (count ? '<div class="meta small">Attempts: ' + count + '</div>' : '') +
+            '<div class="row">' +
+              '<a class="btn" href="quiz.html?set=' + encodeURIComponent(set.id) + '">' + btnLabel + '</a>' +
+              (b ? '<a class="btn ghost small" href="result.html?attempt=' + encodeURIComponent(b.attemptId) + '">View last</a>' : '') +
+            '</div>';
+          grid.appendChild(card);
+        });
+
+        document.getElementById("sTaken").textContent = taken;
+        document.getElementById("sAvg").textContent = taken ? Math.round(totalMarks / taken) : "—";
+        document.getElementById("sBest").textContent = taken ? best : "—";
+      }).catch(function (e) {
+        document.getElementById("grid").innerHTML =
+          '<p class="err">Could not load tests. If you opened this file directly, ' +
+          'run a local server (see README) or use the deployed site.</p>';
+      });
+    }
+  </script>
+</body>
+</html>

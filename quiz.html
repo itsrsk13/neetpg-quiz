@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEET PG 2026 — Test</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand"><div class="logo">PG</div> <span id="setTitle">Loading…</span></div>
+    <div class="who"><span id="whoName"></span></div>
+  </div>
+
+  <div class="quiz-shell" id="shell">
+    <div class="quiz-main">
+      <div class="qmeta">
+        <div>
+          <span class="qnum" id="qPos"></span>
+          <span class="subject" id="qSubject"></span>
+        </div>
+        <div class="timer" id="timer">--:--</div>
+      </div>
+      <div class="qtext" id="qText"></div>
+      <div class="options" id="options"></div>
+      <div class="quiz-actions">
+        <button class="btn ghost" id="clearBtn">Clear Response</button>
+        <button class="btn purple" id="markBtn">Mark for Review &amp; Next</button>
+        <button class="btn green" id="saveNextBtn">Save &amp; Next</button>
+        <button class="btn red" id="submitBtn" style="margin-left:auto">Submit Test</button>
+      </div>
+    </div>
+
+    <div class="quiz-side">
+      <div class="palette-title">Question Palette</div>
+      <div class="legend">
+        <span><i class="dot answered"></i> Answered</span>
+        <span><i class="dot notans"></i> Not answered</span>
+        <span><i class="dot marked"></i> Marked</span>
+        <span><i class="dot notvis"></i> Not visited</span>
+      </div>
+      <div class="palette" id="palette"></div>
+    </div>
+  </div>
+
+  <script src="js/users.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

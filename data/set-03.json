@@ -1,0 +1,475 @@
+{
+  "id": "set-03",
+  "title": "NEET PG 2026 — Mock Test 3",
+  "durationMinutes": 42,
+  "questions": [
+    {
+      "id": "q1",
+      "subject": "Medicine",
+      "question": "A 58-year-old man presents with crushing central chest pain for 40 minutes. ECG shows ST elevation in leads II, III, and aVF. Which additional lead should be recorded to assess right ventricular involvement?",
+      "options": [
+        "V4R",
+        "V7",
+        "aVL",
+        "V1 only"
+      ],
+      "answer": 0,
+      "explanation": "Inferior wall MI (II, III, aVF) warrants right-sided leads; V4R best detects RV infarction. V7 assesses posterior wall, aVL is a high-lateral lead, and V1 alone is insufficient."
+    },
+    {
+      "id": "q2",
+      "subject": "Medicine",
+      "question": "A 30-year-old woman has weight loss, palpitations, and a diffuse goitre with a bruit. TSH is suppressed and there is bilateral proptosis. What is the most specific antibody?",
+      "options": [
+        "Anti-thyroglobulin",
+        "Anti-TPO",
+        "TSH receptor antibody (TRAb)",
+        "Anti-Na/I symporter"
+      ],
+      "answer": 2,
+      "explanation": "Graves' disease is caused by stimulating TSH receptor antibodies (TRAb), which are most specific. Anti-TPO and anti-thyroglobulin are more typical of Hashimoto's and are nonspecific."
+    },
+    {
+      "id": "q3",
+      "subject": "Medicine",
+      "question": "A diabetic presents with Kussmaul breathing, blood glucose 480 mg/dL, pH 7.1, and positive urine ketones. After fluids, what is the immediate priority before starting insulin infusion?",
+      "options": [
+        "Give sodium bicarbonate",
+        "Correct serum potassium if <3.3 mEq/L",
+        "Start broad-spectrum antibiotics",
+        "Administer glucagon"
+      ],
+      "answer": 1,
+      "explanation": "In DKA, insulin drives K+ intracellularly; if K+ <3.3 mEq/L, insulin can cause fatal hypokalaemia, so potassium is replaced first. Bicarbonate is reserved for pH <6.9, and glucagon would worsen hyperglycaemia."
+    },
+    {
+      "id": "q4",
+      "subject": "Medicine",
+      "question": "A 65-year-old presents with acute severe dyspnoea, pink frothy sputum, and bilateral crepitations. BP is 190/110 mmHg. Which drug provides the fastest symptomatic relief in acute cardiogenic pulmonary oedema?",
+      "options": [
+        "Oral metoprolol",
+        "Oral digoxin",
+        "IV amiodarone",
+        "IV nitroglycerin"
+      ],
+      "answer": 3,
+      "explanation": "IV nitroglycerin rapidly reduces preload/afterload in flash pulmonary oedema with hypertension. Beta-blockers and digoxin do not relieve acute congestion quickly, and amiodarone is for arrhythmias."
+    },
+    {
+      "id": "q5",
+      "subject": "Medicine",
+      "question": "A 25-year-old man has recurrent episodes of haemoptysis and haematuria. Renal biopsy shows linear IgG deposition along the glomerular basement membrane. What is the target antigen?",
+      "options": [
+        "PLA2R",
+        "DNA topoisomerase",
+        "Alpha-3 chain of type IV collagen",
+        "Phospholipid"
+      ],
+      "answer": 2,
+      "explanation": "Goodpasture (anti-GBM) disease targets the alpha-3 chain of type IV collagen, giving linear IgG deposition. PLA2R is the target in membranous nephropathy."
+    },
+    {
+      "id": "q6",
+      "subject": "Medicine",
+      "question": "A 40-year-old alcoholic presents with confusion, ophthalmoplegia, and ataxia. Which is the immediate management?",
+      "options": [
+        "IV thiamine before glucose",
+        "IV glucose then thiamine",
+        "Oral folic acid",
+        "IV magnesium only"
+      ],
+      "answer": 0,
+      "explanation": "Wernicke encephalopathy requires thiamine before glucose, since a glucose load can precipitate or worsen the deficiency. Folate and magnesium alone do not treat the acute triad."
+    },
+    {
+      "id": "q7",
+      "subject": "Surgery",
+      "question": "A 55-year-old man with painless progressive obstructive jaundice has a palpable, non-tender gallbladder. Which law explains this finding?",
+      "options": [
+        "Charcot's triad",
+        "Reynolds pentad",
+        "Saint's triad",
+        "Courvoisier's law"
+      ],
+      "answer": 3,
+      "explanation": "Courvoisier's law: a palpable non-tender gallbladder with jaundice suggests a cause other than stones (e.g., periampullary/pancreatic head carcinoma). Charcot's triad and Reynolds pentad describe cholangitis."
+    },
+    {
+      "id": "q8",
+      "subject": "Surgery",
+      "question": "A 22-year-old presents with 6 hours of periumbilical pain now localized to the right iliac fossa with McBurney point tenderness. What is the best initial imaging in an adult male?",
+      "options": [
+        "Plain abdominal X-ray",
+        "Ultrasound / CT abdomen",
+        "MRI abdomen",
+        "Barium enema"
+      ],
+      "answer": 1,
+      "explanation": "Acute appendicitis is best confirmed with ultrasound or CT; CT is highly sensitive in adults. Plain films and barium studies have poor yield, and MRI is reserved for pregnancy."
+    },
+    {
+      "id": "q9",
+      "subject": "Surgery",
+      "question": "A 60-year-old smoker has a 6.0 cm infrarenal abdominal aortic aneurysm found incidentally. What is the recommended management?",
+      "options": [
+        "Elective repair (open or EVAR)",
+        "Observation with annual scan",
+        "Beta-blocker and repeat scan in 5 years",
+        "No intervention unless symptomatic"
+      ],
+      "answer": 0,
+      "explanation": "AAA ≥5.5 cm warrants elective repair due to high rupture risk. Surveillance is appropriate only for smaller aneurysms (<5.5 cm)."
+    },
+    {
+      "id": "q10",
+      "subject": "Surgery",
+      "question": "A patient with a large bleeding gastric ulcer on the lesser curvature is bleeding from erosion of which artery?",
+      "options": [
+        "Gastroduodenal artery",
+        "Splenic artery",
+        "Superior mesenteric artery",
+        "Left gastric artery"
+      ],
+      "answer": 3,
+      "explanation": "Lesser-curvature gastric ulcers erode the left gastric artery. The gastroduodenal artery is classically eroded by posterior duodenal ulcers."
+    },
+    {
+      "id": "q11",
+      "subject": "Surgery",
+      "question": "A 45-year-old presents with severe epigastric pain radiating to the back, vomiting, and serum lipase 5 times the upper limit. Which scoring system predicts severity of acute pancreatitis?",
+      "options": [
+        "Child-Pugh score",
+        "Glasgow Coma Scale",
+        "Ranson's criteria",
+        "Alvarado score"
+      ],
+      "answer": 2,
+      "explanation": "Ranson's criteria assess acute pancreatitis severity. Child-Pugh grades cirrhosis, GCS grades consciousness, and Alvarado score is for appendicitis."
+    },
+    {
+      "id": "q12",
+      "subject": "Obstetrics & Gynecology",
+      "question": "A 32-week pregnant woman presents with BP 165/115 mmHg, headache, and 3+ proteinuria. Which drug is first-line to prevent eclamptic seizures?",
+      "options": [
+        "Phenytoin",
+        "Magnesium sulfate",
+        "Diazepam",
+        "Levetiracetam"
+      ],
+      "answer": 1,
+      "explanation": "Magnesium sulfate is the drug of choice for seizure prophylaxis and treatment in severe pre-eclampsia/eclampsia. Phenytoin and diazepam are inferior for this indication."
+    },
+    {
+      "id": "q13",
+      "subject": "Obstetrics & Gynecology",
+      "question": "A woman at 30 weeks presents with painless, bright-red vaginal bleeding. Ultrasound shows the placenta covering the internal os. What is the diagnosis?",
+      "options": [
+        "Placental abruption",
+        "Vasa previa",
+        "Uterine rupture",
+        "Placenta previa"
+      ],
+      "answer": 3,
+      "explanation": "Painless bright-red bleeding with placenta over the os is placenta previa. Abruption is typically painful with a tense uterus; vasa previa bleeding follows membrane rupture."
+    },
+    {
+      "id": "q14",
+      "subject": "Obstetrics & Gynecology",
+      "question": "During the third stage of labour a woman has brisk bleeding; the uterus is soft and boggy despite delivery of the placenta. What is the first-line uterotonic?",
+      "options": [
+        "Oxytocin",
+        "Methylergometrine in hypertensives",
+        "Carboprost in asthmatics",
+        "Tranexamic acid alone"
+      ],
+      "answer": 0,
+      "explanation": "Uterine atony (most common cause of PPH) is treated first with oxytocin. Methylergometrine is contraindicated in hypertension and carboprost in asthma."
+    },
+    {
+      "id": "q15",
+      "subject": "Obstetrics & Gynecology",
+      "question": "A 28-year-old at 39 weeks has a fetal heart tracing showing recurrent late decelerations with minimal variability. What does this most likely indicate?",
+      "options": [
+        "Head compression",
+        "Uteroplacental insufficiency",
+        "Cord compression",
+        "Normal variant"
+      ],
+      "answer": 1,
+      "explanation": "Late decelerations reflect uteroplacental insufficiency (fetal hypoxia). Early decelerations are from head compression and variable decelerations from cord compression."
+    },
+    {
+      "id": "q16",
+      "subject": "Pathology",
+      "question": "A biopsy of a breast lump shows sheets of cells with loss of E-cadherin and a single-file infiltrative pattern. What is the diagnosis?",
+      "options": [
+        "Invasive ductal carcinoma",
+        "Medullary carcinoma",
+        "Invasive lobular carcinoma",
+        "Mucinous carcinoma"
+      ],
+      "answer": 2,
+      "explanation": "Loss of E-cadherin with single-file infiltration is characteristic of invasive lobular carcinoma. Ductal carcinoma forms ducts/nests and retains E-cadherin."
+    },
+    {
+      "id": "q17",
+      "subject": "Pathology",
+      "question": "A peripheral blood smear shows numerous smudge cells and mature lymphocytes; flow cytometry is CD5+ CD23+. What is the most likely diagnosis?",
+      "options": [
+        "Acute lymphoblastic leukaemia",
+        "Hairy cell leukaemia",
+        "Chronic lymphocytic leukaemia",
+        "Follicular lymphoma"
+      ],
+      "answer": 2,
+      "explanation": "Smudge cells with CD5+/CD23+ mature B cells define CLL/SLL. ALL shows blasts, and hairy cell leukaemia is TRAP+ CD11c+ CD103+."
+    },
+    {
+      "id": "q18",
+      "subject": "Pathology",
+      "question": "Which tumour marker is most useful for monitoring recurrence of medullary carcinoma of the thyroid?",
+      "options": [
+        "Thyroglobulin",
+        "Alpha-fetoprotein",
+        "CA-125",
+        "Calcitonin"
+      ],
+      "answer": 3,
+      "explanation": "Medullary thyroid carcinoma arises from parafollicular C cells and secretes calcitonin, the key marker. Thyroglobulin monitors differentiated (papillary/follicular) carcinoma."
+    },
+    {
+      "id": "q19",
+      "subject": "Pharmacology",
+      "question": "A patient on warfarin needs urgent reversal before emergency surgery. Which agent provides the most rapid correction of the INR?",
+      "options": [
+        "Prothrombin complex concentrate (PCC)",
+        "Vitamin K orally",
+        "Fresh frozen plasma",
+        "Protamine sulfate"
+      ],
+      "answer": 0,
+      "explanation": "PCC rapidly replaces vitamin-K-dependent factors and reverses warfarin fastest. Oral vitamin K is slow, FFP requires large volumes, and protamine reverses heparin, not warfarin."
+    },
+    {
+      "id": "q20",
+      "subject": "Pharmacology",
+      "question": "A patient develops a dry cough after starting an antihypertensive. Which drug class is responsible, and what is the mechanism?",
+      "options": [
+        "ARBs; bradykinin accumulation",
+        "ACE inhibitors; bradykinin accumulation",
+        "Calcium channel blockers; reflex tachycardia",
+        "Thiazides; hypokalaemia"
+      ],
+      "answer": 1,
+      "explanation": "ACE inhibitors reduce bradykinin breakdown, causing a dry cough. ARBs do not raise bradykinin and are the usual substitute."
+    },
+    {
+      "id": "q21",
+      "subject": "Pharmacology",
+      "question": "Which antitubercular drug most commonly causes a dose-dependent optic neuritis with loss of red-green colour vision?",
+      "options": [
+        "Isoniazid",
+        "Ethambutol",
+        "Rifampicin",
+        "Pyrazinamide"
+      ],
+      "answer": 1,
+      "explanation": "Ethambutol causes dose-related optic neuritis with red-green dyschromatopsia. Isoniazid causes peripheral neuropathy and rifampicin causes orange discoloration of secretions."
+    },
+    {
+      "id": "q22",
+      "subject": "Microbiology",
+      "question": "A 4-year-old unimmunized child has a grey pseudomembrane over the tonsils and a bull neck. Which organism produces the toxin responsible?",
+      "options": [
+        "Streptococcus pyogenes",
+        "Bordetella pertussis",
+        "Corynebacterium diphtheriae",
+        "Haemophilus influenzae"
+      ],
+      "answer": 2,
+      "explanation": "The grey pseudomembrane and bull neck are classic diphtheria, caused by toxin-producing Corynebacterium diphtheriae. The toxin inhibits protein synthesis via EF-2 ADP-ribosylation."
+    },
+    {
+      "id": "q23",
+      "subject": "Microbiology",
+      "question": "A febrile patient returning from a malaria-endemic area has a blood smear showing banana-shaped gametocytes. Which species is implicated?",
+      "options": [
+        "Plasmodium vivax",
+        "Plasmodium ovale",
+        "Plasmodium malariae",
+        "Plasmodium falciparum"
+      ],
+      "answer": 3,
+      "explanation": "Crescent/banana-shaped gametocytes are diagnostic of Plasmodium falciparum. The other species have round gametocytes."
+    },
+    {
+      "id": "q24",
+      "subject": "Microbiology",
+      "question": "Which biochemical test is used to differentiate Staphylococcus aureus from coagulase-negative staphylococci?",
+      "options": [
+        "Coagulase test",
+        "Catalase test",
+        "Oxidase test",
+        "Optochin sensitivity"
+      ],
+      "answer": 0,
+      "explanation": "The coagulase test (clumping/tube coagulase) distinguishes S. aureus (positive) from CoNS. Catalase separates staph from strep, and optochin tests pneumococci."
+    },
+    {
+      "id": "q25",
+      "subject": "Community Medicine",
+      "question": "In a 2x2 table for a diagnostic test, which value represents the proportion of truly diseased people correctly identified by the test?",
+      "options": [
+        "Specificity",
+        "Positive predictive value",
+        "Negative predictive value",
+        "Sensitivity"
+      ],
+      "answer": 3,
+      "explanation": "Sensitivity = TP/(TP+FN), the ability to correctly identify those with disease. Specificity refers to those without disease, and predictive values depend on prevalence."
+    },
+    {
+      "id": "q26",
+      "subject": "Community Medicine",
+      "question": "Under India's Universal Immunization Programme, at what age is the first dose of measles-containing vaccine (MCV1) recommended?",
+      "options": [
+        "At birth",
+        "9-12 months",
+        "6 weeks",
+        "5 years"
+      ],
+      "answer": 1,
+      "explanation": "MCV1 is given at 9-12 months in India. BCG/OPV/HepB are given at birth and the pentavalent series starts at 6 weeks."
+    },
+    {
+      "id": "q27",
+      "subject": "Community Medicine",
+      "question": "Which epidemiological study design is best suited to investigate the cause of an acute food-poisoning outbreak at a wedding?",
+      "options": [
+        "Retrospective cohort or case-control study",
+        "Cohort study",
+        "Randomized controlled trial",
+        "Ecological study"
+      ],
+      "answer": 0,
+      "explanation": "For point-source outbreaks in a defined group, a retrospective cohort (attack rates) or case-control study rapidly identifies the offending food. RCTs are unethical and impractical here."
+    },
+    {
+      "id": "q28",
+      "subject": "Anatomy",
+      "question": "A patient cannot abduct the arm beyond the initial 15 degrees. Injury to which nerve/muscle is responsible for initiating abduction?",
+      "options": [
+        "Axillary nerve / deltoid",
+        "Long thoracic nerve / serratus anterior",
+        "Suprascapular nerve / supraspinatus",
+        "Spinal accessory / trapezius"
+      ],
+      "answer": 2,
+      "explanation": "The supraspinatus (suprascapular nerve) initiates the first 15 degrees of abduction; the deltoid (axillary nerve) takes over from 15 to 90 degrees."
+    },
+    {
+      "id": "q29",
+      "subject": "Anatomy",
+      "question": "Which structure passes through the foramen ovale of the sphenoid bone?",
+      "options": [
+        "Maxillary nerve (V2)",
+        "Mandibular nerve (V3)",
+        "Middle meningeal artery",
+        "Internal carotid artery"
+      ],
+      "answer": 1,
+      "explanation": "The mandibular nerve (V3) exits through the foramen ovale. V2 passes through foramen rotundum, and the middle meningeal artery goes through foramen spinosum."
+    },
+    {
+      "id": "q30",
+      "subject": "Physiology",
+      "question": "Which part of the nephron is responsible for reabsorbing the largest fraction of filtered sodium and water?",
+      "options": [
+        "Thick ascending limb",
+        "Distal convoluted tubule",
+        "Collecting duct",
+        "Proximal convoluted tubule"
+      ],
+      "answer": 3,
+      "explanation": "The proximal convoluted tubule reabsorbs about 65% of filtered Na+ and water. The thick ascending limb, DCT, and collecting duct handle smaller, regulated fractions."
+    },
+    {
+      "id": "q31",
+      "subject": "Physiology",
+      "question": "During which phase of the cardiac cycle are all four heart valves closed and ventricular volume constant?",
+      "options": [
+        "Rapid ejection",
+        "Rapid filling",
+        "Isovolumetric contraction",
+        "Atrial systole"
+      ],
+      "answer": 2,
+      "explanation": "In isovolumetric contraction, all valves are shut and volume is constant while pressure rises. During ejection and filling, semilunar or AV valves are open respectively."
+    },
+    {
+      "id": "q32",
+      "subject": "Biochemistry",
+      "question": "A child presents with hepatomegaly, fasting hypoglycaemia, and lactic acidosis. Enzyme assay shows deficient glucose-6-phosphatase. Which disorder is this?",
+      "options": [
+        "von Gierke disease (Type I GSD)",
+        "Pompe disease",
+        "McArdle disease",
+        "Cori disease"
+      ],
+      "answer": 0,
+      "explanation": "Glucose-6-phosphatase deficiency causes von Gierke disease (GSD I) with fasting hypoglycaemia, hepatomegaly, and lactic acidosis. Pompe is acid maltase deficiency and McArdle affects muscle phosphorylase."
+    },
+    {
+      "id": "q33",
+      "subject": "Pediatrics",
+      "question": "A neonate develops bilious vomiting on day 2 of life. An upper GI contrast study shows the duodenojejunal junction on the right side. What is the diagnosis?",
+      "options": [
+        "Malrotation with midgut volvulus",
+        "Hypertrophic pyloric stenosis",
+        "Duodenal atresia",
+        "Necrotizing enterocolitis"
+      ],
+      "answer": 0,
+      "explanation": "Bilious vomiting with an abnormally placed DJ flexure indicates malrotation with midgut volvulus, a surgical emergency. Pyloric stenosis causes non-bilious vomiting; duodenal atresia shows a double bubble."
+    },
+    {
+      "id": "q34",
+      "subject": "Forensic Medicine",
+      "question": "A body recovered from water shows fine white lathery froth at the mouth and nostrils. What does this finding indicate?",
+      "options": [
+        "Postmortem submersion only",
+        "Strangulation",
+        "Antemortem drowning",
+        "Decomposition artefact"
+      ],
+      "answer": 2,
+      "explanation": "Fine, tenacious, white leathery froth (from water, air, and surfactant churning) at the mouth/nostrils indicates antemortem drowning. It does not form if the body was submerged after death."
+    },
+    {
+      "id": "q35",
+      "subject": "ENT",
+      "question": "A 40-year-old presents with episodic vertigo lasting hours, fluctuating sensorineural hearing loss, tinnitus, and aural fullness. What is the likely diagnosis?",
+      "options": [
+        "Benign paroxysmal positional vertigo",
+        "Vestibular neuritis",
+        "Acoustic neuroma",
+        "Meniere's disease"
+      ],
+      "answer": 3,
+      "explanation": "The tetrad of episodic vertigo, fluctuating hearing loss, tinnitus, and aural fullness is Meniere's disease (endolymphatic hydrops). BPPV vertigo lasts seconds and vestibular neuritis lacks hearing loss."
+    },
+    {
+      "id": "q36",
+      "subject": "Ophthalmology",
+      "question": "A patient with sudden painful loss of vision has a red eye, mid-dilated fixed pupil, a hazy cornea, and a rock-hard eyeball. What is the diagnosis?",
+      "options": [
+        "Open-angle glaucoma",
+        "Acute angle-closure glaucoma",
+        "Anterior uveitis",
+        "Central retinal vein occlusion"
+      ],
+      "answer": 1,
+      "explanation": "A painful red eye with mid-dilated fixed pupil, corneal haze, and very high IOP is acute angle-closure glaucoma. Open-angle glaucoma is painless and uveitis causes a small pupil."
+    }
+  ]
+}
