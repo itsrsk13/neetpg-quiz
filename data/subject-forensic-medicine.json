@@ -1,0 +1,483 @@
+{
+  "id": "subject-forensic-medicine",
+  "title": "Subject Practice — Forensic Medicine",
+  "category": "subject",
+  "subject": "Forensic Medicine",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Forensic Medicine",
+      "questions": [
+        {
+          "id": "q1",
+          "subject": "Forensic Medicine",
+          "question": "Rigor mortis typically first appears in which group of muscles?",
+          "options": [
+            "Large muscles of the lower limbs",
+            "Involuntary muscles of the intestine",
+            "Small involuntary muscles such as those of the eyelids and myocardium",
+            "Muscles of mastication only"
+          ],
+          "answer": 2,
+          "explanation": "Rigor mortis begins in involuntary muscles (heart) and small muscles first, becoming clinically evident in the eyelids and small muscles of the face, then progressing to larger muscles (Nysten's rule of descent). It is due to depletion of ATP causing actin-myosin binding."
+        },
+        {
+          "id": "q2",
+          "subject": "Forensic Medicine",
+          "question": "In a body found in a temperate environment, postmortem hypostasis (lividity) usually becomes fixed after approximately:",
+          "options": [
+            "30 minutes",
+            "24 hours",
+            "48 hours",
+            "6 to 8 hours"
+          ],
+          "answer": 3,
+          "explanation": "Postmortem lividity starts within 30 minutes to 2 hours, becomes well developed by 4 hours, and typically becomes 'fixed' (does not shift on repositioning) by about 6 to 8 hours due to diffusion of haemoglobin into tissues and clotting/stasis."
+        },
+        {
+          "id": "q3",
+          "subject": "Forensic Medicine",
+          "question": "A cherry-red colour of postmortem lividity is most characteristic of death due to:",
+          "options": [
+            "Carbon monoxide poisoning",
+            "Hydrogen sulphide poisoning",
+            "Aniline poisoning",
+            "Potassium chlorate poisoning"
+          ],
+          "answer": 0,
+          "explanation": "Carbon monoxide binds haemoglobin to form cherry-red carboxyhaemoglobin, producing bright cherry-red lividity. Cyanide also gives a bright red/pink hue. Hydrogen sulphide gives greenish, and aniline/nitrites/chlorates cause brownish (chocolate) discolouration from methaemoglobin."
+        },
+        {
+          "id": "q4",
+          "subject": "Forensic Medicine",
+          "question": "The earliest external sign of decomposition (putrefaction) in a body lying in air is:",
+          "options": [
+            "Greenish discolouration over the right iliac fossa",
+            "Marbling of superficial veins",
+            "Bloating of the face",
+            "Skin slippage and blister formation"
+          ],
+          "answer": 0,
+          "explanation": "The first visible sign of putrefaction is greenish discolouration of the skin over the right iliac fossa (caecum), appearing around 12 to 24 hours in temperate climates, due to sulphaemoglobin formed by bacterial action. Marbling and bloating occur later."
+        },
+        {
+          "id": "q5",
+          "subject": "Forensic Medicine",
+          "question": "Adipocere formation requires which of the following conditions?",
+          "options": [
+            "A dry, warm and well-ventilated environment",
+            "Freezing temperatures below 0 degrees Celsius",
+            "Presence of abundant maggot activity",
+            "Moisture and a warm anaerobic environment"
+          ],
+          "answer": 3,
+          "explanation": "Adipocere (saponification) is the hydrolysis and hydrogenation of body fat into a greasy, waxy substance. It requires moisture, warmth and anaerobic conditions (e.g. bodies in water or damp soil). Dry ventilated conditions favour mummification instead."
+        },
+        {
+          "id": "q6",
+          "subject": "Forensic Medicine",
+          "question": "In estimating time since death, a corrected core body temperature nomogram is most classically associated with:",
+          "options": [
+            "Casper's dictum",
+            "Nysten's rule",
+            "Taylor's rule",
+            "Henssge's nomogram"
+          ],
+          "answer": 3,
+          "explanation": "Henssge's nomogram uses rectal temperature, ambient temperature and body weight (with correction factors) to estimate time since death based on the sigmoid cooling curve. Casper's dictum compares decomposition rates in air, water and soil."
+        },
+        {
+          "id": "q7",
+          "subject": "Forensic Medicine",
+          "question": "An abrasion in which the epidermis is scraped in one direction, leaving tags of epidermis piled up at the terminal end, is called a:",
+          "options": [
+            "Pressure abrasion",
+            "Patterned abrasion",
+            "Graze (scratch/sliding) abrasion",
+            "Impact abrasion"
+          ],
+          "answer": 2,
+          "explanation": "A graze (sliding/brush/scratch) abrasion is caused by tangential/lateral force scraping the epidermis; heaped-up epidermal tags accumulate at the terminal (far) end, indicating the direction of the applied force. This helps reconstruct the mechanism, e.g. in road traffic accidents."
+        },
+        {
+          "id": "q8",
+          "subject": "Forensic Medicine",
+          "question": "A contusion (bruise) that appears greenish during healing indicates an age of approximately:",
+          "options": [
+            "Fresh, within a few hours",
+            "1 to 3 days",
+            "4 to 5 days",
+            "More than 2 weeks"
+          ],
+          "answer": 2,
+          "explanation": "Colour changes in a bruise reflect haemoglobin breakdown: red/blue (fresh), bluish-black (1 to 3 days), green (biliverdin, ~4 to 5 days), yellow (bilirubin, ~7 to 12 days) and then normal. A green tinge suggests roughly 4 to 5 days old."
+        },
+        {
+          "id": "q9",
+          "subject": "Forensic Medicine",
+          "question": "The presence of tissue bridges (nerves and vessels) across the depth of a wound is characteristic of a/an:",
+          "options": [
+            "Incised wound",
+            "Stab wound",
+            "Lacerated wound",
+            "Chop wound"
+          ],
+          "answer": 2,
+          "explanation": "Lacerated wounds are produced by blunt force splitting the skin; they have irregular, ragged margins with abraded/contused edges and characteristic tissue bridges of nerves and vessels crossing the wound depth. Incised wounds from sharp edges have clean margins without tissue bridges."
+        },
+        {
+          "id": "q10",
+          "subject": "Forensic Medicine",
+          "question": "A wound that is deeper than it is long is best classified as a/an:",
+          "options": [
+            "Incised wound",
+            "Stab (punctured) wound",
+            "Abrasion",
+            "Lacerated wound"
+          ],
+          "answer": 1,
+          "explanation": "A stab/punctured wound has depth greater than its length or breadth, produced by a pointed weapon driven into the body. An incised wound, in contrast, is longer than it is deep, produced by drawing a sharp edge across the skin."
+        },
+        {
+          "id": "q11",
+          "subject": "Forensic Medicine",
+          "question": "In a contact (close/hard-contact) firearm entry wound over the skull, which feature is characteristically seen?",
+          "options": [
+            "Cherry-red muscle and cruciate (stellate) laceration with muzzle imprint",
+            "A wide zone of tattooing without soot",
+            "A round punched-out wound with no surrounding changes",
+            "Only a grease collar with no burning"
+          ],
+          "answer": 0,
+          "explanation": "In hard-contact wounds over bone (e.g. skull), gases expand between skin and bone, blowing back the skin against the muzzle to produce stellate/cruciate lacerations and a muzzle imprint (abrasion). Carbon monoxide in the gases gives cherry-red discolouration of wound muscles."
+        },
+        {
+          "id": "q12",
+          "subject": "Forensic Medicine",
+          "question": "Tattooing (stippling) around a firearm entry wound is caused by:",
+          "options": [
+            "Flame from burning gases",
+            "Deposition of soot (smoke)",
+            "Embedding of unburnt and partially burnt gunpowder grains",
+            "The bullet wiping lubricant onto the skin"
+          ],
+          "answer": 2,
+          "explanation": "Tattooing (stippling/powder tattooing) consists of punctate abrasions from unburnt and semi-burnt gunpowder grains striking the skin; it cannot be wiped off and indicates an intermediate/close range of fire. Soot (smudging) can be wiped away and indicates a closer range."
+        },
+        {
+          "id": "q13",
+          "subject": "Forensic Medicine",
+          "question": "A ligature mark that is oblique, non-continuous (with a gap), and situated high up in the neck above the thyroid cartilage is typical of:",
+          "options": [
+            "Manual strangulation",
+            "Ligature strangulation (throttling by cord)",
+            "Hanging",
+            "Garrotting"
+          ],
+          "answer": 2,
+          "explanation": "In hanging, the ligature mark is oblique, high in the neck (above the thyroid, near the mandible), non-continuous with a gap at the point of suspension (the knot), and the base is dry, hard and parchment-like. In ligature strangulation the mark is usually horizontal, low and continuous."
+        },
+        {
+          "id": "q14",
+          "subject": "Forensic Medicine",
+          "question": "Fracture of the hyoid bone is most commonly associated with which type of asphyxial death?",
+          "options": [
+            "Drowning",
+            "Suicidal hanging in a young adult",
+            "Smothering",
+            "Manual strangulation (throttling)"
+          ],
+          "answer": 3,
+          "explanation": "Hyoid bone (and thyroid cartilage) fractures are most frequent in manual strangulation due to direct compressive force by hands. In hanging, hyoid fracture is comparatively less common, especially in the young whose hyoid is more elastic; it is seen more with older/ossified hyoid."
+        },
+        {
+          "id": "q15",
+          "subject": "Forensic Medicine",
+          "question": "Paltauf's haemorrhages, seen beneath the pleura in drowning, are:",
+          "options": [
+            "Small pinpoint petechiae on the epicardium",
+            "Haemorrhages confined to the sternomastoid muscle",
+            "Large, pale, bluish subpleural haemorrhages due to rupture of alveolar walls and haemodilution",
+            "Retinal haemorrhages"
+          ],
+          "answer": 2,
+          "explanation": "Paltauf's haemorrhages are subpleural haemorrhages seen in drowning, larger and paler/bluish because water dilutes the extravasated blood; they result from rupture of alveolar septa. Tardieu spots are the pinpoint subpleural/epicardial petechiae of asphyxia in general."
+        },
+        {
+          "id": "q16",
+          "subject": "Forensic Medicine",
+          "question": "In deaths due to burns, the presence of soot in the trachea and bronchi together with elevated carboxyhaemoglobin indicates that:",
+          "options": [
+            "The person was already dead before the fire",
+            "Death was due to electrocution",
+            "Burns were caused by a corrosive chemical",
+            "The victim was alive and breathing during the fire (antemortem burns)"
+          ],
+          "answer": 3,
+          "explanation": "Soot in the lower respiratory tract and raised blood carboxyhaemoglobin are vital reactions proving the victim was alive and breathing during the fire (antemortem burns). Their absence suggests the body was burnt after death. A 'pugilistic attitude' is a heat effect and does not indicate vitality."
+        },
+        {
+          "id": "q17",
+          "subject": "Forensic Medicine",
+          "question": "A 'Joule burn' (electrical mark / current mark) at the site of electrical contact is characterised by:",
+          "options": [
+            "A soft, red, weeping lesion",
+            "Extensive charring with soot deposition",
+            "A firm, raised, pale/greyish lesion with a central depression surrounded by a zone of hyperaemia (blister of collagen)",
+            "A greenish discolouration"
+          ],
+          "answer": 2,
+          "explanation": "The electrical mark (Joule burn / current mark) is a firm, raised, pale-grey nodular lesion with a central crater/depression and surrounding hyperaemic areola, caused by heat generated as current passes through skin resistance (Joule heating), sometimes with metallization of the skin."
+        },
+        {
+          "id": "q18",
+          "subject": "Forensic Medicine",
+          "question": "According to the Modi/standard eruption schedule, the first permanent tooth to erupt is usually the:",
+          "options": [
+            "First (central) incisor",
+            "First permanent molar (around 6 years)",
+            "Second molar",
+            "Canine"
+          ],
+          "answer": 1,
+          "explanation": "The first permanent molar ('six-year molar') is generally the first permanent tooth to erupt, at about 6 years of age, and does not replace a deciduous tooth. Eruption timing of teeth is a useful indicator of age in children."
+        },
+        {
+          "id": "q19",
+          "subject": "Forensic Medicine",
+          "question": "Fusion of the epiphysis at the medial end of the clavicle, an important marker of skeletal age, is generally completed by approximately:",
+          "options": [
+            "16 years",
+            "18 years",
+            "21 to 25 years",
+            "30 years"
+          ],
+          "answer": 2,
+          "explanation": "The medial (sternal) end of the clavicle is the last epiphysis to fuse, generally completing between about 21 and 25 years. Its late fusion makes it valuable for age estimation in young adults, e.g. determining whether an individual has crossed a legally relevant age."
+        },
+        {
+          "id": "q20",
+          "subject": "Forensic Medicine",
+          "question": "In sexing the adult skeleton, which pelvic feature indicates a FEMALE pelvis?",
+          "options": [
+            "Narrow, deep greater sciatic notch",
+            "Heart-shaped pelvic inlet",
+            "Narrow subpubic angle less than 70 degrees",
+            "Subpubic (pubic) angle greater than 90 degrees (obtuse)"
+          ],
+          "answer": 3,
+          "explanation": "The female pelvis is adapted for childbirth: wide/obtuse subpubic angle (>90 degrees), wide and shallow greater sciatic notch, circular/oval pelvic inlet and a broad, everted ischial spine region. The male pelvis has an acute subpubic angle, narrow sciatic notch and a heart-shaped inlet."
+        },
+        {
+          "id": "q21",
+          "subject": "Forensic Medicine",
+          "question": "The most common fingerprint pattern in the general population, and the basis of dactylography, is the:",
+          "options": [
+            "Arch",
+            "Loop",
+            "Whorl",
+            "Composite/accidental"
+          ],
+          "answer": 1,
+          "explanation": "Fingerprint patterns are loops (about 60 to 70 percent, the commonest), whorls (about 25 to 30 percent), arches (about 5 percent) and composites. Fingerprints (dactylography) are unique, permanent and unchanging, making them a definitive method of identification."
+        },
+        {
+          "id": "q22",
+          "subject": "Forensic Medicine",
+          "question": "In sex determination from a blood/tissue sample, the Barr body (sex chromatin) is found in a normal female. Which nuclear appendage is seen in the neutrophils of a female?",
+          "options": [
+            "Drumstick appendage",
+            "Auer rod",
+            "Dohle body",
+            "Toxic granulation"
+          ],
+          "answer": 0,
+          "explanation": "In females, a small 'drumstick' nuclear appendage is seen attached to the nucleus of about 2 to 3 percent of neutrophils, representing the inactivated X chromosome (analogous to the Barr body in other cells). This is a classic cytological marker for female sex."
+        },
+        {
+          "id": "q23",
+          "subject": "Forensic Medicine",
+          "question": "The formula 'Height (stature) is approximately equal to arm span' and regression equations using long bones for stature estimation are attributed largely to:",
+          "options": [
+            "Karl Pearson / Trotter and Gleser regression formulae",
+            "Gustafson's method",
+            "Harris lines method",
+            "Suture closure method"
+          ],
+          "answer": 0,
+          "explanation": "Stature is commonly estimated from long bones (femur, tibia, humerus) using regression formulae developed by Karl Pearson and later Trotter and Gleser. Gustafson's method is for dental age estimation; Harris lines and suture closure are other age indicators."
+        },
+        {
+          "id": "q24",
+          "subject": "Forensic Medicine",
+          "question": "Under Indian law, in India the medicolegal autopsy is performed on the written requisition/order of the investigating police officer or magistrate. Consent of relatives is:",
+          "options": [
+            "Mandatory before starting the autopsy",
+            "Required only for female bodies",
+            "Required only if the cause of death is natural",
+            "Not required for a medicolegal autopsy"
+          ],
+          "answer": 3,
+          "explanation": "A medicolegal (forensic) autopsy is conducted under statutory authority on the requisition of the investigating officer or magistrate; consent of relatives is NOT required. In contrast, a clinical/pathological autopsy does require consent of the next of kin."
+        },
+        {
+          "id": "q25",
+          "subject": "Forensic Medicine",
+          "question": "Which section historically governs the medical examination of a rape victim / accused was under the CrPC framework; the doctor examining an accused of rape at the request of police acts under which principle?",
+          "options": [
+            "Examination requires the accused's consent in every case and cannot use reasonable force",
+            "A registered medical practitioner may examine the accused arrested for rape on police request, and reasonable force may be used as authorised by law",
+            "Only a forensic specialist, never a general practitioner, may perform it",
+            "The examination is prohibited without a court warrant in all cases"
+          ],
+          "answer": 1,
+          "explanation": "Under the medicolegal framework (historically CrPC Section 53/53A), a registered medical practitioner may examine a person arrested for rape at the request of a police officer, and the law permits the use of reasonable force to conduct the examination. The victim's examination, however, requires her consent."
+        },
+        {
+          "id": "q26",
+          "subject": "Forensic Medicine",
+          "question": "The 'two-finger test' during examination of a rape survivor has been:",
+          "options": [
+            "Declared unconstitutional/banned by the Supreme Court of India as it violates dignity and has no scientific validity",
+            "Recommended as the definitive test of virginity",
+            "Made mandatory in all cases",
+            "Required only for minors"
+          ],
+          "answer": 0,
+          "explanation": "The per-vaginum 'two-finger test' has no forensic/scientific validity for assessing consent or 'habituation to sex' and has been condemned and prohibited by the Supreme Court of India as violative of the survivor's privacy and dignity. It must not be performed."
+        },
+        {
+          "id": "q27",
+          "subject": "Forensic Medicine",
+          "question": "The antidote of choice in acute organophosphate (anticholinesterase) poisoning that reactivates acetylcholinesterase is:",
+          "options": [
+            "Atropine alone",
+            "Pralidoxime (oxime)",
+            "N-acetylcysteine",
+            "Sodium nitrite"
+          ],
+          "answer": 1,
+          "explanation": "Organophosphates inhibit acetylcholinesterase. Atropine antagonises muscarinic effects but does not reactivate the enzyme; pralidoxime (2-PAM) reactivates cholinesterase (before 'aging') and relieves nicotinic (muscle) effects. Both atropine and an oxime are used together, but the enzyme-reactivating antidote is pralidoxime."
+        },
+        {
+          "id": "q28",
+          "subject": "Forensic Medicine",
+          "question": "A patient presents with garlic odour breath, vomiting with a 'rice-water' appearance, and later develops peripheral neuropathy and Mees' lines on the nails. The most likely poison is:",
+          "options": [
+            "Arsenic",
+            "Lead",
+            "Mercury",
+            "Thallium"
+          ],
+          "answer": 0,
+          "explanation": "Acute arsenic poisoning classically causes a garlicky breath, severe gastroenteritis with rice-water stools/vomit, and later a painful peripheral (sensorimotor) neuropathy with transverse white Mees' lines on the nails. Chelation is with dimercaprol (BAL), DMSA or DMPS."
+        },
+        {
+          "id": "q29",
+          "subject": "Forensic Medicine",
+          "question": "The specific antidote for acute paracetamol (acetaminophen) poisoning is:",
+          "options": [
+            "Naloxone",
+            "Flumazenil",
+            "Deferoxamine",
+            "N-acetylcysteine"
+          ],
+          "answer": 3,
+          "explanation": "N-acetylcysteine replenishes hepatic glutathione and detoxifies the toxic metabolite NAPQI, preventing hepatic necrosis in paracetamol overdose. Naloxone is for opioids, flumazenil for benzodiazepines and deferoxamine for iron poisoning."
+        },
+        {
+          "id": "q30",
+          "subject": "Forensic Medicine",
+          "question": "In corrosive poisoning, which agent classically produces coagulative necrosis with a hard eschar and is LESS likely to perforate than an alkali?",
+          "options": [
+            "Strong acid (e.g. sulphuric acid)",
+            "Strong alkali (e.g. sodium hydroxide)",
+            "Carbolic acid causing green urine only",
+            "Oxalic acid causing hypercalcaemia"
+          ],
+          "answer": 0,
+          "explanation": "Strong acids cause coagulative necrosis, forming a firm eschar that tends to limit deeper penetration, so acids relatively less often perforate the stomach. Alkalis produce liquefactive necrosis, penetrating deeply and causing more oesophageal injury and stricture, with a higher perforation risk."
+        },
+        {
+          "id": "q31",
+          "subject": "Forensic Medicine",
+          "question": "Under Indian evidence rules, the level of blood alcohol concentration above which a person driving is presumed to be under the influence (as per the Motor Vehicles Act) is:",
+          "options": [
+            "10 mg per 100 ml of blood",
+            "30 mg per 100 ml of blood",
+            "80 mg per 100 ml of blood",
+            "150 mg per 100 ml of blood"
+          ],
+          "answer": 1,
+          "explanation": "Under the Motor Vehicles Act in India, the permissible limit is 30 mg of alcohol per 100 ml of blood; a concentration exceeding this while driving is an offence. (Note: many Western jurisdictions use 80 mg per 100 ml.)"
+        },
+        {
+          "id": "q32",
+          "subject": "Forensic Medicine",
+          "question": "Pin-point (miotic) pupils, respiratory depression and coma in a suspected poisoning are most characteristic of, and reversed by naloxone in:",
+          "options": [
+            "Datura (atropine) poisoning",
+            "Opioid (morphine/heroin) poisoning",
+            "Organophosphate poisoning only",
+            "Barbiturate poisoning"
+          ],
+          "answer": 1,
+          "explanation": "Opioids cause the classic triad of pinpoint pupils, depressed respiration and CNS depression/coma; the specific antidote is naloxone. Organophosphates also cause miosis but are treated with atropine and oximes, while Datura (anticholinergic) causes dilated pupils."
+        },
+        {
+          "id": "q33",
+          "subject": "Forensic Medicine",
+          "question": "Dhatura/Datura poisoning ('devil's herb', used in stupefying/highway robbery) produces a toxidrome of:",
+          "options": [
+            "Salivation, lacrimation, urination, defecation (cholinergic)",
+            "Cherry-red skin and headache",
+            "Blue lines on gums and wrist drop",
+            "Dry mouth, dilated pupils, hot flushed skin, delirium and tachycardia (anticholinergic)"
+          ],
+          "answer": 3,
+          "explanation": "Datura contains atropine, hyoscine and hyoscyamine (anticholinergic alkaloids), producing the classic 'mad as a hatter, red as a beet, dry as a bone, hot as a hare, blind as a bat' toxidrome: delirium, flushed dry skin, mydriasis, dry mouth and tachycardia. It is a common stupefying agent in India."
+        },
+        {
+          "id": "q34",
+          "subject": "Forensic Medicine",
+          "question": "Cyanide poisoning kills rapidly by inhibiting cytochrome oxidase. A specific feature and antidote combination is:",
+          "options": [
+            "Bitter almond odour; treat with amyl nitrite/sodium nitrite and sodium thiosulphate",
+            "Rotten egg odour; treat with atropine",
+            "Garlic odour; treat with BAL",
+            "Kerosene odour; treat with N-acetylcysteine"
+          ],
+          "answer": 0,
+          "explanation": "Cyanide produces a bitter-almond odour and blocks cytochrome c oxidase, causing histotoxic hypoxia with bright red venous blood. Treatment induces methaemoglobin (amyl/sodium nitrite) to bind cyanide, plus sodium thiosulphate to form thiocyanate; hydroxocobalamin is also used."
+        },
+        {
+          "id": "q35",
+          "subject": "Forensic Medicine",
+          "question": "In firearm injuries, the entry wound of a rifled weapon at a distance beyond close range characteristically shows an abrasion collar (contusion/grease collar). This abrasion collar is:",
+          "options": [
+            "Wider than the exit wound and star-shaped",
+            "A narrow rim of abraded skin around the entry wound produced by the bullet indenting/scraping the skin",
+            "Only present in shotgun injuries",
+            "Composed of unburnt powder grains"
+          ],
+          "answer": 1,
+          "explanation": "The abrasion (contusion) collar is a narrow rim of abraded, sometimes grease-smeared skin surrounding the entry wound, produced as the spinning bullet indents and scrapes the skin margin on entry. It helps distinguish the entry wound (which is usually round with an abrasion collar) from the exit wound (irregular, everted, no collar)."
+        },
+        {
+          "id": "q36",
+          "subject": "Forensic Medicine",
+          "question": "Which statement about postmortem staining (lividity) versus a bruise (contusion) is CORRECT?",
+          "options": [
+            "On incision, lividity shows blood infiltrating tissues that cannot be washed away, whereas a bruise does not",
+            "On incision, blood in lividity remains within vessels and can be washed away, whereas a bruise shows extravasated blood in tissues that cannot be washed off",
+            "Both always disappear on pressure",
+            "A bruise is always confined to dependent parts of the body"
+          ],
+          "answer": 1,
+          "explanation": "In postmortem lividity, blood remains within vessels; on incision it can be washed away and no tissue infiltration or coagulation is present. In a bruise (antemortem), blood is extravasated into the tissues, is clotted and cannot be washed off, and shows vital reaction. Lividity is in dependent areas (sparing pressure points), a key distinguishing feature."
+        }
+      ]
+    }
+  ]
+}

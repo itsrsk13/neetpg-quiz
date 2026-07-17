@@ -1,0 +1,303 @@
+{
+  "id": "subject-biochemistry",
+  "title": "Subject Practice — Biochemistry",
+  "category": "subject",
+  "subject": "Biochemistry",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Biochemistry",
+      "questions": [
+        {
+          "id": "q1",
+          "subject": "Biochemistry",
+          "question": "Which enzyme catalyzes the rate-limiting and most important regulatory step of glycolysis?",
+          "options": ["Phosphofructokinase-1", "Hexokinase", "Pyruvate kinase", "Aldolase"],
+          "answer": 0,
+          "explanation": "Phosphofructokinase-1 (PFK-1), which converts fructose-6-phosphate to fructose-1,6-bisphosphate, is the rate-limiting and key regulatory enzyme of glycolysis. It is allosterically activated by AMP and fructose-2,6-bisphosphate and inhibited by ATP and citrate."
+        },
+        {
+          "id": "q2",
+          "subject": "Biochemistry",
+          "question": "A deficiency of glucose-6-phosphatase in the liver characterizes which glycogen storage disease?",
+          "options": ["Von Gierke disease (Type I)", "Pompe disease (Type II)", "Cori disease (Type III)", "McArdle disease (Type V)"],
+          "answer": 0,
+          "explanation": "Von Gierke disease (Type I) results from glucose-6-phosphatase deficiency, causing severe fasting hypoglycemia, hepatomegaly, lactic acidosis, hyperuricemia, and hyperlipidemia. Glucose cannot be released from the liver during gluconeogenesis or glycogenolysis."
+        },
+        {
+          "id": "q3",
+          "subject": "Biochemistry",
+          "question": "Which enzyme deficiency is responsible for McArdle disease (Type V glycogen storage disease)?",
+          "options": ["Lysosomal acid alpha-glucosidase", "Debranching enzyme", "Muscle glycogen phosphorylase", "Branching enzyme"],
+          "answer": 2,
+          "explanation": "McArdle disease is caused by deficiency of muscle glycogen phosphorylase (myophosphorylase). Patients present with exercise intolerance, muscle cramps, and myoglobinuria after exercise, with a characteristic flat lactate curve on the ischemic forearm exercise test."
+        },
+        {
+          "id": "q4",
+          "subject": "Biochemistry",
+          "question": "Which of the following is the key regulatory (rate-limiting) enzyme of gluconeogenesis?",
+          "options": ["Pyruvate kinase", "Glucokinase", "Fructose-1,6-bisphosphatase", "Phosphoglycerate kinase"],
+          "answer": 2,
+          "explanation": "Fructose-1,6-bisphosphatase is a major regulatory enzyme of gluconeogenesis, inhibited by AMP and fructose-2,6-bisphosphate. Along with PEP carboxykinase, pyruvate carboxylase, and glucose-6-phosphatase, it bypasses the irreversible steps of glycolysis."
+        },
+        {
+          "id": "q5",
+          "subject": "Biochemistry",
+          "question": "How many net molecules of ATP are produced from the complete aerobic oxidation of one molecule of glucose (using the traditional yield of 38 ATP with glycerophosphate shuttle giving 36)?",
+          "options": ["2", "12", "24", "36-38"],
+          "answer": 3,
+          "explanation": "Complete aerobic oxidation of glucose yields approximately 36-38 ATP (2 from glycolysis, 2 from TCA substrate-level, and the rest from oxidative phosphorylation). The exact number depends on the shuttle used (malate-aspartate gives ~38, glycerophosphate gives ~36)."
+        },
+        {
+          "id": "q6",
+          "subject": "Biochemistry",
+          "question": "Which enzyme of the TCA cycle is the rate-limiting step and is inhibited by ATP and NADH?",
+          "options": ["Isocitrate dehydrogenase", "Citrate synthase", "Succinate dehydrogenase", "Malate dehydrogenase"],
+          "answer": 0,
+          "explanation": "Isocitrate dehydrogenase is the rate-limiting enzyme of the TCA cycle. It is allosterically activated by ADP and Ca2+ and inhibited by ATP and NADH, coupling cycle activity to the cell's energy state."
+        },
+        {
+          "id": "q7",
+          "subject": "Biochemistry",
+          "question": "Which vitamin serves as a cofactor (as thiamine pyrophosphate) for the pyruvate dehydrogenase complex?",
+          "options": ["Vitamin B1 (thiamine)", "Vitamin B2 (riboflavin)", "Vitamin B6 (pyridoxine)", "Vitamin B12 (cobalamin)"],
+          "answer": 0,
+          "explanation": "Thiamine pyrophosphate (TPP), derived from vitamin B1, is a cofactor for pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, transketolase, and branched-chain ketoacid dehydrogenase. Deficiency causes beriberi and Wernicke-Korsakoff syndrome."
+        },
+        {
+          "id": "q8",
+          "subject": "Biochemistry",
+          "question": "The rate-limiting enzyme of fatty acid beta-oxidation transport into mitochondria is inhibited by malonyl-CoA. This enzyme is:",
+          "options": ["Acetyl-CoA carboxylase", "Carnitine palmitoyltransferase I", "Acyl-CoA dehydrogenase", "Fatty acid synthase"],
+          "answer": 1,
+          "explanation": "Carnitine palmitoyltransferase I (CPT-I) on the outer mitochondrial membrane is the rate-limiting step for fatty acid entry into mitochondria for beta-oxidation. It is inhibited by malonyl-CoA, the first committed intermediate of fatty acid synthesis, preventing simultaneous synthesis and oxidation."
+        },
+        {
+          "id": "q9",
+          "subject": "Biochemistry",
+          "question": "Which of the following is a ketone body?",
+          "options": ["Acetoacetate", "Pyruvate", "Oxaloacetate", "Lactate"],
+          "answer": 0,
+          "explanation": "The three ketone bodies are acetoacetate, beta-hydroxybutyrate, and acetone. They are synthesized in liver mitochondria from acetyl-CoA during prolonged fasting or uncontrolled diabetes and used as fuel by extrahepatic tissues including the brain."
+        },
+        {
+          "id": "q10",
+          "subject": "Biochemistry",
+          "question": "Which lipoprotein is responsible for reverse cholesterol transport from peripheral tissues to the liver?",
+          "options": ["Chylomicrons", "VLDL", "LDL", "HDL"],
+          "answer": 3,
+          "explanation": "HDL (high-density lipoprotein) mediates reverse cholesterol transport, carrying cholesterol from peripheral tissues back to the liver. It activates LCAT and is considered cardioprotective, whereas LDL delivers cholesterol to tissues and is atherogenic."
+        },
+        {
+          "id": "q11",
+          "subject": "Biochemistry",
+          "question": "The rate-limiting enzyme of cholesterol biosynthesis, and target of statin drugs, is:",
+          "options": ["HMG-CoA reductase", "HMG-CoA lyase", "HMG-CoA synthase", "Squalene synthase"],
+          "answer": 0,
+          "explanation": "HMG-CoA reductase catalyzes the rate-limiting step of cholesterol synthesis, converting HMG-CoA to mevalonate. Statins competitively inhibit this enzyme, lowering intracellular cholesterol and upregulating LDL receptors."
+        },
+        {
+          "id": "q12",
+          "subject": "Biochemistry",
+          "question": "A newborn with musty odor of urine, fair skin, and developmental delay is found to have deficiency of phenylalanine hydroxylase. The diagnosis is:",
+          "options": ["Alkaptonuria", "Maple syrup urine disease", "Phenylketonuria", "Homocystinuria"],
+          "answer": 2,
+          "explanation": "Phenylketonuria (PKU) results from deficiency of phenylalanine hydroxylase (or its cofactor tetrahydrobiopterin), leading to accumulation of phenylalanine and phenylketones. Features include a musty (mousy) body odor, hypopigmentation, and intellectual disability. Treatment is dietary phenylalanine restriction."
+        },
+        {
+          "id": "q13",
+          "subject": "Biochemistry",
+          "question": "Which enzyme deficiency in the urea cycle is the most common and is X-linked?",
+          "options": ["Carbamoyl phosphate synthetase I", "Argininosuccinate synthetase", "Ornithine transcarbamoylase", "Arginase"],
+          "answer": 2,
+          "explanation": "Ornithine transcarbamoylase (OTC) deficiency is the most common urea cycle disorder and the only one that is X-linked. It causes hyperammonemia with elevated orotic acid but low BUN, presenting with lethargy and vomiting in neonates."
+        },
+        {
+          "id": "q14",
+          "subject": "Biochemistry",
+          "question": "Homogentisate oxidase deficiency causes accumulation of homogentisic acid, producing dark urine on standing and ochronosis. This condition is:",
+          "options": ["Alkaptonuria", "Tyrosinemia type I", "Albinism", "Cystinuria"],
+          "answer": 0,
+          "explanation": "Alkaptonuria is caused by deficiency of homogentisate oxidase in tyrosine degradation. Homogentisic acid accumulates and its oxidation product turns urine black on standing. Long-term deposition in connective tissue and cartilage causes ochronosis and arthritis."
+        },
+        {
+          "id": "q15",
+          "subject": "Biochemistry",
+          "question": "Maple syrup urine disease is caused by deficiency of branched-chain alpha-ketoacid dehydrogenase, which requires which vitamin cofactor?",
+          "options": ["Folate", "Biotin", "Thiamine (B1)", "Niacin"],
+          "answer": 2,
+          "explanation": "Maple syrup urine disease involves defective branched-chain alpha-ketoacid dehydrogenase, causing accumulation of leucine, isoleucine, and valine with a sweet-smelling urine. The enzyme uses thiamine pyrophosphate; some patients respond to thiamine supplementation."
+        },
+        {
+          "id": "q16",
+          "subject": "Biochemistry",
+          "question": "In Michaelis-Menten kinetics, the Km represents:",
+          "options": ["Maximum velocity of the reaction", "The turnover number of the enzyme", "Enzyme concentration at Vmax", "Substrate concentration at half-maximal velocity"],
+          "answer": 3,
+          "explanation": "Km (Michaelis constant) is the substrate concentration at which reaction velocity is half of Vmax. A low Km indicates high affinity of enzyme for substrate. It is independent of enzyme concentration."
+        },
+        {
+          "id": "q17",
+          "subject": "Biochemistry",
+          "question": "A competitive inhibitor affects enzyme kinetics by:",
+          "options": ["Decreasing Vmax and increasing Km", "Decreasing both Km and Vmax", "Decreasing Vmax with unchanged Km", "Increasing Km with unchanged Vmax"],
+          "answer": 3,
+          "explanation": "A competitive inhibitor binds the active site and increases the apparent Km (lower apparent affinity) while Vmax remains unchanged because the inhibition can be overcome by increasing substrate concentration. Noncompetitive inhibitors decrease Vmax with unchanged Km."
+        },
+        {
+          "id": "q18",
+          "subject": "Biochemistry",
+          "question": "Deficiency of which vitamin causes pellagra, characterized by dermatitis, diarrhea, and dementia?",
+          "options": ["Vitamin B1 (thiamine)", "Vitamin B2 (riboflavin)", "Vitamin B3 (niacin)", "Vitamin B6 (pyridoxine)"],
+          "answer": 2,
+          "explanation": "Niacin (vitamin B3) deficiency causes pellagra, with the classic triad of dermatitis, diarrhea, and dementia. Niacin is a precursor of NAD+ and NADP+ and can be synthesized from tryptophan; deficiency occurs in maize-based diets, Hartnup disease, and carcinoid syndrome."
+        },
+        {
+          "id": "q19",
+          "subject": "Biochemistry",
+          "question": "Which vitamin deficiency causes megaloblastic anemia WITHOUT neurological manifestations?",
+          "options": ["Vitamin B12 (cobalamin)", "Vitamin B6 (pyridoxine)", "Vitamin C", "Folic acid"],
+          "answer": 3,
+          "explanation": "Folic acid deficiency causes megaloblastic anemia without neurological signs. Vitamin B12 deficiency also causes megaloblastic anemia but additionally produces subacute combined degeneration of the spinal cord and neuropathy. Folate treatment can mask B12 deficiency while neuro damage progresses."
+        },
+        {
+          "id": "q20",
+          "subject": "Biochemistry",
+          "question": "Scurvy results from deficiency of vitamin C, which is required as a cofactor for which enzyme?",
+          "options": ["Prolyl and lysyl hydroxylase", "Glutathione peroxidase", "Superoxide dismutase", "Gamma-glutamyl carboxylase"],
+          "answer": 0,
+          "explanation": "Vitamin C (ascorbic acid) is a cofactor for prolyl and lysyl hydroxylases involved in collagen synthesis, keeping iron in the reduced ferrous state. Deficiency causes scurvy with impaired collagen, bleeding gums, poor wound healing, and perifollicular hemorrhages."
+        },
+        {
+          "id": "q21",
+          "subject": "Biochemistry",
+          "question": "Which enzyme unwinds the DNA double helix ahead of the replication fork?",
+          "options": ["DNA ligase", "Topoisomerase", "Primase", "Helicase"],
+          "answer": 3,
+          "explanation": "Helicase unwinds the DNA double helix at the replication fork by breaking hydrogen bonds. Topoisomerase relieves supercoiling ahead of the fork, primase synthesizes RNA primers, and ligase seals nicks between Okazaki fragments."
+        },
+        {
+          "id": "q22",
+          "subject": "Biochemistry",
+          "question": "During transcription in eukaryotes, which RNA polymerase synthesizes messenger RNA (mRNA)?",
+          "options": ["RNA polymerase I", "RNA polymerase III", "RNA polymerase IV", "RNA polymerase II"],
+          "answer": 3,
+          "explanation": "RNA polymerase II synthesizes mRNA (and some snRNAs) in eukaryotes and is inhibited by alpha-amanitin. RNA polymerase I makes rRNA and polymerase III makes tRNA and 5S rRNA."
+        },
+        {
+          "id": "q23",
+          "subject": "Biochemistry",
+          "question": "A point mutation that changes a codon to a stop codon, producing a truncated protein, is called a:",
+          "options": ["Missense mutation", "Silent mutation", "Nonsense mutation", "Frameshift mutation"],
+          "answer": 2,
+          "explanation": "A nonsense mutation converts a codon coding for an amino acid into a premature stop codon, resulting in a truncated, usually nonfunctional protein. A missense mutation changes one amino acid, a silent mutation causes no amino acid change, and a frameshift results from insertions/deletions not in multiples of three."
+        },
+        {
+          "id": "q24",
+          "subject": "Biochemistry",
+          "question": "In eukaryotic translation, which amino acid is carried by the initiator tRNA?",
+          "options": ["Formylmethionine", "Leucine", "Valine", "Methionine"],
+          "answer": 3,
+          "explanation": "In eukaryotes, translation is initiated with methionine (carried by a special initiator Met-tRNAi), whereas prokaryotes use N-formylmethionine. The start codon is AUG in both cases."
+        },
+        {
+          "id": "q25",
+          "subject": "Biochemistry",
+          "question": "Deficiency of the enzyme galactose-1-phosphate uridyltransferase causes which disorder?",
+          "options": ["Hereditary fructose intolerance", "Classic galactosemia", "Essential fructosuria", "Galactokinase deficiency"],
+          "answer": 1,
+          "explanation": "Classic galactosemia results from deficiency of galactose-1-phosphate uridyltransferase (GALT). Accumulation of galactose-1-phosphate causes hepatomegaly, jaundice, cataracts, E. coli sepsis, and intellectual disability. Treatment is a galactose/lactose-free diet."
+        },
+        {
+          "id": "q26",
+          "subject": "Biochemistry",
+          "question": "Hereditary fructose intolerance is caused by deficiency of which enzyme?",
+          "options": ["Fructokinase", "Aldolase B", "Aldolase A", "Fructose-1,6-bisphosphatase"],
+          "answer": 1,
+          "explanation": "Hereditary fructose intolerance is due to deficiency of aldolase B, leading to accumulation of fructose-1-phosphate, which depletes phosphate and inhibits gluconeogenesis and glycogenolysis. Ingestion of fructose causes hypoglycemia, vomiting, and liver damage. Fructokinase deficiency (essential fructosuria) is benign."
+        },
+        {
+          "id": "q27",
+          "subject": "Biochemistry",
+          "question": "Glucose-6-phosphate dehydrogenase (G6PD) deficiency predisposes to hemolysis because it impairs generation of:",
+          "options": ["ATP", "NADPH", "NADH", "FADH2"],
+          "answer": 1,
+          "explanation": "G6PD is the rate-limiting enzyme of the pentose phosphate pathway and generates NADPH, which maintains reduced glutathione to protect red cells from oxidative stress. Deficiency leads to hemolysis on exposure to oxidant drugs, fava beans, or infection, with Heinz bodies and bite cells."
+        },
+        {
+          "id": "q28",
+          "subject": "Biochemistry",
+          "question": "Which cardiac biomarker is the most specific and preferred for diagnosis of acute myocardial infarction?",
+          "options": ["Aspartate aminotransferase (AST)", "Lactate dehydrogenase (LDH)", "Cardiac troponin I/T", "Myoglobin"],
+          "answer": 2,
+          "explanation": "Cardiac troponins (I and T) are the most sensitive and specific biomarkers for myocardial infarction. They rise within 3-6 hours, peak at 24-48 hours, and remain elevated for 7-10 days. Myoglobin rises earliest but is nonspecific, and CK-MB is useful for detecting reinfarction."
+        },
+        {
+          "id": "q29",
+          "subject": "Biochemistry",
+          "question": "The universal energy currency of the cell, and the direct product of oxidative phosphorylation, is:",
+          "options": ["GTP", "ATP", "NADPH", "Creatine phosphate"],
+          "answer": 1,
+          "explanation": "ATP (adenosine triphosphate) is the universal energy currency, produced mainly by ATP synthase (Complex V) during oxidative phosphorylation using the proton gradient generated by the electron transport chain."
+        },
+        {
+          "id": "q30",
+          "subject": "Biochemistry",
+          "question": "Which biotin-dependent enzyme converts pyruvate to oxaloacetate, an important anaplerotic and gluconeogenic reaction?",
+          "options": ["Pyruvate dehydrogenase", "Pyruvate carboxylase", "PEP carboxykinase", "Pyruvate kinase"],
+          "answer": 1,
+          "explanation": "Pyruvate carboxylase is a biotin-dependent mitochondrial enzyme that converts pyruvate to oxaloacetate. It is activated by acetyl-CoA and is important for gluconeogenesis and for replenishing TCA cycle intermediates (anaplerosis)."
+        },
+        {
+          "id": "q31",
+          "subject": "Biochemistry",
+          "question": "Which vitamin, when deficient, leads to impaired gamma-carboxylation of clotting factors II, VII, IX, and X?",
+          "options": ["Vitamin A", "Vitamin D", "Vitamin E", "Vitamin K"],
+          "answer": 3,
+          "explanation": "Vitamin K is required by gamma-glutamyl carboxylase for gamma-carboxylation of glutamate residues in clotting factors II, VII, IX, X and proteins C and S. Deficiency (or warfarin) prolongs PT and can cause bleeding, including hemorrhagic disease of the newborn."
+        },
+        {
+          "id": "q32",
+          "subject": "Biochemistry",
+          "question": "Lesch-Nyhan syndrome results from deficiency of which enzyme in purine salvage?",
+          "options": ["Adenosine deaminase", "Hypoxanthine-guanine phosphoribosyltransferase (HGPRT)", "Xanthine oxidase", "PRPP synthetase"],
+          "answer": 1,
+          "explanation": "Lesch-Nyhan syndrome is an X-linked deficiency of HGPRT, impairing purine salvage and causing excess uric acid. Features include hyperuricemia, gout, intellectual disability, choreoathetosis, and compulsive self-mutilation (lip and finger biting)."
+        },
+        {
+          "id": "q33",
+          "subject": "Biochemistry",
+          "question": "Deficiency of adenosine deaminase (ADA) most characteristically causes:",
+          "options": ["Severe combined immunodeficiency (SCID)", "Gout", "Orotic aciduria", "Megaloblastic anemia"],
+          "answer": 0,
+          "explanation": "Adenosine deaminase deficiency causes accumulation of deoxyadenosine and dATP, which is toxic to lymphocytes, resulting in autosomal recessive severe combined immunodeficiency (SCID). Both B and T cell function are severely impaired."
+        },
+        {
+          "id": "q34",
+          "subject": "Biochemistry",
+          "question": "Which component of the electron transport chain is inhibited by cyanide and carbon monoxide?",
+          "options": ["Complex I (NADH dehydrogenase)", "Complex III (cytochrome bc1)", "Complex IV (cytochrome c oxidase)", "Complex II (succinate dehydrogenase)"],
+          "answer": 2,
+          "explanation": "Cyanide and carbon monoxide inhibit Complex IV (cytochrome c oxidase) by binding the heme iron, blocking electron transfer to oxygen. This halts oxidative phosphorylation, causing histotoxic hypoxia. Rotenone inhibits Complex I and antimycin A inhibits Complex III."
+        },
+        {
+          "id": "q35",
+          "subject": "Biochemistry",
+          "question": "In a lysosomal storage disorder, deficiency of hexosaminidase A causes accumulation of GM2 ganglioside. This describes:",
+          "options": ["Gaucher disease", "Tay-Sachs disease", "Niemann-Pick disease", "Fabry disease"],
+          "answer": 1,
+          "explanation": "Tay-Sachs disease is caused by deficiency of hexosaminidase A, leading to GM2 ganglioside accumulation. It presents with progressive neurodegeneration, a cherry-red macular spot, and hyperacusis, but no hepatosplenomegaly (unlike Niemann-Pick, which has hepatosplenomegaly and a cherry-red spot)."
+        },
+        {
+          "id": "q36",
+          "subject": "Biochemistry",
+          "question": "Which glycolytic reaction is the only one producing NADH?",
+          "options": ["Glucose to glucose-6-phosphate", "Glyceraldehyde-3-phosphate to 1,3-bisphosphoglycerate", "Phosphoenolpyruvate to pyruvate", "Fructose-6-phosphate to fructose-1,6-bisphosphate"],
+          "answer": 1,
+          "explanation": "The oxidation of glyceraldehyde-3-phosphate to 1,3-bisphosphoglycerate by glyceraldehyde-3-phosphate dehydrogenase is the only NADH-producing step in glycolysis. It couples oxidation with substrate-level phosphorylation via an inorganic phosphate."
+        }
+      ]
+    }
+  ]
+}

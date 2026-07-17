@@ -1,0 +1,303 @@
+{
+  "id": "subject-physiology",
+  "title": "Subject Practice — Physiology",
+  "category": "subject",
+  "subject": "Physiology",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Physiology",
+      "questions": [
+        {
+          "id": "q1",
+          "subject": "Physiology",
+          "question": "The plateau phase (phase 2) of the ventricular cardiac muscle action potential is primarily maintained by the influx of which ion?",
+          "options": ["Sodium", "Potassium", "Calcium", "Chloride"],
+          "answer": 2,
+          "explanation": "During phase 2 (plateau) of the ventricular action potential, slow L-type (long-lasting) calcium channels open, allowing sustained Ca2+ influx that balances K+ efflux, prolonging depolarization and preventing tetany of cardiac muscle."
+        },
+        {
+          "id": "q2",
+          "subject": "Physiology",
+          "question": "Which part of the cardiac conduction system normally has the fastest conduction velocity?",
+          "options": ["SA node", "AV node", "Purkinje fibers", "Atrial muscle"],
+          "answer": 2,
+          "explanation": "Purkinje fibers conduct at the highest velocity (~4 m/s), ensuring rapid and near-simultaneous depolarization of the ventricles. The AV node is the slowest (~0.05 m/s), producing the physiological AV delay."
+        },
+        {
+          "id": "q3",
+          "subject": "Physiology",
+          "question": "In the normal ECG, the PR interval predominantly represents delay in conduction through which structure?",
+          "options": ["SA node", "Bundle of His", "Ventricular myocardium", "AV node"],
+          "answer": 3,
+          "explanation": "The PR interval reflects the time from atrial depolarization onset to ventricular depolarization onset. Most of this interval is due to the slow conduction (AV nodal delay) through the AV node, allowing time for ventricular filling."
+        },
+        {
+          "id": "q4",
+          "subject": "Physiology",
+          "question": "Carotid sinus baroreceptors transmit afferent impulses to the medullary vasomotor center via which nerve?",
+          "options": ["Vagus nerve (CN X)", "Trigeminal nerve (CN V)", "Facial nerve (CN VII)", "Glossopharyngeal nerve (CN IX)"],
+          "answer": 3,
+          "explanation": "Carotid sinus baroreceptor afferents travel via the sinus nerve of Hering, a branch of the glossopharyngeal nerve (CN IX). Aortic arch baroreceptors, in contrast, travel via the vagus nerve (CN X)."
+        },
+        {
+          "id": "q5",
+          "subject": "Physiology",
+          "question": "During which phase of the cardiac cycle does the majority (~70-80%) of ventricular filling occur?",
+          "options": ["Rapid passive filling (early diastole)", "Atrial systole", "Isovolumetric contraction", "Reduced ejection"],
+          "answer": 0,
+          "explanation": "Most ventricular filling (~70-80%) occurs passively during the rapid filling phase of early diastole. Atrial systole ('atrial kick') contributes only ~20-25%, which is why atrial fibrillation is often well tolerated at rest."
+        },
+        {
+          "id": "q6",
+          "subject": "Physiology",
+          "question": "A rightward shift of the oxygen-hemoglobin dissociation curve is produced by all EXCEPT:",
+          "options": ["Increased 2,3-BPG", "Increased hydrogen ion concentration (decreased pH)", "Increased temperature", "Decreased PCO2"],
+          "answer": 3,
+          "explanation": "Rightward shift (decreased O2 affinity, favoring tissue unloading) occurs with increased 2,3-BPG, increased H+ (acidosis), increased temperature, and increased PCO2. Decreased PCO2 shifts the curve leftward, increasing affinity."
+        },
+        {
+          "id": "q7",
+          "subject": "Physiology",
+          "question": "Which lung volume/capacity CANNOT be measured by simple spirometry?",
+          "options": ["Tidal volume", "Inspiratory reserve volume", "Residual volume", "Vital capacity"],
+          "answer": 2,
+          "explanation": "Residual volume (air remaining after maximal expiration) cannot be exhaled, so spirometry cannot measure it. It requires body plethysmography or helium dilution. Consequently, FRC and TLC (which include RV) also cannot be measured by spirometry."
+        },
+        {
+          "id": "q8",
+          "subject": "Physiology",
+          "question": "Gas exchange across the alveolar-capillary membrane for oxygen in a normal individual at rest is best described as:",
+          "options": ["Perfusion-limited", "Diffusion-limited", "Flow-independent", "Solubility-independent"],
+          "answer": 0,
+          "explanation": "Under normal resting conditions, O2 transfer is perfusion-limited: equilibration between alveolar and capillary PO2 occurs within about one-third of the capillary transit time, so uptake is limited by blood flow. Carbon monoxide is the classic diffusion-limited gas."
+        },
+        {
+          "id": "q9",
+          "subject": "Physiology",
+          "question": "The primary chemical stimulus for the central chemoreceptors in the medulla is:",
+          "options": ["Decreased arterial PO2", "Decreased arterial pH directly", "Increased plasma bicarbonate", "Increased hydrogen ion concentration in the CSF (from CO2)"],
+          "answer": 3,
+          "explanation": "Central chemoreceptors respond to changes in CSF H+ concentration. CO2 diffuses across the blood-brain barrier and is hydrated to form H+, which stimulates ventilation. They do not respond directly to arterial H+ (which crosses the BBB poorly) or to hypoxia."
+        },
+        {
+          "id": "q10",
+          "subject": "Physiology",
+          "question": "Which substance is used to measure the glomerular filtration rate (GFR) because it is freely filtered, and neither reabsorbed nor secreted?",
+          "options": ["Para-aminohippuric acid (PAH)", "Glucose", "Creatinine (exactly)", "Inulin"],
+          "answer": 3,
+          "explanation": "Inulin is the gold standard for measuring GFR because it is freely filtered and neither reabsorbed nor secreted by the tubules, so its clearance equals GFR. PAH clearance estimates renal plasma flow. Creatinine slightly overestimates GFR due to minor tubular secretion."
+        },
+        {
+          "id": "q11",
+          "subject": "Physiology",
+          "question": "Which segment of the nephron is responsible for reabsorbing the largest fraction of filtered sodium and water?",
+          "options": ["Proximal convoluted tubule", "Thick ascending limb of loop of Henle", "Distal convoluted tubule", "Collecting duct"],
+          "answer": 0,
+          "explanation": "The proximal convoluted tubule reabsorbs about 65-67% of filtered Na+ and water (isosmotic reabsorption), the largest fraction. The thick ascending limb reabsorbs about 25%, while the distal tubule and collecting duct handle the remainder under hormonal control."
+        },
+        {
+          "id": "q12",
+          "subject": "Physiology",
+          "question": "Antidiuretic hormone (ADH/vasopressin) increases water reabsorption in the collecting duct by inserting which aquaporin channel into the apical membrane?",
+          "options": ["Aquaporin-1", "Aquaporin-3", "Aquaporin-4", "Aquaporin-2"],
+          "answer": 3,
+          "explanation": "ADH binds V2 receptors, raising cAMP and causing insertion of aquaporin-2 (AQP2) channels into the apical (luminal) membrane of principal cells in the collecting duct, increasing water permeability. AQP3 and AQP4 are constitutively on the basolateral membrane."
+        },
+        {
+          "id": "q13",
+          "subject": "Physiology",
+          "question": "In the kidney, which cells secrete renin in response to decreased renal perfusion pressure?",
+          "options": ["Macula densa cells", "Mesangial cells", "Principal cells", "Juxtaglomerular (granular) cells"],
+          "answer": 3,
+          "explanation": "Juxtaglomerular (granular) cells in the wall of the afferent arteriole secrete renin in response to decreased perfusion pressure, increased sympathetic (beta-1) activity, and signals from the macula densa (decreased NaCl delivery)."
+        },
+        {
+          "id": "q14",
+          "subject": "Physiology",
+          "question": "A patient has arterial pH 7.30, PCO2 30 mmHg, and HCO3- 15 mEq/L. What is the acid-base disorder?",
+          "options": ["Metabolic acidosis with respiratory compensation", "Respiratory acidosis with metabolic compensation", "Metabolic alkalosis", "Respiratory alkalosis"],
+          "answer": 0,
+          "explanation": "Low pH indicates acidosis. Low HCO3- (15) indicates a metabolic acidosis, and the low PCO2 (30) reflects appropriate respiratory compensation (hyperventilation blowing off CO2). Both HCO3- and PCO2 move in the same direction, confirming compensation rather than a mixed disorder."
+        },
+        {
+          "id": "q15",
+          "subject": "Physiology",
+          "question": "At the neuromuscular junction, the neurotransmitter released from the motor nerve terminal acts on which type of receptor?",
+          "options": ["Muscarinic acetylcholine receptor", "Beta-adrenergic receptor", "NMDA glutamate receptor", "Nicotinic acetylcholine receptor"],
+          "answer": 3,
+          "explanation": "Acetylcholine released at the neuromuscular junction acts on nicotinic (Nm) acetylcholine receptors on the motor end plate. These are ligand-gated cation channels that open to allow Na+ influx, producing the end-plate potential."
+        },
+        {
+          "id": "q16",
+          "subject": "Physiology",
+          "question": "Which of the following is the principal inhibitory neurotransmitter in the brain?",
+          "options": ["Glutamate", "Acetylcholine", "Dopamine", "GABA"],
+          "answer": 3,
+          "explanation": "GABA (gamma-aminobutyric acid) is the major inhibitory neurotransmitter in the brain, acting on GABA-A (Cl- channel) and GABA-B (G-protein coupled) receptors. Glycine is the principal inhibitory transmitter in the spinal cord. Glutamate is the main excitatory transmitter."
+        },
+        {
+          "id": "q17",
+          "subject": "Physiology",
+          "question": "The stretch (myotatic) reflex, such as the knee jerk, is best characterized as:",
+          "options": ["A monosynaptic reflex", "A polysynaptic reflex", "A withdrawal reflex", "An autonomic reflex"],
+          "answer": 0,
+          "explanation": "The stretch reflex is monosynaptic: the Ia afferent from the muscle spindle synapses directly onto the alpha motor neuron innervating the same (agonist) muscle. The flexor withdrawal reflex, in contrast, is polysynaptic."
+        },
+        {
+          "id": "q18",
+          "subject": "Physiology",
+          "question": "Fine touch, vibration, and conscious proprioception from the lower limb are carried in the spinal cord by which tract?",
+          "options": ["Fasciculus gracilis (dorsal column)", "Lateral spinothalamic tract", "Lateral corticospinal tract", "Anterior spinothalamic tract"],
+          "answer": 0,
+          "explanation": "Fine touch, vibration, and conscious proprioception ascend in the dorsal column-medial lemniscus pathway. Fibers from the lower limb travel in the fasciculus gracilis (medial), while upper limb fibers travel in the fasciculus cuneatus (lateral). Pain and temperature use the spinothalamic tract."
+        },
+        {
+          "id": "q19",
+          "subject": "Physiology",
+          "question": "Which sensory receptor is a rapidly adapting receptor responsible for detecting vibration and rapid pressure changes?",
+          "options": ["Pacinian corpuscle", "Merkel disk", "Ruffini ending", "Free nerve ending"],
+          "answer": 0,
+          "explanation": "Pacinian corpuscles are rapidly (phasic) adapting mechanoreceptors that detect vibration and rapid changes in pressure. Merkel disks and Ruffini endings are slowly adapting receptors for sustained touch and pressure/stretch."
+        },
+        {
+          "id": "q20",
+          "subject": "Physiology",
+          "question": "Growth hormone secretion from the anterior pituitary is primarily inhibited by which hypothalamic hormone?",
+          "options": ["Growth hormone-releasing hormone (GHRH)", "Somatostatin", "Dopamine", "Thyrotropin-releasing hormone (TRH)"],
+          "answer": 1,
+          "explanation": "Somatostatin (growth hormone-inhibiting hormone) from the hypothalamus inhibits GH secretion. GHRH stimulates it. Dopamine primarily inhibits prolactin secretion. The net GH output depends on the balance of GHRH and somatostatin."
+        },
+        {
+          "id": "q21",
+          "subject": "Physiology",
+          "question": "In the hypothalamic-pituitary-thyroid axis, the primary negative feedback on TSH secretion is exerted by:",
+          "options": ["TRH", "Circulating thyroid hormones (T3/T4)", "Iodide levels", "Cortisol"],
+          "answer": 1,
+          "explanation": "Circulating thyroid hormones (mainly T3, including that generated locally from T4) exert negative feedback on both the anterior pituitary (reducing TSH) and hypothalamus (reducing TRH). This maintains euthyroid steady state."
+        },
+        {
+          "id": "q22",
+          "subject": "Physiology",
+          "question": "Which hormone is secreted by the zona glomerulosa of the adrenal cortex and is primarily regulated by angiotensin II and plasma potassium?",
+          "options": ["Cortisol", "Aldosterone", "Androgens (DHEA)", "Adrenaline"],
+          "answer": 1,
+          "explanation": "Aldosterone, the principal mineralocorticoid, is produced in the zona glomerulosa and is regulated chiefly by angiotensin II and plasma K+ (and to a lesser extent ACTH). Cortisol is made in the zona fasciculata under ACTH control."
+        },
+        {
+          "id": "q23",
+          "subject": "Physiology",
+          "question": "Insulin promotes cellular glucose uptake in skeletal muscle and adipose tissue mainly by translocating which glucose transporter to the cell membrane?",
+          "options": ["GLUT1", "GLUT2", "GLUT4", "SGLT1"],
+          "answer": 2,
+          "explanation": "Insulin stimulates translocation of GLUT4 transporters from intracellular vesicles to the plasma membrane in skeletal muscle and adipose tissue, increasing glucose uptake. GLUT2 (liver, pancreatic beta cells) and GLUT1 are insulin-independent."
+        },
+        {
+          "id": "q24",
+          "subject": "Physiology",
+          "question": "Which gastrointestinal hormone is the most potent physiological stimulus for gallbladder contraction and pancreatic enzyme secretion?",
+          "options": ["Gastrin", "Secretin", "Cholecystokinin (CCK)", "Somatostatin"],
+          "answer": 2,
+          "explanation": "Cholecystokinin (CCK), released from I cells of the duodenum in response to fatty acids and amino acids, causes gallbladder contraction and stimulates pancreatic acinar cells to secrete digestive enzymes. Secretin mainly stimulates bicarbonate-rich pancreatic and biliary fluid."
+        },
+        {
+          "id": "q25",
+          "subject": "Physiology",
+          "question": "Gastric acid (HCl) is secreted by which cells of the gastric mucosa, and via which apical transporter?",
+          "options": ["Chief cells; via pepsinogen exocytosis", "Parietal cells; via H+/K+ ATPase", "G cells; via gastrin secretion", "Mucous neck cells; via HCO3- exchange"],
+          "answer": 1,
+          "explanation": "Parietal (oxyntic) cells secrete HCl using the apical H+/K+ ATPase (proton pump), which pumps H+ into the lumen in exchange for K+. This pump is the target of proton pump inhibitors. Chief cells secrete pepsinogen; G cells secrete gastrin."
+        },
+        {
+          "id": "q26",
+          "subject": "Physiology",
+          "question": "According to the sliding filament theory, muscle contraction (shortening of the sarcomere) directly results from:",
+          "options": ["Shortening of the actin filaments", "Shortening of the myosin filaments", "Actin filaments sliding over myosin, narrowing the H zone and I band", "Widening of the A band"],
+          "answer": 2,
+          "explanation": "During contraction, thin (actin) filaments slide over thick (myosin) filaments toward the sarcomere center. The H zone and I band narrow and the Z lines approach each other, while the A band (length of myosin) remains constant. The filaments themselves do not shorten."
+        },
+        {
+          "id": "q27",
+          "subject": "Physiology",
+          "question": "In skeletal muscle excitation-contraction coupling, calcium released from the sarcoplasmic reticulum binds to which protein to initiate contraction?",
+          "options": ["Tropomyosin", "Troponin C", "Myosin head", "Actin directly"],
+          "answer": 1,
+          "explanation": "Ca2+ released from the sarcoplasmic reticulum binds troponin C, causing a conformational change that moves tropomyosin off the myosin-binding sites on actin, allowing cross-bridge formation and contraction."
+        },
+        {
+          "id": "q28",
+          "subject": "Physiology",
+          "question": "Which plasma protein is the major contributor to plasma colloid osmotic (oncotic) pressure?",
+          "options": ["Albumin", "Fibrinogen", "Gamma globulins", "Alpha-1 antitrypsin"],
+          "answer": 0,
+          "explanation": "Albumin, being the most abundant plasma protein and relatively small, accounts for approximately 70-80% of plasma colloid osmotic (oncotic) pressure. Hypoalbuminemia leads to edema due to reduced oncotic pressure."
+        },
+        {
+          "id": "q29",
+          "subject": "Physiology",
+          "question": "The bulk of carbon dioxide is transported in the blood in which form?",
+          "options": ["Dissolved CO2 in plasma", "Bound to hemoglobin as carbaminohemoglobin", "As bicarbonate ion (HCO3-)", "As carbonic acid in plasma"],
+          "answer": 2,
+          "explanation": "About 70% of CO2 is transported as bicarbonate (HCO3-), formed by carbonic anhydrase in red cells and shifted into plasma via the chloride shift. About 20-23% is carried as carbaminohemoglobin, and only ~7-10% is dissolved."
+        },
+        {
+          "id": "q30",
+          "subject": "Physiology",
+          "question": "Which factor is common to both the intrinsic and extrinsic coagulation pathways (the beginning of the common pathway)?",
+          "options": ["Factor XII", "Factor VII", "Factor X", "Factor IX"],
+          "answer": 2,
+          "explanation": "Factor X is the point of convergence of the intrinsic and extrinsic pathways, marking the start of the common pathway. Activated factor X (Xa) converts prothrombin to thrombin. Factor XII begins the intrinsic pathway; factor VII the extrinsic."
+        },
+        {
+          "id": "q31",
+          "subject": "Physiology",
+          "question": "The resting membrane potential of a typical neuron is closest to the equilibrium potential of which ion, and why?",
+          "options": ["Sodium, because of high Na+ permeability at rest", "Potassium, because the membrane is most permeable to K+ at rest", "Calcium, because of open L-type channels", "Chloride, because of the Donnan effect alone"],
+          "answer": 1,
+          "explanation": "At rest, the membrane is most permeable to K+ (leak channels), so the resting membrane potential (~ -70 mV) lies close to the K+ equilibrium potential (~ -90 mV). It is slightly less negative because of a small resting Na+ permeability."
+        },
+        {
+          "id": "q32",
+          "subject": "Physiology",
+          "question": "During the absolute refractory period of a neuronal action potential, a second action potential cannot be generated because:",
+          "options": ["Potassium channels are fully open", "Voltage-gated sodium channels are inactivated", "The Na+/K+ ATPase is inhibited", "Calcium channels are closed"],
+          "answer": 1,
+          "explanation": "During the absolute refractory period, voltage-gated Na+ channels are in the inactivated state and cannot reopen regardless of stimulus strength, so no new action potential can be triggered. They must return to the closed (resting) state before they can be reactivated."
+        },
+        {
+          "id": "q33",
+          "subject": "Physiology",
+          "question": "Renal clearance of para-aminohippuric acid (PAH) at low plasma concentrations is used to estimate:",
+          "options": ["Glomerular filtration rate", "Effective renal plasma flow", "Filtration fraction", "Free water clearance"],
+          "answer": 1,
+          "explanation": "At low plasma concentrations, PAH is almost completely cleared from the plasma (filtered plus secreted) in a single pass through the kidney, so its clearance approximates effective renal plasma flow (ERPF). Filtration fraction is GFR/RPF."
+        },
+        {
+          "id": "q34",
+          "subject": "Physiology",
+          "question": "Which of the following describes the effect of the Bohr effect in peripheral tissues?",
+          "options": ["Increased CO2/H+ decreases hemoglobin's affinity for O2, enhancing O2 release", "Increased O2 enhances CO2 release from hemoglobin", "Decreased CO2 increases O2 unloading", "Increased pH promotes O2 unloading"],
+          "answer": 0,
+          "explanation": "The Bohr effect: in metabolically active tissues, increased CO2 and H+ (lower pH) reduce hemoglobin's affinity for O2, shifting the dissociation curve rightward and enhancing O2 delivery. The reciprocal Haldane effect describes how oxygenation promotes CO2 release in the lungs."
+        },
+        {
+          "id": "q35",
+          "subject": "Physiology",
+          "question": "Stimulation of the parasympathetic (vagal) fibers to the heart causes bradycardia mainly by acting on which receptor in the SA node?",
+          "options": ["Beta-1 adrenergic receptor", "Alpha-1 adrenergic receptor", "M2 muscarinic receptor", "Nicotinic receptor"],
+          "answer": 2,
+          "explanation": "Vagal (parasympathetic) fibers release acetylcholine, which acts on M2 muscarinic receptors in the SA node. This opens K+ (GIRK) channels and decreases the funny current (If), hyperpolarizing the cells and slowing the rate of diastolic depolarization, causing bradycardia."
+        },
+        {
+          "id": "q36",
+          "subject": "Physiology",
+          "question": "According to the Frank-Starling law of the heart, an increase in end-diastolic volume (preload) results in:",
+          "options": ["Decreased stroke volume due to overstretch", "Increased force of contraction and increased stroke volume", "No change in stroke volume", "Decreased force because of reduced sarcomere overlap"],
+          "answer": 1,
+          "explanation": "The Frank-Starling mechanism states that within physiological limits, increased end-diastolic volume (preload) stretches cardiac muscle fibers to a more optimal length, increasing the force of contraction and thus stroke volume. This matches cardiac output to venous return."
+        }
+      ]
+    }
+  ]
+}

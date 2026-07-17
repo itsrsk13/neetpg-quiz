@@ -1,0 +1,483 @@
+{
+  "id": "subject-ent",
+  "title": "Subject Practice — ENT (Otorhinolaryngology)",
+  "category": "subject",
+  "subject": "ENT",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "ENT",
+      "questions": [
+        {
+          "id": "q1",
+          "subject": "ENT",
+          "question": "In a patient with unilateral conductive hearing loss, the tuning fork tests show a negative Rinne test on the affected side and the Weber test lateralizing to the same (affected) side. What does this pattern indicate?",
+          "options": [
+            "Conductive hearing loss on the affected side",
+            "Sensorineural hearing loss on the affected side",
+            "Normal hearing bilaterally",
+            "Mixed hearing loss with predominant sensorineural component"
+          ],
+          "answer": 0,
+          "explanation": "A negative Rinne (bone conduction > air conduction) with Weber lateralizing to the SAME ear indicates conductive hearing loss in that ear. In conductive loss, the affected ear hears bone conduction better and masking ambient noise is reduced, so Weber goes to the poorer ear."
+        },
+        {
+          "id": "q2",
+          "subject": "ENT",
+          "question": "A 30-year-old woman presents with progressive bilateral conductive hearing loss, a family history of deafness, and a reddish hue over the promontory seen through the tympanic membrane (Schwartze sign). Audiometry shows a dip at 2000 Hz in bone conduction (Carhart notch). What is the most likely diagnosis?",
+          "options": [
+            "Otosclerosis",
+            "Chronic suppurative otitis media",
+            "Meniere disease",
+            "Acoustic neuroma"
+          ],
+          "answer": 0,
+          "explanation": "Otosclerosis classically causes progressive conductive hearing loss in young adults (often worse in pregnancy), positive family history, Schwartze sign (vascular promontory), and the Carhart notch (an artifactual dip in bone conduction at 2000 Hz). Stapes fixation at the oval window is the cause."
+        },
+        {
+          "id": "q3",
+          "subject": "ENT",
+          "question": "A 25-year-old man has an attic (pars flaccida) retraction pocket filled with white keratin debris and a foul-smelling scanty ear discharge. This type of chronic suppurative otitis media is most concerning because:",
+          "options": [
+            "It is self-limiting and rarely needs surgery",
+            "It only causes a mild conductive hearing loss and no complications",
+            "It (cholesteatoma) is bone-eroding and prone to intracranial complications",
+            "It always resolves with topical antibiotic drops alone"
+          ],
+          "answer": 2,
+          "explanation": "Attic/pars flaccida disease with keratin debris is the unsafe (atticoantral) type of CSOM due to cholesteatoma. Cholesteatoma erodes bone (ossicles, semicircular canals, tegmen) and can cause dangerous complications like mastoiditis, facial palsy, labyrinthine fistula, and intracranial abscess — hence it requires surgery (mastoidectomy)."
+        },
+        {
+          "id": "q4",
+          "subject": "ENT",
+          "question": "A patient with BPPV (benign paroxysmal positional vertigo) has brief episodes of vertigo triggered by head position changes. The Dix-Hallpike test is positive. Which canal is most commonly involved and what is the definitive bedside treatment?",
+          "options": [
+            "Lateral canal; Brandt-Daroff exercises",
+            "Superior canal; Semont maneuver only",
+            "Posterior canal; Epley (canalith repositioning) maneuver",
+            "All three canals equally; surgical labyrinthectomy"
+          ],
+          "answer": 2,
+          "explanation": "BPPV most commonly affects the posterior semicircular canal (otoconia/canaliths). The Dix-Hallpike test is diagnostic, and the Epley canalith repositioning maneuver is the definitive treatment that moves otoconia out of the canal."
+        },
+        {
+          "id": "q5",
+          "subject": "ENT",
+          "question": "A 45-year-old presents with episodic vertigo lasting hours, fluctuating low-frequency sensorineural hearing loss, tinnitus, and aural fullness. What is the underlying pathology?",
+          "options": [
+            "Endolymphatic hydrops (Meniere disease)",
+            "Vestibular schwannoma",
+            "Otosclerosis of the stapes footplate",
+            "Perilymph fistula from stapedectomy"
+          ],
+          "answer": 0,
+          "explanation": "Meniere disease is caused by endolymphatic hydrops (excess endolymph). The classic tetrad is episodic vertigo (minutes to hours), fluctuating sensorineural hearing loss (initially low frequency), tinnitus, and aural fullness. Management includes salt restriction, diuretics, and betahistine."
+        },
+        {
+          "id": "q6",
+          "subject": "ENT",
+          "question": "In managing acute epistaxis, the most common site of bleeding in adults and children (anterior epistaxis) is:",
+          "options": [
+            "Little area / Kiesselbach plexus on the anterior nasal septum",
+            "Woodruff plexus in the posterior nasal cavity",
+            "Sphenopalatine artery at the sphenopalatine foramen",
+            "Anterior ethmoidal artery at the cribriform plate"
+          ],
+          "answer": 0,
+          "explanation": "Little area (Kiesselbach plexus) on the anteroinferior nasal septum is the commonest site of epistaxis. It is an anastomosis of the anterior ethmoidal, sphenopalatine, greater palatine, and superior labial arteries. Woodruff plexus is the site of posterior epistaxis, typically in older/hypertensive patients."
+        },
+        {
+          "id": "q7",
+          "subject": "ENT",
+          "question": "A 10-year-old boy has bilateral nasal obstruction, hyponasal speech, mouth breathing, and multiple grape-like, pale, insensitive masses in both nasal cavities. He also has asthma. What is the most likely diagnosis?",
+          "options": [
+            "Antrochoanal polyp",
+            "Juvenile nasopharyngeal angiofibroma",
+            "Bilateral ethmoidal (allergic) nasal polyps",
+            "Rhinosporidiosis"
+          ],
+          "answer": 2,
+          "explanation": "Bilateral, multiple, pale, insensitive, grape-like polyps arising from the ethmoids are ethmoidal (allergic) polyps, associated with allergy/asthma (Samter triad with aspirin sensitivity). Antrochoanal polyps are usually single and unilateral, arising from the maxillary sinus."
+        },
+        {
+          "id": "q8",
+          "subject": "ENT",
+          "question": "An adolescent boy presents with recurrent profuse epistaxis, progressive unilateral nasal obstruction, and a mass in the nasopharynx. Imaging shows anterior bowing of the posterior maxillary wall (Holman-Miller sign). What is the diagnosis and key management principle?",
+          "options": [
+            "Juvenile nasopharyngeal angiofibroma; preoperative embolization then surgical excision (biopsy contraindicated)",
+            "Antrochoanal polyp; simple polypectomy",
+            "Nasopharyngeal carcinoma; radiotherapy alone",
+            "Inverted papilloma; medical therapy with steroids"
+          ],
+          "answer": 0,
+          "explanation": "Juvenile nasopharyngeal angiofibroma (JNA) occurs in adolescent males, is highly vascular, and causes recurrent epistaxis and nasal obstruction. Holman-Miller sign (anterior bowing of posterior maxillary wall) is characteristic. Biopsy is contraindicated (risk of torrential bleeding); treatment is preoperative embolization followed by surgical excision."
+        },
+        {
+          "id": "q9",
+          "subject": "ENT",
+          "question": "A 60-year-old chronic smoker and alcoholic presents with progressive hoarseness of voice for 3 months but no dysphagia or lymphadenopathy. Laryngoscopy shows a lesion confined to one vocal cord. This presentation (glottic carcinoma) has a relatively good prognosis mainly because:",
+          "options": [
+            "The glottis has a rich lymphatic supply causing early spread",
+            "It never requires radiotherapy",
+            "The glottis has poor lymphatic drainage, so it presents early with hoarseness and metastasizes late",
+            "It is usually an adenocarcinoma with low malignant potential"
+          ],
+          "answer": 2,
+          "explanation": "Glottic (true vocal cord) carcinoma has the best prognosis among laryngeal cancers because the glottis has sparse lymphatic drainage, so it presents EARLY with hoarseness and metastasizes to nodes LATE. Early glottic cancer is treated with radiotherapy or endoscopic laser with excellent voice preservation."
+        },
+        {
+          "id": "q10",
+          "subject": "ENT",
+          "question": "After a total thyroidectomy, a patient develops complete bilateral abductor (recurrent laryngeal nerve) paralysis. What is the expected acute clinical picture?",
+          "options": [
+            "No symptoms because the cords compensate",
+            "A good, loud voice with no airway problems",
+            "Stridor and airway obstruction (cords lie in near-midline) often requiring tracheostomy",
+            "Complete aphonia with a widely abducted glottis"
+          ],
+          "answer": 2,
+          "explanation": "In bilateral abductor palsy, both vocal cords lie in the paramedian/near-midline position (adductors, supplied by superior laryngeal nerve, are intact). Voice is often surprisingly good, but the narrow airway causes stridor and obstruction, frequently needing tracheostomy."
+        },
+        {
+          "id": "q11",
+          "subject": "ENT",
+          "question": "A 4-year-old child has sudden onset of choking followed by wheeze and decreased air entry on the right side after eating peanuts. Chest X-ray shows hyperinflation of the right lung. What is the most likely diagnosis and best management?",
+          "options": [
+            "Acute epiglottitis; intubation",
+            "Croup; nebulized adrenaline",
+            "Foreign body bronchus (right main); rigid bronchoscopy for removal",
+            "Retropharyngeal abscess; incision and drainage"
+          ],
+          "answer": 2,
+          "explanation": "A witnessed choking episode with unilateral wheeze/decreased air entry and obstructive hyperinflation (ball-valve effect) indicates a bronchial foreign body. The right main bronchus is more commonly involved (wider, more vertical). Rigid bronchoscopy is the treatment of choice for removal."
+        },
+        {
+          "id": "q12",
+          "subject": "ENT",
+          "question": "A 6-year-old presents with high fever, drooling, muffled 'hot potato' voice, dysphagia, and inspiratory stridor, sitting in a tripod position. Lateral neck X-ray shows a 'thumbprint sign'. What is the most likely diagnosis?",
+          "options": [
+            "Acute laryngotracheobronchitis (croup)",
+            "Diphtheria",
+            "Foreign body larynx",
+            "Acute epiglottitis (supraglottitis)"
+          ],
+          "answer": 3,
+          "explanation": "Acute epiglottitis (classically Haemophilus influenzae type b) presents with rapid high fever, drooling, dysphagia, muffled voice, stridor, and tripod positioning. The lateral neck X-ray shows the 'thumbprint sign' (swollen epiglottis). Airway management is the priority; avoid examining the throat without airway backup. Croup shows a 'steeple sign'."
+        },
+        {
+          "id": "q13",
+          "subject": "ENT",
+          "question": "A 50-year-old presents with a firm, painless neck mass. Fine needle aspiration reveals metastatic squamous cell carcinoma in a cervical lymph node, but no primary is evident on examination. The most common site of an occult primary presenting as an isolated upper-neck (level II) node is:",
+          "options": [
+            "Thyroid gland",
+            "Parotid gland",
+            "Skin of the scalp",
+            "Nasopharynx / base of tongue / tonsil (Waldeyer ring region)"
+          ],
+          "answer": 3,
+          "explanation": "An upper cervical (level II) node with metastatic SCC and unknown primary most commonly originates from the Waldeyer ring — nasopharynx, tonsil, or base of tongue. Panendoscopy with directed biopsies (including tonsillectomy and base-of-tongue biopsy) is used to find the primary."
+        },
+        {
+          "id": "q14",
+          "subject": "ENT",
+          "question": "On a pure-tone audiogram, a purely conductive hearing loss is characterized by:",
+          "options": [
+            "Both air and bone conduction thresholds elevated together with no air-bone gap",
+            "Air conduction better than bone conduction",
+            "A notch at 4000 Hz in both air and bone conduction",
+            "Bone conduction normal, air conduction reduced, producing an air-bone gap"
+          ],
+          "answer": 3,
+          "explanation": "In conductive hearing loss, bone conduction (cochlear function) is normal while air conduction thresholds are raised, creating an air-bone gap. In sensorineural loss both air and bone conduction fall together with no gap. A 4000 Hz notch suggests noise-induced (sensorineural) loss."
+        },
+        {
+          "id": "q15",
+          "subject": "ENT",
+          "question": "A child with recurrent otitis media develops a painless, retracted tympanic membrane with a straw-colored fluid level and air bubbles behind the drum, plus mild conductive hearing loss. What is the diagnosis?",
+          "options": [
+            "Otitis media with effusion (glue ear / serous otitis media)",
+            "Acute suppurative otitis media",
+            "Cholesteatoma",
+            "Otitis externa"
+          ],
+          "answer": 0,
+          "explanation": "Otitis media with effusion (glue ear/serous otitis media) presents with a retracted, dull tympanic membrane, a fluid level or air bubbles, and conductive hearing loss without acute infection signs. It is the commonest cause of hearing loss in children and is often due to Eustachian tube dysfunction; adenoid hypertrophy is a common contributor."
+        },
+        {
+          "id": "q16",
+          "subject": "ENT",
+          "question": "A patient with chronic suppurative otitis media develops severe ear pain, headache, and on examination has sagging of the posterosuperior meatal wall. What complication should be suspected?",
+          "options": [
+            "Otitis externa",
+            "Simple wax impaction",
+            "Tympanosclerosis",
+            "Mastoiditis / subperiosteal (postauricular) abscess"
+          ],
+          "answer": 3,
+          "explanation": "Sagging of the posterosuperior bony meatal wall along with pain, fever, and postauricular swelling/tenderness suggests acute mastoiditis, which can progress to a subperiosteal abscess. This is a complication of otitis media requiring antibiotics and often cortical mastoidectomy."
+        },
+        {
+          "id": "q17",
+          "subject": "ENT",
+          "question": "A young adult presents with a marked deviated nasal septum (DNS) causing persistent unilateral nasal obstruction and recurrent sinusitis. The definitive surgical treatment that preserves the septal framework is:",
+          "options": [
+            "Submucous resection removing all cartilage and bone",
+            "Total rhinectomy",
+            "Caldwell-Luc operation",
+            "Septoplasty (conservative correction preserving cartilage)"
+          ],
+          "answer": 3,
+          "explanation": "Septoplasty is the preferred, conservative operation for symptomatic DNS: the deviated portions are corrected while preserving most of the septal cartilage and bone, maintaining nasal support. The older submucous resection (SMR) removed larger amounts of cartilage and risked saddling/perforation."
+        },
+        {
+          "id": "q18",
+          "subject": "ENT",
+          "question": "The osteomeatal complex, a key drainage pathway obstructed in most cases of chronic rhinosinusitis, drains all of the following sinuses EXCEPT:",
+          "options": [
+            "Maxillary sinus",
+            "Anterior ethmoidal air cells",
+            "Frontal sinus",
+            "Sphenoid sinus"
+          ],
+          "answer": 3,
+          "explanation": "The osteomeatal complex (in the middle meatus) is the common drainage channel for the maxillary sinus, anterior ethmoids, and frontal sinus. The sphenoid sinus drains into the sphenoethmoidal recess (superior to the superior turbinate), NOT the osteomeatal complex. The posterior ethmoids also drain into the superior meatus."
+        },
+        {
+          "id": "q19",
+          "subject": "ENT",
+          "question": "A 20-year-old has recurrent acute tonsillitis (7 episodes in one year). According to Paradise criteria, tonsillectomy is indicated. Which of the following is a classic ABSOLUTE indication for tonsillectomy?",
+          "options": [
+            "A single episode of tonsillitis",
+            "Mild snoring without apnea",
+            "Asymptomatic tonsillar hypertrophy",
+            "Suspected malignancy of the tonsil / unilateral tonsillar enlargement"
+          ],
+          "answer": 3,
+          "explanation": "Suspected malignancy (e.g., unilateral tonsil enlargement) is an absolute indication for tonsillectomy (for excisional biopsy). Other absolute indications include obstructive sleep apnea due to tonsillar hypertrophy. Recurrent tonsillitis meeting Paradise/frequency criteria is a relative indication."
+        },
+        {
+          "id": "q20",
+          "subject": "ENT",
+          "question": "A diabetic elderly patient presents with severe otalgia, purulent otorrhea, granulation tissue in the floor of the external auditory canal, and facial nerve palsy. Which organism is most commonly responsible for this condition (malignant/necrotizing otitis externa)?",
+          "options": [
+            "Staphylococcus aureus",
+            "Streptococcus pneumoniae",
+            "Pseudomonas aeruginosa",
+            "Candida albicans"
+          ],
+          "answer": 2,
+          "explanation": "Malignant (necrotizing) otitis externa occurs in elderly diabetics/immunocompromised and is caused predominantly by Pseudomonas aeruginosa. It is an osteomyelitis of the skull base; granulation tissue at the bony-cartilaginous junction and cranial nerve palsies (especially VII) are hallmarks. Treatment is prolonged anti-pseudomonal therapy."
+        },
+        {
+          "id": "q21",
+          "subject": "ENT",
+          "question": "A tuning fork of which frequency is preferred for standard clinical Rinne and Weber tests because it minimizes both overtones and tactile vibration sensation?",
+          "options": [
+            "128 Hz",
+            "256 Hz",
+            "512 Hz",
+            "2048 Hz"
+          ],
+          "answer": 2,
+          "explanation": "The 512 Hz tuning fork is standard for Rinne and Weber testing. Lower frequencies (e.g., 128 Hz) are felt as vibration (tactile) rather than heard, giving false results, while very high frequencies decay too fast. 512 Hz offers the best balance between duration of tone and minimal tactile artifact."
+        },
+        {
+          "id": "q22",
+          "subject": "ENT",
+          "question": "A 55-year-old man from Southeast Asia/southern China presents with a neck mass, unilateral serous otitis media, nasal obstruction, and epistaxis. EBV serology is positive. Where does this tumor (nasopharyngeal carcinoma) most commonly arise?",
+          "options": [
+            "Fossa of Rosenmuller (lateral nasopharyngeal wall)",
+            "Nasal septum",
+            "Maxillary sinus floor",
+            "Vocal cord"
+          ],
+          "answer": 0,
+          "explanation": "Nasopharyngeal carcinoma most commonly arises in the fossa of Rosenmuller (lateral pharyngeal recess). It is associated with EBV and certain ethnic/dietary factors. Unilateral serous otitis media in an adult (from Eustachian tube obstruction) plus a neck node is a classic red-flag presentation. Treatment is primarily radiotherapy."
+        },
+        {
+          "id": "q23",
+          "subject": "ENT",
+          "question": "A patient develops sudden severe rotational vertigo lasting days with nausea, spontaneous horizontal nystagmus, but NO hearing loss or tinnitus, following a viral upper respiratory infection. Hearing is normal. What is the most likely diagnosis?",
+          "options": [
+            "Meniere disease",
+            "Labyrinthitis",
+            "Acoustic neuroma",
+            "Vestibular neuritis"
+          ],
+          "answer": 3,
+          "explanation": "Vestibular neuritis presents with acute, severe, prolonged (days) vertigo with nystagmus following a viral illness, but hearing is PRESERVED (only the vestibular nerve is affected). Labyrinthitis would additionally cause hearing loss/tinnitus (cochlear involvement). Treatment is symptomatic with vestibular sedatives and early vestibular rehabilitation."
+        },
+        {
+          "id": "q24",
+          "subject": "ENT",
+          "question": "A patient has a positive Rinne test in both ears (air conduction > bone conduction) but the Weber test lateralizes to the LEFT ear. What does this indicate?",
+          "options": [
+            "Conductive hearing loss in the left ear",
+            "Conductive hearing loss in the right ear",
+            "Normal hearing in both ears with no abnormality",
+            "Sensorineural hearing loss in the right ear"
+          ],
+          "answer": 3,
+          "explanation": "Rinne positive in both ears rules out significant conductive loss. In sensorineural hearing loss, Weber lateralizes to the BETTER (healthier) ear. If Weber goes to the left, the RIGHT ear has the sensorineural deficit. (In conductive loss Weber goes to the worse ear; in SNHL it goes to the better ear.)"
+        },
+        {
+          "id": "q25",
+          "subject": "ENT",
+          "question": "A 40-year-old presents with progressive unilateral sensorineural hearing loss, tinnitus, and absent corneal reflex. MRI shows a cerebellopontine angle mass. This tumor (vestibular schwannoma / acoustic neuroma) most commonly arises from:",
+          "options": [
+            "The cochlear division of the vestibulocochlear nerve",
+            "The vestibular (superior/inferior) division of the vestibulocochlear nerve",
+            "The facial nerve",
+            "The trigeminal nerve"
+          ],
+          "answer": 1,
+          "explanation": "Acoustic neuroma (vestibular schwannoma) arises from the Schwann cells of the vestibular division of CN VIII (most often the superior vestibular nerve) at the internal auditory meatus. Despite its vestibular origin, it typically presents with progressive unilateral SNHL and tinnitus; larger tumors cause CN V (absent corneal reflex) and cerebellar signs."
+        },
+        {
+          "id": "q26",
+          "subject": "ENT",
+          "question": "Which cause of stridor in a neonate is the MOST common, typically presents with inspiratory stridor worsening on crying/feeding and improving in the prone position, and usually resolves spontaneously by 18-24 months?",
+          "options": [
+            "Laryngomalacia",
+            "Bilateral vocal cord palsy",
+            "Subglottic hemangioma",
+            "Laryngeal web"
+          ],
+          "answer": 0,
+          "explanation": "Laryngomalacia is the commonest cause of congenital stridor. Floppy supraglottic structures (omega-shaped epiglottis, short aryepiglottic folds) collapse on inspiration, causing inspiratory stridor that worsens with crying/feeding/supine position and improves prone. It is usually self-limiting, resolving by 18-24 months; severe cases may need supraglottoplasty."
+        },
+        {
+          "id": "q27",
+          "subject": "ENT",
+          "question": "A single, unilateral, smooth polyp arising from the maxillary sinus that passes through the ostium into the middle meatus and extends into the nasopharynx (with a dumbbell shape) is characteristic of:",
+          "options": [
+            "Ethmoidal polyps",
+            "Antrochoanal polyp (of Killian)",
+            "Inverted papilloma",
+            "Rhinolith"
+          ],
+          "answer": 1,
+          "explanation": "An antrochoanal polyp (Killian polyp) is a single, unilateral polyp arising from the maxillary antrum, passing through the accessory/natural ostium into the nasal cavity and then to the choana/nasopharynx, giving a dumbbell shape. It is commoner in children/young adults, and treatment is complete removal including the antral origin (endoscopic)."
+        },
+        {
+          "id": "q28",
+          "subject": "ENT",
+          "question": "Weber test is performed by placing a vibrating tuning fork on the vertex/forehead. In a patient with a right-sided conductive hearing loss, the sound will be perceived as louder in:",
+          "options": [
+            "The left (normal) ear",
+            "The right (affected) ear",
+            "Equally in both ears",
+            "Neither ear (no sound heard)"
+          ],
+          "answer": 1,
+          "explanation": "In conductive hearing loss, the Weber test lateralizes to the AFFECTED (poorer) ear. The conductive block reduces masking by ambient air-conducted noise, so the affected ear perceives bone-conducted sound as louder. (In sensorineural loss, Weber goes to the better ear.)"
+        },
+        {
+          "id": "q29",
+          "subject": "ENT",
+          "question": "A patient with long-standing tubotympanic (safe) type CSOM has a central perforation of the tympanic membrane and conductive hearing loss but no cholesteatoma. Once the ear is dry, the surgical procedure to repair the drum and improve hearing is:",
+          "options": [
+            "Radical mastoidectomy",
+            "Myringotomy with grommet insertion",
+            "Tympanoplasty (with or without ossiculoplasty)",
+            "Stapedectomy"
+          ],
+          "answer": 2,
+          "explanation": "Tubotympanic (safe) CSOM with a central perforation is managed once dry by tympanoplasty (myringoplasty ± ossicular reconstruction) to close the perforation and restore the sound-conducting mechanism. Radical mastoidectomy is for extensive unsafe/cholesteatomatous disease; stapedectomy is for otosclerosis."
+        },
+        {
+          "id": "q30",
+          "subject": "ENT",
+          "question": "The most common benign tumor of the salivary glands, occurring predominantly in the superficial lobe of the parotid and presenting as a slow-growing painless mass, is:",
+          "options": [
+            "Warthin tumor",
+            "Pleomorphic adenoma (benign mixed tumor)",
+            "Mucoepidermoid carcinoma",
+            "Adenoid cystic carcinoma"
+          ],
+          "answer": 1,
+          "explanation": "Pleomorphic adenoma (benign mixed tumor) is the commonest salivary gland neoplasm, usually in the superficial lobe of the parotid, presenting as a slow-growing painless swelling. It has a risk of recurrence if incompletely excised and can undergo malignant transformation; treatment is superficial parotidectomy (not enucleation) preserving the facial nerve."
+        },
+        {
+          "id": "q31",
+          "subject": "ENT",
+          "question": "Rinne test is 'false negative' in a patient when:",
+          "options": [
+            "There is a mild conductive loss in the tested ear",
+            "There is a severe/total unilateral sensorineural hearing loss (dead ear), and bone-conducted sound is heard by the opposite cochlea",
+            "The tuning fork frequency is too high",
+            "Both ears have normal hearing"
+          ],
+          "answer": 1,
+          "explanation": "A false-negative Rinne occurs in severe unilateral SENSORINEURAL loss (dead ear): when the fork is placed on the mastoid, the sound is transmitted by bone to the opposite normal cochlea and 'heard', but air conduction is not heard on the dead side — falsely mimicking a conductive (negative) Rinne. Masking the good ear (Barany noise box) confirms it."
+        },
+        {
+          "id": "q32",
+          "subject": "ENT",
+          "question": "A patient has facial nerve palsy along with vesicles in the external auditory canal/pinna and sensorineural hearing loss with vertigo. This condition (Ramsay Hunt syndrome / herpes zoster oticus) is caused by:",
+          "options": [
+            "Herpes simplex virus type 2",
+            "Reactivation of varicella zoster virus in the geniculate ganglion",
+            "Bacterial otitis media",
+            "Bell palsy of idiopathic origin"
+          ],
+          "answer": 1,
+          "explanation": "Ramsay Hunt syndrome (herpes zoster oticus) results from reactivation of varicella zoster virus in the geniculate ganglion of the facial nerve. It causes lower motor neuron facial palsy, painful vesicles in the ear/EAC, and may involve CN VIII (SNHL, vertigo, tinnitus). It has a poorer prognosis than Bell palsy; treat with antivirals plus steroids."
+        },
+        {
+          "id": "q33",
+          "subject": "ENT",
+          "question": "Which of the following is the investigation of choice to objectively assess middle ear function and Eustachian tube status by measuring the compliance of the tympano-ossicular system?",
+          "options": [
+            "Pure tone audiometry",
+            "Impedance audiometry (tympanometry)",
+            "Otoacoustic emissions",
+            "Brainstem evoked response audiometry (BERA)"
+          ],
+          "answer": 1,
+          "explanation": "Impedance audiometry (tympanometry) measures the compliance/mobility of the tympanic membrane and middle ear as a function of ear canal pressure. A type B (flat) curve suggests middle ear effusion/perforation, and type C (negative pressure peak) suggests Eustachian tube dysfunction. It also measures the acoustic (stapedial) reflex."
+        },
+        {
+          "id": "q34",
+          "subject": "ENT",
+          "question": "A patient with a laryngeal carcinoma involving the supraglottis presents with early neck node metastasis. Compared with glottic carcinoma, supraglottic cancers metastasize earlier to lymph nodes primarily because:",
+          "options": [
+            "The supraglottis has abundant lymphatic drainage",
+            "The supraglottis has almost no lymphatic drainage",
+            "The supraglottis is lined by keratinizing skin",
+            "The supraglottis drains only to the mediastinum"
+          ],
+          "answer": 0,
+          "explanation": "The supraglottis has a rich lymphatic network (developmentally derived from the buccopharyngeal anlage), so supraglottic carcinomas frequently present with early, often bilateral cervical node metastases and thus a poorer prognosis than glottic cancers, which have sparse lymphatics and present late for nodes."
+        },
+        {
+          "id": "q35",
+          "subject": "ENT",
+          "question": "A 30-year-old with chronic sinusitis undergoes functional endoscopic sinus surgery (FESS). The most serious potential complication during surgery near the lamina papyracea and skull base is:",
+          "options": [
+            "Mild epistaxis controlled by packing",
+            "Orbital injury (with blindness/diplopia) or CSF leak from skull base/dura breach",
+            "Temporary anosmia",
+            "Crusting of the nasal cavity"
+          ],
+          "answer": 1,
+          "explanation": "The most serious complications of FESS involve breaching the thin bony boundaries: injury to the orbit through the lamina papyracea (orbital hematoma, medial rectus injury, optic nerve damage causing blindness/diplopia) and CSF rhinorrhea from a cribriform/skull base/dural breach. These are major, potentially catastrophic complications requiring immediate recognition."
+        },
+        {
+          "id": "q36",
+          "subject": "ENT",
+          "question": "A young adult presents with painful trismus, uvular deviation to the opposite side, a bulging soft palate, and a 'hot potato' voice a few days after acute tonsillitis. What is the diagnosis and initial management?",
+          "options": [
+            "Retropharyngeal abscess; observation only",
+            "Peritonsillar abscess (quinsy); incision and drainage plus antibiotics",
+            "Ludwig angina; no drainage needed",
+            "Diphtheria; antitoxin alone"
+          ],
+          "answer": 1,
+          "explanation": "Peritonsillar abscess (quinsy) is a complication of acute tonsillitis with pus collecting between the tonsillar capsule and superior constrictor. Features include trismus, unilateral bulging soft palate pushing the uvula to the opposite side, muffled 'hot potato' voice, and odynophagia. Treatment is aspiration or incision and drainage plus antibiotics; interval tonsillectomy may follow."
+        }
+      ]
+    }
+  ]
+}

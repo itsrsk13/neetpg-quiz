@@ -1,0 +1,483 @@
+{
+  "id": "subject-anatomy",
+  "title": "Subject Practice — Anatomy",
+  "category": "subject",
+  "subject": "Anatomy",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Anatomy",
+      "questions": [
+        {
+          "id": "q1",
+          "subject": "Anatomy",
+          "question": "A patient sustains a fracture of the surgical neck of the humerus. Which nerve is most likely injured, and what is the classic deficit?",
+          "options": [
+            "Radial nerve — wrist drop",
+            "Axillary nerve — loss of shoulder abduction and sensory loss over the regimental badge area",
+            "Musculocutaneous nerve — loss of elbow flexion",
+            "Ulnar nerve — claw hand"
+          ],
+          "answer": 1,
+          "explanation": "The axillary nerve winds around the surgical neck of the humerus with the posterior circumflex humeral vessels. Injury impairs the deltoid (abduction 15–90°) and teres minor, with sensory loss over the lower deltoid ('regimental badge' area)."
+        },
+        {
+          "id": "q2",
+          "subject": "Anatomy",
+          "question": "A mid-shaft fracture of the humerus damages the nerve lying in the spiral (radial) groove. The most characteristic motor deficit is:",
+          "options": [
+            "Wrist drop with preserved elbow extension",
+            "Loss of forearm pronation",
+            "Inability to oppose the thumb",
+            "Winging of the scapula"
+          ],
+          "answer": 0,
+          "explanation": "The radial nerve in the spiral groove supplies the extensors of the wrist and fingers, producing wrist drop. Because the branches to the triceps arise proximal to the groove, elbow extension is largely preserved in mid-shaft injuries."
+        },
+        {
+          "id": "q3",
+          "subject": "Anatomy",
+          "question": "Erb's palsy results from injury to the upper trunk of the brachial plexus (C5–C6). The limb typically assumes which posture?",
+          "options": [
+            "Claw hand",
+            "Ape thumb deformity",
+            "Waiter's tip position — adducted, internally rotated arm, extended and pronated forearm",
+            "Wrist drop"
+          ],
+          "answer": 2,
+          "explanation": "Erb's palsy (C5–C6) paralyses deltoid, biceps, brachialis, and supinator. The arm hangs adducted and internally rotated with the forearm extended and pronated — the classic 'waiter's tip' or 'policeman's tip' posture."
+        },
+        {
+          "id": "q4",
+          "subject": "Anatomy",
+          "question": "A deep laceration at the wrist (Guyon's canal) injures the ulnar nerve. Which finding is expected?",
+          "options": [
+            "Loss of sensation over the thenar eminence",
+            "Inability to extend the wrist",
+            "Weakness of the flexor pollicis longus",
+            "Claw hand with hyperextension at the MCP joints and flexion at the IP joints of the medial two digits"
+          ],
+          "answer": 3,
+          "explanation": "Distal ulnar nerve injury paralyses the medial two lumbricals and interossei, producing the ulnar claw (hyperextended MCP, flexed IP of ring and little fingers). The 'ulnar paradox' means distal lesions cause a more marked claw than proximal ones."
+        },
+        {
+          "id": "q5",
+          "subject": "Anatomy",
+          "question": "Winging of the scapula, especially when pushing against a wall, indicates paralysis of which muscle and nerve?",
+          "options": [
+            "Serratus anterior — long thoracic nerve (C5–C7)",
+            "Trapezius — spinal accessory nerve",
+            "Rhomboids — dorsal scapular nerve",
+            "Latissimus dorsi — thoracodorsal nerve"
+          ],
+          "answer": 0,
+          "explanation": "The serratus anterior, supplied by the long thoracic nerve (C5–C7), holds the scapula against the thoracic wall. Its paralysis causes medial winging, accentuated by pushing forward against resistance."
+        },
+        {
+          "id": "q6",
+          "subject": "Anatomy",
+          "question": "During carpal tunnel syndrome, the median nerve is compressed beneath the flexor retinaculum. Sensation over the thenar eminence is characteristically spared because:",
+          "options": [
+            "It is supplied by the ulnar nerve",
+            "The palmar cutaneous branch of the median nerve arises proximal to and passes superficial to the retinaculum",
+            "It is supplied by the radial nerve",
+            "The area has no cutaneous innervation"
+          ],
+          "answer": 1,
+          "explanation": "The palmar cutaneous branch of the median nerve arises proximal to the flexor retinaculum and runs superficial to it, so sensation over the central palm/thenar skin is preserved in carpal tunnel syndrome, while the lateral three-and-a-half digits are affected."
+        },
+        {
+          "id": "q7",
+          "subject": "Anatomy",
+          "question": "A patient cannot make an 'OK' sign (pinch with thumb and index finger). This 'pointing index' / benediction on active flexion suggests injury to which nerve?",
+          "options": [
+            "Ulnar nerve at the elbow",
+            "Posterior interosseous nerve",
+            "Anterior interosseous nerve (branch of median)",
+            "Radial nerve in the arm"
+          ],
+          "answer": 2,
+          "explanation": "The anterior interosseous nerve supplies flexor pollicis longus, the lateral half of flexor digitorum profundus, and pronator quadratus. Its injury prevents flexion of the thumb IP and index DIP joints, so the pinch grip ('OK' sign) is lost."
+        },
+        {
+          "id": "q8",
+          "subject": "Anatomy",
+          "question": "The femoral triangle is bounded superiorly by the inguinal ligament. From lateral to medial, its contents are arranged as:",
+          "options": [
+            "Vein, artery, nerve",
+            "Nerve, artery, vein (NAVEL)",
+            "Artery, nerve, vein",
+            "Nerve, vein, artery"
+          ],
+          "answer": 1,
+          "explanation": "From lateral to medial the femoral triangle contains the femoral Nerve, Artery, Vein, Empty space (femoral canal), Lymphatics — mnemonic NAVEL. The nerve lies outside the femoral sheath, which encloses artery and vein."
+        },
+        {
+          "id": "q9",
+          "subject": "Anatomy",
+          "question": "A patient with a fibular (common peroneal) neck fracture presents with foot drop. Which additional finding is expected?",
+          "options": [
+            "Loss of plantar flexion and ankle jerk",
+            "Loss of dorsiflexion and eversion with sensory loss over the dorsum of the foot",
+            "Loss of knee extension",
+            "Loss of sensation over the sole"
+          ],
+          "answer": 1,
+          "explanation": "The common peroneal nerve winds around the fibular neck. Injury paralyses dorsiflexors (deep peroneal) and evertors (superficial peroneal), causing foot drop with a high-stepping gait and sensory loss over the dorsum of the foot and lateral leg."
+        },
+        {
+          "id": "q10",
+          "subject": "Anatomy",
+          "question": "In a posterior hip dislocation, which nerve is most at risk, producing weakness of hamstrings and all muscles below the knee?",
+          "options": [
+            "Femoral nerve",
+            "Obturator nerve",
+            "Sciatic nerve",
+            "Superior gluteal nerve"
+          ],
+          "answer": 2,
+          "explanation": "The sciatic nerve lies posterior to the hip joint and is vulnerable in posterior dislocation. Injury weakens the hamstrings and all muscles below the knee, with sensory loss over most of the leg and foot (except the medial side supplied by the saphenous nerve)."
+        },
+        {
+          "id": "q11",
+          "subject": "Anatomy",
+          "question": "A positive Trendelenburg sign (pelvis drops on the unsupported side when standing on the affected leg) indicates weakness of which muscles/nerve?",
+          "options": [
+            "Gluteus medius and minimus — superior gluteal nerve",
+            "Gluteus maximus — inferior gluteal nerve",
+            "Adductor magnus — obturator nerve",
+            "Quadriceps femoris — femoral nerve"
+          ],
+          "answer": 0,
+          "explanation": "The gluteus medius and minimus (superior gluteal nerve, L4–S1) abduct and stabilise the pelvis during single-leg stance. Their weakness causes the pelvis to sag on the contralateral (unsupported) side — a positive Trendelenburg sign."
+        },
+        {
+          "id": "q12",
+          "subject": "Anatomy",
+          "question": "The great saphenous vein is a common site for venous cutdown and grafting. At the ankle it lies:",
+          "options": [
+            "Posterior to the lateral malleolus",
+            "Anterior to the medial malleolus",
+            "Behind the medial malleolus with the posterior tibial artery",
+            "In the midline of the sole"
+          ],
+          "answer": 1,
+          "explanation": "The great saphenous vein passes anterior to the medial malleolus, a constant and superficial location used for venous cutdown. It ascends the medial side of the leg and thigh to drain into the femoral vein at the saphenous opening."
+        },
+        {
+          "id": "q13",
+          "subject": "Anatomy",
+          "question": "The thoracic duct, the major lymphatic channel, drains into the venous system at:",
+          "options": [
+            "The junction of the right subclavian and right internal jugular veins",
+            "The superior vena cava directly",
+            "The junction of the left subclavian and left internal jugular veins",
+            "The azygos vein"
+          ],
+          "answer": 2,
+          "explanation": "The thoracic duct ascends through the posterior mediastinum and drains most of the body's lymph into the junction of the left subclavian and left internal jugular veins. The right lymphatic duct drains the right upper quadrant into the corresponding right venous angle."
+        },
+        {
+          "id": "q14",
+          "subject": "Anatomy",
+          "question": "The structure that passes through the diaphragm at the T8 vertebral level (caval opening) is:",
+          "options": [
+            "Inferior vena cava",
+            "Oesophagus",
+            "Aorta",
+            "Thoracic duct"
+          ],
+          "answer": 0,
+          "explanation": "Diaphragmatic openings (mnemonic 'vena cava T8, oesophagus T10, aortic hiatus T12'): the IVC passes at T8 through the central tendon, the oesophagus at T10, and the aorta behind the diaphragm at T12."
+        },
+        {
+          "id": "q15",
+          "subject": "Anatomy",
+          "question": "A foreign body is most likely to lodge in the right main bronchus because it is:",
+          "options": [
+            "Longer, narrower and more horizontal",
+            "Wider, shorter and more vertical",
+            "Positioned to the left of the carina",
+            "Guarded by the aortic arch"
+          ],
+          "answer": 1,
+          "explanation": "The right main bronchus is wider, shorter, and more vertical than the left, making it the more common site for aspirated foreign bodies, especially in the right lower lobe."
+        },
+        {
+          "id": "q16",
+          "subject": "Anatomy",
+          "question": "During its course, the recurrent laryngeal nerve hooks around different structures on each side. The left recurrent laryngeal nerve loops under the:",
+          "options": [
+            "Right subclavian artery",
+            "Arch of the aorta (lateral to ligamentum arteriosum)",
+            "Ligamentum venosum",
+            "Left subclavian vein"
+          ],
+          "answer": 1,
+          "explanation": "The left recurrent laryngeal nerve hooks under the arch of the aorta just lateral to the ligamentum arteriosum, whereas the right nerve loops under the right subclavian artery. This explains why left-sided lesions (e.g., aortic aneurysm, mediastinal tumours) commonly cause hoarseness."
+        },
+        {
+          "id": "q17",
+          "subject": "Anatomy",
+          "question": "The posterior relation of the first part of the duodenum forms the anterior boundary of the epiploic foramen (of Winslow). Which structure lies posterior to the epiploic foramen?",
+          "options": [
+            "Portal vein",
+            "Hepatic artery",
+            "Inferior vena cava",
+            "Bile duct"
+          ],
+          "answer": 2,
+          "explanation": "Boundaries of the epiploic foramen: anteriorly the free edge of lesser omentum (portal vein, hepatic artery, bile duct), posteriorly the IVC, superiorly the caudate lobe of liver, and inferiorly the first part of the duodenum."
+        },
+        {
+          "id": "q18",
+          "subject": "Anatomy",
+          "question": "The 'watershed' area of the colon at the splenic flexure (junction of superior and inferior mesenteric artery supply) is most vulnerable to ischaemia. This region corresponds to the boundary between derivatives of the:",
+          "options": [
+            "Foregut and midgut",
+            "Midgut and hindgut",
+            "Hindgut and cloaca",
+            "Foregut and hindgut"
+          ],
+          "answer": 1,
+          "explanation": "The midgut (supplied by the superior mesenteric artery) ends at the junction of the proximal two-thirds and distal one-third of the transverse colon; the hindgut (inferior mesenteric artery) begins there. The splenic flexure is a watershed zone prone to ischaemic colitis."
+        },
+        {
+          "id": "q19",
+          "subject": "Anatomy",
+          "question": "McBurney's point, the surface marking of the base of the appendix, is located:",
+          "options": [
+            "Two-thirds along a line from the umbilicus to the anterior superior iliac spine",
+            "At the midpoint of the inguinal ligament",
+            "One-third along a line from the umbilicus to the pubic symphysis",
+            "At the tip of the ninth costal cartilage"
+          ],
+          "answer": 0,
+          "explanation": "McBurney's point lies at the junction of the lateral one-third and medial two-thirds of a line drawn from the umbilicus to the right anterior superior iliac spine (i.e., two-thirds of the way from the umbilicus), marking the surface projection of the appendix base."
+        },
+        {
+          "id": "q20",
+          "subject": "Anatomy",
+          "question": "The pterion, a clinically important region where a fracture may lacerate the underlying vessel causing extradural haemorrhage, overlies the:",
+          "options": [
+            "Middle cerebral artery",
+            "Anterior meningeal artery",
+            "Anterior division of the middle meningeal artery",
+            "Superior sagittal sinus"
+          ],
+          "answer": 2,
+          "explanation": "The pterion is the thin H-shaped junction of frontal, parietal, temporal, and sphenoid bones. The anterior (frontal) branch of the middle meningeal artery runs deep to it; a fracture here can rupture the artery, causing an extradural (epidural) haematoma."
+        },
+        {
+          "id": "q21",
+          "subject": "Anatomy",
+          "question": "A patient cannot look down and in with the affected eye and reports difficulty descending stairs, with the head tilted away from the lesion. Which cranial nerve is affected?",
+          "options": [
+            "Oculomotor (CN III)",
+            "Abducens (CN VI)",
+            "Trochlear (CN IV)",
+            "Optic (CN II)"
+          ],
+          "answer": 2,
+          "explanation": "The trochlear nerve supplies the superior oblique, which depresses and intorts the adducted eye. Its palsy causes vertical diplopia worse on downgaze (difficulty descending stairs) and a compensatory contralateral head tilt."
+        },
+        {
+          "id": "q22",
+          "subject": "Anatomy",
+          "question": "The carotid triangle of the neck is bounded by sternocleidomastoid, the superior belly of omohyoid, and the posterior belly of digastric. A key contained structure whose pulsation is palpated at the C6 level (carotid tubercle) is the:",
+          "options": [
+            "Common carotid artery bifurcation",
+            "Vertebral artery",
+            "External jugular vein",
+            "Thyrocervical trunk"
+          ],
+          "answer": 0,
+          "explanation": "The carotid triangle contains the common carotid artery and its bifurcation (around the level of the upper border of the thyroid cartilage, C3–C4), the internal jugular vein, and the vagus nerve. The carotid tubercle of C6 (Chassaignac's) is used to compress the artery."
+        },
+        {
+          "id": "q23",
+          "subject": "Anatomy",
+          "question": "During thyroidectomy, injury to the external laryngeal nerve (near the superior thyroid artery) causes:",
+          "options": [
+            "Complete loss of voice",
+            "Inability to swallow",
+            "Weakness of the cricothyroid with loss of voice pitch (monotonous voice, weak high notes)",
+            "Anaesthesia of the pharynx"
+          ],
+          "answer": 2,
+          "explanation": "The external laryngeal nerve supplies the cricothyroid, the tensor of the vocal cords. Its injury (closely related to the superior thyroid artery) weakens voice pitch and projection — important for singers. The internal laryngeal nerve is sensory above the cords."
+        },
+        {
+          "id": "q24",
+          "subject": "Anatomy",
+          "question": "A lesion of the hypoglossal nerve (CN XII) produces which sign on protrusion of the tongue?",
+          "options": [
+            "The tongue deviates toward the side of the lesion",
+            "The tongue deviates away from the lesion",
+            "The tongue cannot be protruded at all",
+            "Loss of taste on the anterior two-thirds"
+          ],
+          "answer": 0,
+          "explanation": "The genioglossus protrudes the tongue. With a lower motor neuron hypoglossal lesion, the affected genioglossus is weak, so the tongue deviates toward the side of the lesion on protrusion, with ipsilateral wasting and fasciculations."
+        },
+        {
+          "id": "q25",
+          "subject": "Anatomy",
+          "question": "The cavernous sinus transmits several cranial nerves. Which nerve runs freely (not in the lateral wall) through the sinus alongside the internal carotid artery?",
+          "options": [
+            "Oculomotor (III)",
+            "Trochlear (IV)",
+            "Abducens (VI)",
+            "Ophthalmic (V1)"
+          ],
+          "answer": 2,
+          "explanation": "In the cavernous sinus, CN III, IV, V1, and V2 lie in the lateral wall, whereas the abducens nerve (VI) runs freely through the sinus lateral to the internal carotid artery, making it vulnerable early in cavernous sinus pathology."
+        },
+        {
+          "id": "q26",
+          "subject": "Anatomy",
+          "question": "A stroke damaging the lateral corticospinal tract on the right side of the spinal cord causes:",
+          "options": [
+            "Contralateral spastic paralysis below the lesion",
+            "Ipsilateral spastic paralysis below the lesion",
+            "Bilateral flaccid paralysis",
+            "Loss of pain and temperature only"
+          ],
+          "answer": 1,
+          "explanation": "The lateral corticospinal tract has already decussated at the pyramids (medulla), so a lesion within the spinal cord causes ipsilateral upper motor neuron (spastic) paralysis below the level of the lesion."
+        },
+        {
+          "id": "q27",
+          "subject": "Anatomy",
+          "question": "In Brown-Séquard syndrome (spinal cord hemisection), loss of pain and temperature sensation occurs:",
+          "options": [
+            "Ipsilateral to the lesion, at and below it",
+            "Contralateral to the lesion, one or two segments below it",
+            "Bilaterally below the lesion",
+            "Only at the level of the lesion"
+          ],
+          "answer": 1,
+          "explanation": "Pain and temperature travel in the spinothalamic tract, which crosses within one to two segments of entry. Hence in cord hemisection these modalities are lost contralaterally, whereas fine touch/proprioception (dorsal columns, uncrossed) and motor function are lost ipsilaterally."
+        },
+        {
+          "id": "q28",
+          "subject": "Anatomy",
+          "question": "Occlusion of the middle cerebral artery typically produces which pattern of deficit?",
+          "options": [
+            "Contralateral hemiparesis and hemisensory loss affecting face and upper limb more than lower limb",
+            "Contralateral lower limb weakness predominantly",
+            "Ipsilateral facial weakness only",
+            "Bilateral lower limb paralysis"
+          ],
+          "answer": 0,
+          "explanation": "The middle cerebral artery supplies the lateral cerebral cortex, where the face and upper limb are represented. Occlusion causes contralateral weakness and sensory loss maximal in the face and arm, and (if dominant) aphasia. The anterior cerebral artery affects the lower limb more."
+        },
+        {
+          "id": "q29",
+          "subject": "Anatomy",
+          "question": "The blood supply to the medial part of the cerebral cortex, including the leg area of the motor cortex, is by the:",
+          "options": [
+            "Middle cerebral artery",
+            "Posterior cerebral artery",
+            "Anterior cerebral artery",
+            "Basilar artery"
+          ],
+          "answer": 2,
+          "explanation": "The anterior cerebral artery supplies the medial surface of the frontal and parietal lobes, including the paracentral lobule (leg and perineum representation). Occlusion therefore causes contralateral weakness and sensory loss predominantly in the lower limb."
+        },
+        {
+          "id": "q30",
+          "subject": "Anatomy",
+          "question": "Structures derived from the first pharyngeal (branchial) arch are supplied by which cranial nerve?",
+          "options": [
+            "Facial nerve (VII)",
+            "Glossopharyngeal nerve (IX)",
+            "Trigeminal nerve (V)",
+            "Vagus nerve (X)"
+          ],
+          "answer": 2,
+          "explanation": "Each pharyngeal arch has a specific cranial nerve: arch 1 — trigeminal (V, muscles of mastication); arch 2 — facial (VII); arch 3 — glossopharyngeal (IX); arches 4 and 6 — vagus (X). The first arch also forms the maxilla, mandible, malleus, and incus."
+        },
+        {
+          "id": "q31",
+          "subject": "Anatomy",
+          "question": "Failure of the ductus arteriosus to close after birth results in a patent ductus arteriosus. The ductus arteriosus normally connects the:",
+          "options": [
+            "Right atrium to the left atrium",
+            "Pulmonary trunk (or left pulmonary artery) to the arch of the aorta",
+            "Aorta to the inferior vena cava",
+            "Left ventricle to the aorta"
+          ],
+          "answer": 1,
+          "explanation": "The ductus arteriosus shunts blood from the pulmonary trunk to the aortic arch in fetal life, bypassing the lungs. After birth it closes to form the ligamentum arteriosum; failure produces a left-to-right shunt (PDA) with a continuous 'machinery' murmur."
+        },
+        {
+          "id": "q32",
+          "subject": "Anatomy",
+          "question": "A newborn has bilious vomiting and a 'double bubble' sign on X-ray. This classically results from failure of recanalization causing:",
+          "options": [
+            "Duodenal atresia",
+            "Tracheo-oesophageal fistula",
+            "Pyloric stenosis",
+            "Meckel's diverticulum"
+          ],
+          "answer": 0,
+          "explanation": "Duodenal atresia results from failure of recanalization of the duodenal lumen (which is temporarily obliterated by proliferating epithelium in the embryo). It presents with bilious vomiting and the classic 'double bubble' (distended stomach and proximal duodenum) and is associated with Down syndrome."
+        },
+        {
+          "id": "q33",
+          "subject": "Anatomy",
+          "question": "Meckel's diverticulum, a remnant of the vitellointestinal (omphalomesenteric) duct, classically follows the 'rule of 2s'. It is located:",
+          "options": [
+            "In the jejunum, 20 cm from the duodenojejunal flexure",
+            "In the ileum, about 2 feet (60 cm) proximal to the ileocaecal valve",
+            "In the ascending colon",
+            "At the splenic flexure"
+          ],
+          "answer": 1,
+          "explanation": "Meckel's diverticulum is a true diverticulum on the antimesenteric border of the ileum, about 2 feet proximal to the ileocaecal junction, roughly 2 inches long, in about 2% of people, and may contain 2 types of ectopic tissue (gastric and pancreatic)."
+        },
+        {
+          "id": "q34",
+          "subject": "Anatomy",
+          "question": "On histology, an organ shows serous acini with prominent zymogen granules and scattered islets of Langerhans containing endocrine cells. This describes the:",
+          "options": [
+            "Parotid gland",
+            "Pancreas",
+            "Thyroid gland",
+            "Liver"
+          ],
+          "answer": 1,
+          "explanation": "The pancreas has an exocrine portion of serous acini (secreting zymogen granules of digestive enzymes) and an endocrine portion — the islets of Langerhans (alpha, beta, delta cells). The combination of serous acini plus islets is unique to the pancreas."
+        },
+        {
+          "id": "q35",
+          "subject": "Anatomy",
+          "question": "A histological section shows stratified squamous keratinized epithelium. This type of epithelium is normally found in the:",
+          "options": [
+            "Lining of the trachea",
+            "Lining of the oesophagus",
+            "Epidermis of the skin",
+            "Lining of the urinary bladder"
+          ],
+          "answer": 2,
+          "explanation": "Stratified squamous keratinized epithelium lines surfaces exposed to drying and abrasion — the epidermis of the skin. The oesophagus is non-keratinized stratified squamous, the trachea is pseudostratified ciliated columnar, and the bladder is transitional (urothelium)."
+        },
+        {
+          "id": "q36",
+          "subject": "Anatomy",
+          "question": "During a lumbar puncture in an adult, the needle is usually inserted at the L3–L4 interspace to avoid the spinal cord because the cord (conus medullaris) in adults typically ends at:",
+          "options": [
+            "The lower border of L1 / L1–L2",
+            "The level of S2",
+            "The lower border of L4",
+            "The level of T12"
+          ],
+          "answer": 0,
+          "explanation": "In adults the spinal cord ends as the conus medullaris at the lower border of L1 (L1–L2). Below this lies the cauda equina within the subarachnoid space, so lumbar puncture at L3–L4 or L4–L5 (level of the iliac crests) safely samples CSF without injuring the cord."
+        }
+      ]
+    }
+  ]
+}

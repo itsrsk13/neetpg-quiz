@@ -1,0 +1,303 @@
+{
+  "id": "subject-ophthalmology",
+  "title": "Subject Practice — Ophthalmology",
+  "category": "subject",
+  "subject": "Ophthalmology",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Ophthalmology",
+      "questions": [
+        {
+          "id": "q1",
+          "subject": "Ophthalmology",
+          "question": "A 65-year-old man reports gradual, painless, progressive diminution of vision in both eyes with glare in bright sunlight. Examination shows a grayish opacity in the lens. What is the most common type of age-related cataract?",
+          "options": ["Anterior polar cataract", "Nuclear sclerotic cataract", "Posterior subcapsular cataract", "Cortical (cuneiform) cataract"],
+          "answer": 1,
+          "explanation": "Nuclear sclerosis is the most common form of age-related (senile) cataract, causing progressive lens hardening and yellowing, myopic shift ('second sight'), and glare."
+        },
+        {
+          "id": "q2",
+          "subject": "Ophthalmology",
+          "question": "Which type of cataract characteristically causes early and disproportionate loss of near vision and glare in bright light, and is associated with diabetes and corticosteroid use?",
+          "options": ["Posterior subcapsular cataract", "Nuclear cataract", "Cortical cataract", "Anterior subcapsular cataract"],
+          "answer": 0,
+          "explanation": "Posterior subcapsular cataract lies near the nodal point of the eye, so it disproportionately affects near vision and causes glare. It is classically seen with diabetes, steroids, and radiation."
+        },
+        {
+          "id": "q3",
+          "subject": "Ophthalmology",
+          "question": "The current standard surgical technique for age-related cataract with in-the-bag posterior chamber intraocular lens implantation is:",
+          "options": ["Intracapsular cataract extraction (ICCE)", "Couching", "Phacoemulsification", "Extracapsular cataract extraction with large limbal incision"],
+          "answer": 2,
+          "explanation": "Phacoemulsification uses ultrasound through a small self-sealing incision to emulsify and aspirate the nucleus, preserving the posterior capsule for a foldable IOL. It is the preferred modern technique."
+        },
+        {
+          "id": "q4",
+          "subject": "Ophthalmology",
+          "question": "A patient develops gradual visual decline months to years after uneventful cataract surgery, with an intact IOL. The most likely cause is:",
+          "options": ["Endophthalmitis", "Corneal decompensation", "Cystoid macular edema", "Posterior capsular opacification"],
+          "answer": 3,
+          "explanation": "Posterior capsular opacification ('after-cataract') from residual lens epithelial cell proliferation is the commonest late complication. It is treated with Nd:YAG laser capsulotomy."
+        },
+        {
+          "id": "q5",
+          "subject": "Ophthalmology",
+          "question": "Primary open-angle glaucoma is best characterized by which of the following?",
+          "options": ["Sudden severe pain with a mid-dilated fixed pupil", "Chronic, painless, insidious loss of peripheral vision with an open angle on gonioscopy", "Shallow anterior chamber with acute IOP rise", "Corneal edema and haloes as the presenting feature"],
+          "answer": 1,
+          "explanation": "POAG is a chronic, painless optic neuropathy with an open drainage angle, progressive cupping, and peripheral (arcuate) field loss. Central vision is preserved until late."
+        },
+        {
+          "id": "q6",
+          "subject": "Ophthalmology",
+          "question": "A 55-year-old hypermetrope presents at night with a severely painful red eye, haloes around lights, nausea, vomiting, and a fixed mid-dilated pupil. IOP is 50 mmHg. The diagnosis is:",
+          "options": ["Acute angle-closure glaucoma", "Primary open-angle glaucoma", "Anterior uveitis", "Central retinal artery occlusion"],
+          "answer": 0,
+          "explanation": "Acute angle-closure glaucoma presents with a very painful red eye, haloes, a fixed semi-dilated pupil, a shallow anterior chamber, and markedly raised IOP. Hypermetropes with shallow chambers are predisposed."
+        },
+        {
+          "id": "q7",
+          "subject": "Ophthalmology",
+          "question": "The definitive treatment to prevent recurrence of acute primary angle-closure glaucoma, and prophylaxis for the fellow eye, is:",
+          "options": ["Topical timolol lifelong", "Trabeculectomy", "Laser peripheral iridotomy", "Oral acetazolamide lifelong"],
+          "answer": 2,
+          "explanation": "Laser peripheral iridotomy creates an alternative aqueous pathway, relieving pupillary block. It is definitive and is done prophylactically in the fellow (predisposed) eye."
+        },
+        {
+          "id": "q8",
+          "subject": "Ophthalmology",
+          "question": "Which first-line topical anti-glaucoma drug lowers IOP by increasing uveoscleral outflow and can cause iris hyperpigmentation and eyelash growth?",
+          "options": ["Timolol", "Pilocarpine", "Latanoprost", "Brimonidine"],
+          "answer": 2,
+          "explanation": "Prostaglandin analogues such as latanoprost increase uveoscleral outflow, are the most potent IOP-lowering agents, and cause iris/periocular hyperpigmentation and eyelash lengthening (hypertrichosis)."
+        },
+        {
+          "id": "q9",
+          "subject": "Ophthalmology",
+          "question": "A patient sees distant objects clearly but near objects are blurred, corrected with a convex (plus) lens. The refractive error is:",
+          "options": ["Myopia", "Regular astigmatism", "Emmetropia", "Hypermetropia"],
+          "answer": 3,
+          "explanation": "In hypermetropia the image forms behind the retina; a convex (converging, plus) lens corrects it. Near vision is affected earlier as accommodation is exhausted."
+        },
+        {
+          "id": "q10",
+          "subject": "Ophthalmology",
+          "question": "Pathological (degenerative) myopia is most strongly associated with which sight-threatening complication?",
+          "options": ["Angle-closure glaucoma", "Anterior uveitis", "Rhegmatogenous retinal detachment", "Acute dacryocystitis"],
+          "answer": 2,
+          "explanation": "Axial elongation in pathological myopia causes peripheral retinal thinning and lattice degeneration, predisposing to retinal breaks and rhegmatogenous retinal detachment. Myopic maculopathy also threatens vision."
+        },
+        {
+          "id": "q11",
+          "subject": "Ophthalmology",
+          "question": "The gradual loss of accommodation with age, causing difficulty with near tasks around 40 years and corrected with reading (plus) glasses, is called:",
+          "options": ["Presbyopia", "Myopia", "Amblyopia", "Anisometropia"],
+          "answer": 0,
+          "explanation": "Presbyopia is the age-related decline in lens elasticity and ciliary muscle function, reducing accommodation. It typically manifests around 40 years and is corrected with plus (convex) reading lenses."
+        },
+        {
+          "id": "q12",
+          "subject": "Ophthalmology",
+          "question": "The earliest and most common ophthalmoscopic sign of non-proliferative diabetic retinopathy is:",
+          "options": ["Neovascularization at the disc", "Microaneurysms", "Vitreous hemorrhage", "Tractional retinal detachment"],
+          "answer": 1,
+          "explanation": "Microaneurysms (outpouchings of retinal capillaries) are the earliest clinically detectable lesion of diabetic retinopathy. Neovascularization and vitreous hemorrhage are features of advanced proliferative disease."
+        },
+        {
+          "id": "q13",
+          "subject": "Ophthalmology",
+          "question": "The hallmark that defines PROLIFERATIVE diabetic retinopathy is:",
+          "options": ["Hard exudates", "Cotton-wool spots", "Dot-and-blot hemorrhages", "Retinal neovascularization"],
+          "answer": 3,
+          "explanation": "Neovascularization (new vessels at the disc or elsewhere), driven by VEGF from ischemia, defines proliferative diabetic retinopathy and risks vitreous hemorrhage and tractional detachment. Treatment is panretinal photocoagulation with/without anti-VEGF."
+        },
+        {
+          "id": "q14",
+          "subject": "Ophthalmology",
+          "question": "In hypertensive retinopathy, the 'silver-wiring' of arterioles and arteriovenous nicking (Gunn's sign) correspond to which Keith-Wagener-Barker grade features?",
+          "options": ["Grade 1-2 (chronic arteriosclerotic changes)", "Grade 3 only", "Grade 4 with papilledema", "Not seen in hypertensive retinopathy"],
+          "answer": 0,
+          "explanation": "Copper/silver-wiring and AV nicking reflect chronic arteriolar sclerosis, graded 1-2. Grade 3 adds hemorrhages, exudates, and cotton-wool spots; grade 4 adds papilledema (malignant hypertension)."
+        },
+        {
+          "id": "q15",
+          "subject": "Ophthalmology",
+          "question": "A 60-year-old presents with sudden painless loss of vision and a 'blood and thunder' fundus with diffuse retinal hemorrhages in all quadrants, dilated tortuous veins, and disc edema. The diagnosis is:",
+          "options": ["Central retinal artery occlusion", "Central retinal vein occlusion", "Retinal detachment", "Optic neuritis"],
+          "answer": 1,
+          "explanation": "Central retinal vein occlusion causes sudden painless visual loss with widespread ('blood and thunder') hemorrhages, venous dilation/tortuosity, cotton-wool spots, and disc edema. Macular edema and neovascular sequelae are common."
+        },
+        {
+          "id": "q16",
+          "subject": "Ophthalmology",
+          "question": "A patient with sudden painless monocular vision loss shows a pale retina with a cherry-red spot at the macula. The most likely diagnosis is:",
+          "options": ["Central retinal artery occlusion", "Vitreous hemorrhage", "Wet age-related macular degeneration", "Posterior vitreous detachment"],
+          "answer": 0,
+          "explanation": "A cherry-red spot with retinal whitening (edema) results from inner retinal ischemia in central retinal artery occlusion; the intact choroidal circulation shows through the thin fovea. It is an ocular emergency."
+        },
+        {
+          "id": "q17",
+          "subject": "Ophthalmology",
+          "question": "A myope presents with sudden onset of floaters, flashes of light (photopsia), and a curtain descending over the visual field. The most likely diagnosis is:",
+          "options": ["Vitreous hemorrhage", "Optic neuritis", "Amaurosis fugax", "Rhegmatogenous retinal detachment"],
+          "answer": 3,
+          "explanation": "Flashes, floaters, and a progressing curtain-like field defect are classic for rhegmatogenous retinal detachment, usually from a retinal break allowing fluid to separate the neurosensory retina from the RPE. Prompt surgery is required."
+        },
+        {
+          "id": "q18",
+          "subject": "Ophthalmology",
+          "question": "Ophthalmia neonatorum presenting with profuse, hyperacute purulent conjunctivitis within the first 2-4 days of life is most commonly caused by:",
+          "options": ["Chlamydia trachomatis", "Herpes simplex virus", "Neisseria gonorrhoeae", "Staphylococcus aureus"],
+          "answer": 2,
+          "explanation": "Gonococcal ophthalmia neonatorum presents within 2-5 days with hyperacute, copious purulent discharge and can rapidly cause corneal perforation. Chlamydial conjunctivitis typically appears later (day 5-14)."
+        },
+        {
+          "id": "q19",
+          "subject": "Ophthalmology",
+          "question": "A contact lens wearer presents with a painful red eye, photophobia, and a corneal ulcer with a hypopyon. Which organism is the most common cause of bacterial keratitis in contact lens users?",
+          "options": ["Streptococcus pneumoniae", "Pseudomonas aeruginosa", "Staphylococcus epidermidis", "Moraxella"],
+          "answer": 1,
+          "explanation": "Pseudomonas aeruginosa is the classic and most common cause of contact-lens-associated bacterial keratitis, producing a rapidly progressive suppurative ulcer with a greenish mucopurulent discharge."
+        },
+        {
+          "id": "q20",
+          "subject": "Ophthalmology",
+          "question": "A patient with a red painful eye shows a branching (dendritic) corneal ulcer that stains with fluorescein. The causative agent and appropriate treatment are:",
+          "options": ["Herpes simplex virus; topical acyclovir", "Bacterial; topical corticosteroids alone", "Fungal; topical natamycin", "Acanthamoeba; topical antibiotics"],
+          "answer": 0,
+          "explanation": "A dendritic ulcer is pathognomonic of herpes simplex epithelial keratitis. Treatment is topical/oral antivirals (e.g., acyclovir); topical corticosteroids alone are contraindicated as they worsen the infection."
+        },
+        {
+          "id": "q21",
+          "subject": "Ophthalmology",
+          "question": "In a patient presenting with a red eye, which feature most strongly suggests a serious cause (e.g., acute glaucoma, keratitis, uveitis) rather than simple conjunctivitis?",
+          "options": ["Watery discharge with normal vision", "Itching with bilateral involvement", "Ciliary (circumcorneal) congestion with pain and reduced vision", "Foreign body sensation with normal pupil"],
+          "answer": 2,
+          "explanation": "Ciliary/circumcorneal congestion, ocular pain, photophobia, reduced vision, and an abnormal pupil are 'danger signs' pointing to sight-threatening disease. Conjunctivitis usually spares vision and shows superficial conjunctival congestion."
+        },
+        {
+          "id": "q22",
+          "subject": "Ophthalmology",
+          "question": "A young adult presents with a painful red eye, photophobia, blurred vision, ciliary congestion, small pupil, and cells and flare in the anterior chamber. The diagnosis is:",
+          "options": ["Bacterial conjunctivitis", "Anterior uveitis (iridocyclitis)", "Episcleritis", "Blepharitis"],
+          "answer": 1,
+          "explanation": "Anterior uveitis presents with pain, photophobia, ciliary congestion, miosis, keratic precipitates, and anterior chamber cells and flare. Cycloplegics and topical steroids are the mainstay of treatment."
+        },
+        {
+          "id": "q23",
+          "subject": "Ophthalmology",
+          "question": "Which systemic HLA-B27-associated condition is most classically linked with recurrent acute anterior uveitis?",
+          "options": ["Rheumatoid arthritis", "Systemic lupus erythematosus", "Gout", "Ankylosing spondylitis"],
+          "answer": 3,
+          "explanation": "HLA-B27-related spondyloarthropathies, especially ankylosing spondylitis (and reactive arthritis, IBD), are the classic systemic associations of recurrent acute non-granulomatous anterior uveitis."
+        },
+        {
+          "id": "q24",
+          "subject": "Ophthalmology",
+          "question": "A patient with raised intracranial pressure has bilateral optic disc swelling with blurred disc margins but preserved visual acuity and an enlarged blind spot. This is:",
+          "options": ["Optic neuritis", "Papilledema", "Anterior ischemic optic neuropathy", "Optic atrophy"],
+          "answer": 1,
+          "explanation": "Papilledema is bilateral disc swelling due to raised intracranial pressure. Visual acuity is preserved early, with an enlarged blind spot; transient visual obscurations occur. It requires neuroimaging and pressure measurement."
+        },
+        {
+          "id": "q25",
+          "subject": "Ophthalmology",
+          "question": "A young woman has sudden unilateral vision loss with pain on eye movement, a relative afferent pupillary defect, and impaired color vision. This presentation is most characteristic of:",
+          "options": ["Optic neuritis", "Papilledema", "Central retinal vein occlusion", "Cataract"],
+          "answer": 0,
+          "explanation": "Optic neuritis (often associated with multiple sclerosis) causes subacute unilateral vision loss, pain on eye movement, a relative afferent pupillary defect, and dyschromatopsia. Most have a normal disc (retrobulbar) initially."
+        },
+        {
+          "id": "q26",
+          "subject": "Ophthalmology",
+          "question": "A lesion at the optic chiasm (e.g., pituitary adenoma) classically produces which visual field defect?",
+          "options": ["Central scotoma", "Homonymous hemianopia", "Altitudinal defect", "Bitemporal hemianopia"],
+          "answer": 3,
+          "explanation": "Chiasmal compression damages the crossing nasal retinal fibers, producing bitemporal hemianopia. A pituitary adenoma pressing from below classically affects the superior temporal fields first."
+        },
+        {
+          "id": "q27",
+          "subject": "Ophthalmology",
+          "question": "A lesion of the optic tract or complete lesion of the optic radiation/visual cortex on one side produces:",
+          "options": ["Bitemporal hemianopia", "Contralateral homonymous hemianopia", "Ipsilateral monocular blindness", "Tunnel vision"],
+          "answer": 1,
+          "explanation": "Retrochiasmal lesions (optic tract, radiation, or occipital cortex) cause a contralateral homonymous hemianopia. Occipital lesions often show macular sparing."
+        },
+        {
+          "id": "q28",
+          "subject": "Ophthalmology",
+          "question": "The earliest symptom of vitamin A deficiency (xerophthalmia) is:",
+          "options": ["Keratomalacia", "Corneal perforation", "Bitot's spots", "Night blindness (nyctalopia)"],
+          "answer": 3,
+          "explanation": "Night blindness (impaired rod function from reduced rhodopsin) is the earliest symptom of vitamin A deficiency, preceding conjunctival xerosis, Bitot's spots, corneal xerosis, and keratomalacia."
+        },
+        {
+          "id": "q29",
+          "subject": "Ophthalmology",
+          "question": "Bitot's spots, the triangular foamy grayish patches on the bulbar conjunctiva seen in vitamin A deficiency, represent:",
+          "options": ["Subconjunctival hemorrhage", "Pterygium", "Pinguecula", "Conjunctival xerosis with keratinized epithelium and Corynebacterium xerosis"],
+          "answer": 3,
+          "explanation": "Bitot's spots are areas of conjunctival xerosis with keratinized squamous metaplasia and superimposed Corynebacterium xerosis, giving a foamy appearance. They are a clinical marker of vitamin A deficiency (WHO sign X1B)."
+        },
+        {
+          "id": "q30",
+          "subject": "Ophthalmology",
+          "question": "The most sight-threatening ocular complication of severe vitamin A deficiency, characterized by liquefactive necrosis of the cornea, is:",
+          "options": ["Bitot's spots", "Conjunctival xerosis", "Keratomalacia", "Night blindness"],
+          "answer": 2,
+          "explanation": "Keratomalacia is the colliquative (liquefactive) necrosis of the cornea in advanced vitamin A deficiency, leading to perforation and blindness. It is an emergency requiring high-dose vitamin A."
+        },
+        {
+          "id": "q31",
+          "subject": "Ophthalmology",
+          "question": "Amblyopia ('lazy eye') is best defined as:",
+          "options": ["An organic structural defect of the retina", "Loss of accommodation with age", "Reduced best-corrected visual acuity from abnormal visual development, without a corresponding structural lesion", "Opacification of the crystalline lens"],
+          "answer": 2,
+          "explanation": "Amblyopia is a developmental reduction in best-corrected visual acuity due to abnormal visual experience in early childhood (strabismus, anisometropia, or deprivation), with no commensurate organic lesion. Early treatment is critical."
+        },
+        {
+          "id": "q32",
+          "subject": "Ophthalmology",
+          "question": "The mainstay of treatment for amblyopia in a child with strabismus, after correcting any refractive error, is:",
+          "options": ["Occlusion (patching) of the better-seeing eye", "Immediate strabismus surgery in all cases", "Observation until adulthood", "Bilateral cycloplegia"],
+          "answer": 0,
+          "explanation": "After full refractive correction, occlusion therapy (patching the dominant eye) or atropine penalization forces use of the amblyopic eye, improving vision. Treatment is most effective within the sensitive period of visual development."
+        },
+        {
+          "id": "q33",
+          "subject": "Ophthalmology",
+          "question": "The simplest clinical test to detect manifest strabismus and estimate deviation using a light reflex on the cornea is:",
+          "options": ["Schirmer test", "Applanation tonometry", "Amsler grid", "Hirschberg corneal reflex test"],
+          "answer": 3,
+          "explanation": "The Hirschberg test assesses the position of the corneal light reflex to detect and roughly quantify manifest strabismus. The cover-uncover and alternate cover tests further characterize the deviation."
+        },
+        {
+          "id": "q34",
+          "subject": "Ophthalmology",
+          "question": "The gold-standard instrument for measuring intraocular pressure in clinical practice is:",
+          "options": ["Schiotz (indentation) tonometer", "Non-contact air-puff tonometer", "Goldmann applanation tonometer", "Digital palpation"],
+          "answer": 2,
+          "explanation": "Goldmann applanation tonometry is the clinical gold standard for IOP measurement, based on the Imbert-Fick principle. It is more accurate than indentation or air-puff methods, though corneal thickness can affect readings."
+        },
+        {
+          "id": "q35",
+          "subject": "Ophthalmology",
+          "question": "A patient develops a sudden severely painful red eye with rapidly decreasing vision, hypopyon, and lid edema a few days after cataract surgery. The most likely diagnosis is:",
+          "options": ["Posterior capsular opacification", "Acute postoperative endophthalmitis", "Cystoid macular edema", "Allergic conjunctivitis"],
+          "answer": 1,
+          "explanation": "Acute postoperative endophthalmitis presents within days of surgery with pain, marked vision loss, hypopyon, and intense inflammation. It is a sight-threatening emergency requiring urgent vitreous tap and intravitreal antibiotics."
+        },
+        {
+          "id": "q36",
+          "subject": "Ophthalmology",
+          "question": "Which fundus finding is characteristic of advanced glaucomatous optic neuropathy?",
+          "options": ["Increased cup-to-disc ratio with thinning of the neuroretinal rim", "Cherry-red spot at the macula", "Flame-shaped hemorrhages in all quadrants", "Drusen at the macula"],
+          "answer": 0,
+          "explanation": "Glaucomatous damage produces progressive enlargement of the optic cup (increased cup-to-disc ratio) with neuroretinal rim thinning, notching, and bayoneting of vessels, correlating with the retinal nerve fiber layer loss."
+        }
+      ]
+    }
+  ]
+}

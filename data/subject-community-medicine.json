@@ -1,0 +1,303 @@
+{
+  "id": "subject-community-medicine",
+  "title": "Subject Practice — Community Medicine (PSM)",
+  "category": "subject",
+  "subject": "Community Medicine",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Community Medicine",
+      "questions": [
+        {
+          "id": "q1",
+          "subject": "Community Medicine",
+          "question": "Which study design is most appropriate for investigating the cause of an acute disease outbreak with a rare exposure and is efficient for studying rare diseases?",
+          "options": ["Cohort study", "Case-control study", "Randomized controlled trial", "Ecological study"],
+          "answer": 1,
+          "explanation": "Case-control studies start with diseased (cases) and non-diseased (controls) and look backward for exposure. They are quick, cheap, and ideal for rare diseases and outbreak investigation. They cannot directly calculate incidence or relative risk; instead they estimate odds ratio."
+        },
+        {
+          "id": "q2",
+          "subject": "Community Medicine",
+          "question": "The measure of association directly calculated from a case-control study is the:",
+          "options": ["Relative risk", "Attributable risk", "Odds ratio", "Incidence rate"],
+          "answer": 2,
+          "explanation": "In a case-control study, incidence cannot be measured because subjects are selected by disease status; therefore relative risk cannot be computed directly. The odds ratio is calculated and approximates relative risk when the disease is rare."
+        },
+        {
+          "id": "q3",
+          "subject": "Community Medicine",
+          "question": "In a cohort study, if the incidence of disease in exposed is 30 per 1000 and in unexposed is 10 per 1000, the relative risk is:",
+          "options": ["3", "20", "0.33", "40"],
+          "answer": 0,
+          "explanation": "Relative risk = incidence in exposed / incidence in unexposed = 30/10 = 3. This means the exposed group has 3 times the risk of disease compared with the unexposed group. (Attributable risk would be 30 - 10 = 20 per 1000.)"
+        },
+        {
+          "id": "q4",
+          "subject": "Community Medicine",
+          "question": "A screening test's ability to correctly identify those who truly have the disease is called:",
+          "options": ["Specificity", "Sensitivity", "Positive predictive value", "Negative predictive value"],
+          "answer": 1,
+          "explanation": "Sensitivity = true positives / (true positives + false negatives); it measures the proportion of actual diseased persons correctly identified as positive. A highly sensitive test is used to rule OUT disease (SnNout). Specificity identifies true non-diseased persons."
+        },
+        {
+          "id": "q5",
+          "subject": "Community Medicine",
+          "question": "The predictive value of a positive screening test is most affected by which factor when sensitivity and specificity are held constant?",
+          "options": ["Sample size", "Prevalence of the disease", "Incidence rate", "Case fatality rate"],
+          "answer": 1,
+          "explanation": "Positive predictive value depends heavily on the prevalence of disease in the population tested. As prevalence rises, PPV rises even if sensitivity and specificity are unchanged. This is why screening low-prevalence populations yields many false positives."
+        },
+        {
+          "id": "q6",
+          "subject": "Community Medicine",
+          "question": "Systematic error introduced when cases and controls differ in accuracy of recall of past exposure is termed:",
+          "options": ["Selection bias", "Recall bias", "Confounding", "Berkson's bias"],
+          "answer": 1,
+          "explanation": "Recall bias is an information bias common in case-control studies where diseased persons (cases) remember and report past exposures more completely than controls, distorting the association. Berkson's bias is a form of selection bias in hospital-based studies."
+        },
+        {
+          "id": "q7",
+          "subject": "Community Medicine",
+          "question": "A variable that is associated with both the exposure and the outcome and is not an intermediate step in the causal pathway is a:",
+          "options": ["Effect modifier", "Confounder", "Mediator", "Collider"],
+          "answer": 1,
+          "explanation": "A confounder is independently associated with the exposure and is an independent risk factor for the outcome, distorting the true association. It is controlled by randomization, restriction, matching, stratification, or multivariable analysis. It must not lie on the causal pathway."
+        },
+        {
+          "id": "q8",
+          "subject": "Community Medicine",
+          "question": "Which statistical test is most appropriate to compare the mean systolic blood pressure between two independent groups of patients?",
+          "options": ["Chi-square test", "Paired t-test", "Unpaired (independent) t-test", "McNemar's test"],
+          "answer": 2,
+          "explanation": "The unpaired (independent samples) t-test compares means of a continuous, normally distributed variable between two independent groups. A paired t-test is used for before-after measurements in the same subjects, and chi-square is for categorical data."
+        },
+        {
+          "id": "q9",
+          "subject": "Community Medicine",
+          "question": "In a normal (Gaussian) distribution, approximately what percentage of observations lie within mean ± 2 standard deviations?",
+          "options": ["68%", "95%", "99.7%", "50%"],
+          "answer": 1,
+          "explanation": "In a normal distribution, mean ± 1 SD covers ~68.3%, mean ± 2 SD covers ~95.4% (commonly rounded to 95%), and mean ± 3 SD covers ~99.7% of observations. This underlies the 95% reference range and confidence intervals."
+        },
+        {
+          "id": "q10",
+          "subject": "Community Medicine",
+          "question": "Which test is used to analyze the association between two qualitative (categorical) variables in a contingency table?",
+          "options": ["Chi-square test", "Student's t-test", "ANOVA", "Pearson correlation"],
+          "answer": 0,
+          "explanation": "The chi-square test assesses whether observed frequencies of categorical variables differ from expected frequencies, testing association in a contingency table. When expected cell counts are small (<5), Fisher's exact test is preferred. ANOVA compares means of >2 groups."
+        },
+        {
+          "id": "q11",
+          "subject": "Community Medicine",
+          "question": "The current Infant Mortality Rate (IMR) target set for India under the National Health Policy 2017 to be achieved by 2025 is:",
+          "options": ["50 per 1000 live births", "40 per 1000 live births", "28 per 1000 live births", "12 per 1000 live births"],
+          "answer": 2,
+          "explanation": "The National Health Policy 2017 set a target to reduce IMR to 28 per 1000 live births by 2025 and Under-5 Mortality Rate to 23 by 2025. IMR is the number of infant deaths (under 1 year) per 1000 live births in a year and is a sensitive index of a nation's health."
+        },
+        {
+          "id": "q12",
+          "subject": "Community Medicine",
+          "question": "Maternal Mortality Ratio (MMR) is expressed per:",
+          "options": ["1000 live births", "1000 women of reproductive age", "100000 live births", "100000 pregnancies"],
+          "answer": 2,
+          "explanation": "MMR is the number of maternal deaths (during pregnancy, childbirth, or within 42 days of termination) per 100,000 live births. India's SDG target is MMR below 70 per 100,000 live births by 2030; the country has already crossed the earlier NHP goal."
+        },
+        {
+          "id": "q13",
+          "subject": "Community Medicine",
+          "question": "Which of the following vaccines is given at birth under India's Universal Immunization Programme?",
+          "options": ["Measles-Rubella (MR)", "DPT booster", "OPV-0, BCG and Hepatitis B birth dose", "Pentavalent"],
+          "answer": 2,
+          "explanation": "At birth, the UIP schedule includes BCG, OPV zero dose (OPV-0), and Hepatitis B birth dose (within 24 hours). Pentavalent, OPV, fIPV and Rotavirus/PCV begin at 6 weeks; the first MR dose is at 9-12 months."
+        },
+        {
+          "id": "q14",
+          "subject": "Community Medicine",
+          "question": "Under the Universal Immunization Programme, the first dose of measles-rubella (MR) vaccine is recommended at what age?",
+          "options": ["6 weeks", "14 weeks", "9 completed months", "16-24 months"],
+          "answer": 2,
+          "explanation": "The first dose of MR vaccine is given at 9 completed months (up to 12 months). The second MR dose is given at 16-24 months. Maternal antibodies wane by 9 months, allowing effective seroconversion."
+        },
+        {
+          "id": "q15",
+          "subject": "Community Medicine",
+          "question": "The National Immunization Schedule provides how many doses of Vitamin A prophylaxis, and the first dose is given at:",
+          "options": ["Total 9 doses; first at 9 months with measles", "Total 5 doses; first at birth", "Total 3 doses; first at 6 weeks", "Total 9 doses; first at 6 months"],
+          "answer": 0,
+          "explanation": "Under the National Vitamin A prophylaxis programme, 9 doses are given: the first (100,000 IU) at 9 months along with measles-rubella vaccine, and subsequent doses (200,000 IU each) every 6 months up to 5 years of age."
+        },
+        {
+          "id": "q16",
+          "subject": "Community Medicine",
+          "question": "Keratomalacia and Bitot's spots are clinical features of deficiency of which vitamin?",
+          "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"],
+          "answer": 0,
+          "explanation": "Vitamin A deficiency causes ocular signs (xerophthalmia) including night blindness (earliest), conjunctival xerosis, Bitot's spots, corneal xerosis, and keratomalacia (corneal necrosis, a blinding emergency). It is the leading cause of preventable childhood blindness."
+        },
+        {
+          "id": "q17",
+          "subject": "Community Medicine",
+          "question": "The most sensitive indicator of iodine deficiency in a community and the recommended level of iodine in salt at the consumer level are:",
+          "options": ["Goiter rate; 5 ppm", "Neonatal hypothyroidism; 15 ppm at consumer level", "Cretinism; 30 ppm", "Urinary iodine; 5 ppm"],
+          "answer": 1,
+          "explanation": "Iodized salt must contain not less than 15 ppm of iodine at the consumer level (30 ppm at production). Neonatal hypothyroidism (via TSH screening) is regarded as the most sensitive indicator of iodine deficiency in a population. Median urinary iodine reflects recent intake at community level."
+        },
+        {
+          "id": "q18",
+          "subject": "Community Medicine",
+          "question": "According to WHO classification of protein-energy malnutrition, kwashiorkor is primarily characterized by:",
+          "options": ["Severe wasting without edema", "Edema with relatively preserved weight, and skin/hair changes", "Weight below 60% with no edema", "Isolated stunting"],
+          "answer": 1,
+          "explanation": "Kwashiorkor results from protein deficiency and is characterized by bilateral pitting edema, moon face, flag-sign hair changes, dermatosis, hepatomegaly and apathy. Marasmus is severe wasting (gross muscle and fat loss) without edema. Marasmic-kwashiorkor combines both."
+        },
+        {
+          "id": "q19",
+          "subject": "Community Medicine",
+          "question": "The permissible upper limit of fluoride in drinking water as per BIS/Indian standards (acceptable limit) is:",
+          "options": ["0.5 mg/L", "1.0 mg/L", "3.0 mg/L", "5.0 mg/L"],
+          "answer": 1,
+          "explanation": "As per IS 10500, the acceptable limit of fluoride in drinking water is 1.0 mg/L (permissible limit up to 1.5 mg/L in absence of an alternative source). Excess fluoride causes dental and skeletal fluorosis; deficiency (<0.5 mg/L) predisposes to dental caries."
+        },
+        {
+          "id": "q20",
+          "subject": "Community Medicine",
+          "question": "The most reliable indicator of recent fecal contamination of water is the presence of:",
+          "options": ["Clostridium perfringens", "Escherichia coli (thermotolerant coliform)", "Streptococcus faecalis", "Total coliform count only"],
+          "answer": 1,
+          "explanation": "E. coli (thermotolerant/faecal coliform) is the most specific and reliable indicator of recent faecal pollution of water. Ideally, treated drinking water should contain zero coliforms per 100 mL. Clostridium perfringens spores indicate remote/intermittent contamination."
+        },
+        {
+          "id": "q21",
+          "subject": "Community Medicine",
+          "question": "Which chemical is used for disinfection of water in the horrock's test / measures the correct dose of bleaching powder required?",
+          "options": ["Sodium thiosulphate", "Orthotolidine", "Horrock's apparatus with bleaching powder", "Alum"],
+          "answer": 2,
+          "explanation": "Horrock's apparatus is used to estimate the dose of bleaching powder required to disinfect a given volume of well water in the field. The orthotolidine (OT) test measures residual chlorine; free residual chlorine of 0.5 mg/L after 1 hour contact indicates adequate disinfection."
+        },
+        {
+          "id": "q22",
+          "subject": "Community Medicine",
+          "question": "Under India's Revised National Tuberculosis Control Programme (now National TB Elimination Programme), the year targeted for TB elimination is:",
+          "options": ["2030", "2025", "2027", "2035"],
+          "answer": 1,
+          "explanation": "India's National TB Elimination Programme (NTEP) targets TB elimination by 2025, five years ahead of the global SDG target of 2030. Elimination is defined as reducing incidence to less than 1 case per million population."
+        },
+        {
+          "id": "q23",
+          "subject": "Community Medicine",
+          "question": "The primary diagnostic tool recommended as the initial (upfront) test for pulmonary TB under NTEP for presumptive cases is increasingly:",
+          "options": ["Sputum smear microscopy only", "Chest X-ray only", "Nucleic acid amplification test (e.g., CBNAAT/Truenat)", "Mantoux test"],
+          "answer": 2,
+          "explanation": "NTEP promotes molecular nucleic acid amplification tests (CBNAAT/GeneXpert, Truenat) as upfront diagnostics because they rapidly detect Mycobacterium tuberculosis and rifampicin resistance simultaneously, improving early diagnosis of drug-resistant TB compared with smear microscopy."
+        },
+        {
+          "id": "q24",
+          "subject": "Community Medicine",
+          "question": "Which vector transmits Japanese encephalitis, a disease targeted under India's National Vector Borne Disease Control Programme?",
+          "options": ["Aedes aegypti", "Culex tritaeniorhynchus", "Anopheles culicifacies", "Phlebotomus argentipes"],
+          "answer": 1,
+          "explanation": "Japanese encephalitis is transmitted by Culex mosquitoes, chiefly Culex tritaeniorhynchus, which breed in rice paddies; pigs and ardeid birds are amplifying/reservoir hosts. Aedes transmits dengue/chikungunya, Anopheles transmits malaria, and Phlebotomus (sandfly) transmits kala-azar."
+        },
+        {
+          "id": "q25",
+          "subject": "Community Medicine",
+          "question": "The multidrug therapy (MDT) regimen for multibacillary leprosy under the National Leprosy Eradication Programme includes:",
+          "options": ["Rifampicin, clofazimine and dapsone", "Rifampicin and dapsone only", "Isoniazid, rifampicin and pyrazinamide", "Dapsone monotherapy"],
+          "answer": 0,
+          "explanation": "WHO/NLEP MDT for multibacillary leprosy consists of rifampicin (monthly, supervised), clofazimine, and dapsone, given for 12 months. Paucibacillary leprosy is treated with rifampicin and dapsone for 6 months. Dapsone monotherapy is obsolete due to resistance."
+        },
+        {
+          "id": "q26",
+          "subject": "Community Medicine",
+          "question": "The recommended incubation basis for post-exposure rabies prophylaxis category III exposure (transdermal bites, licks on broken skin) includes:",
+          "options": ["Wound washing and anti-rabies vaccine only", "Wound washing, anti-rabies vaccine, plus rabies immunoglobulin (RIG)", "Immunoglobulin alone", "No treatment if animal appears healthy"],
+          "answer": 1,
+          "explanation": "Category III exposures (single/multiple transdermal bites, scratches, contamination of mucous membranes, licks on broken skin) require immediate wound washing, full course of anti-rabies vaccine, AND infiltration of rabies immunoglobulin (RIG) around the wound. Category II needs vaccine only."
+        },
+        {
+          "id": "q27",
+          "subject": "Community Medicine",
+          "question": "The intermediate host in the life cycle of Taenia solium causing cysticercosis in humans is normally the:",
+          "options": ["Cattle", "Pig", "Dog", "Snail"],
+          "answer": 1,
+          "explanation": "Taenia solium (pork tapeworm) uses the pig as its intermediate host; humans are the definitive host harboring the adult worm. Humans can also become accidental intermediate hosts (cysticercosis, including neurocysticercosis) by ingesting eggs. Taenia saginata uses cattle."
+        },
+        {
+          "id": "q28",
+          "subject": "Community Medicine",
+          "question": "Herd immunity threshold is highest for which of the following highly contagious diseases, requiring very high vaccination coverage?",
+          "options": ["Measles", "Diphtheria", "Poliomyelitis", "Rubella"],
+          "answer": 0,
+          "explanation": "Measles has one of the highest basic reproduction numbers (R0 ~12-18), so the herd immunity threshold is very high (~92-95%), requiring near-universal vaccination coverage to interrupt transmission. Diseases with lower R0 need lower herd immunity thresholds."
+        },
+        {
+          "id": "q29",
+          "subject": "Community Medicine",
+          "question": "The most appropriate epidemiological measure to quantify the excess risk in the exposed group attributable to the exposure is:",
+          "options": ["Odds ratio", "Attributable risk (risk difference)", "Prevalence ratio", "Relative risk"],
+          "answer": 1,
+          "explanation": "Attributable risk (risk difference) = incidence in exposed minus incidence in unexposed; it estimates the excess disease incidence directly attributable to the exposure and is useful for public-health impact. Relative risk expresses the strength of association as a ratio."
+        },
+        {
+          "id": "q30",
+          "subject": "Community Medicine",
+          "question": "Total Fertility Rate (TFR) is best defined as:",
+          "options": ["Number of live births per 1000 mid-year population", "Average number of children a woman would bear during her reproductive lifespan", "Number of female births per woman", "Number of births per 1000 women aged 15-49 years"],
+          "answer": 1,
+          "explanation": "TFR is the average number of children that would be born to a woman if she experienced the current age-specific fertility rates throughout her reproductive years (15-49). A TFR of about 2.1 represents replacement-level fertility; India's TFR has fallen to about 2.0."
+        },
+        {
+          "id": "q31",
+          "subject": "Community Medicine",
+          "question": "Which contraceptive method has the highest theoretical (method) effectiveness and is a long-acting reversible method?",
+          "options": ["Combined oral contraceptive pills", "Condoms", "Copper intrauterine device (IUD)", "Rhythm (calendar) method"],
+          "answer": 2,
+          "explanation": "The copper IUD is a long-acting reversible contraceptive with very high effectiveness (>99%) and low failure rate because it is not user-dependent after insertion. Barrier methods and calendar methods have higher failure rates due to user dependence; OCPs require daily compliance."
+        },
+        {
+          "id": "q32",
+          "subject": "Community Medicine",
+          "question": "The demographic stage in which both birth and death rates are low, resulting in a low and stable population growth, is called:",
+          "options": ["Early expanding stage", "Late expanding stage", "Low stationary stage", "High stationary stage"],
+          "answer": 2,
+          "explanation": "In the demographic cycle, the low stationary stage has low birth and low death rates (characteristic of developed nations), leading to slow/stable growth. The high stationary stage has high birth and high death rates; expanding stages show a widening gap producing rapid growth."
+        },
+        {
+          "id": "q33",
+          "subject": "Community Medicine",
+          "question": "A key risk factor common to the four major non-communicable diseases targeted by India's NPCDCS programme (cardiovascular disease, diabetes, cancer, chronic respiratory disease) is:",
+          "options": ["Iodine deficiency", "Tobacco use", "Vitamin D deficiency", "Poor sanitation"],
+          "answer": 1,
+          "explanation": "Tobacco use is a shared modifiable behavioural risk factor for all four major NCDs. NPCDCS (now NP-NCD) emphasizes control of common risk factors: tobacco, harmful alcohol use, unhealthy diet, and physical inactivity, alongside opportunistic screening for hypertension, diabetes and common cancers."
+        },
+        {
+          "id": "q34",
+          "subject": "Community Medicine",
+          "question": "The best single index for measuring the overall health and socioeconomic development of a country, sensitive to child survival, is:",
+          "options": ["Crude death rate", "Infant mortality rate", "Total fertility rate", "Sex ratio"],
+          "answer": 1,
+          "explanation": "The infant mortality rate is regarded as one of the most sensitive indices of the health status and socioeconomic development of a community because infant survival is influenced by maternal health, nutrition, sanitation, and access to healthcare. Crude death rate is less sensitive."
+        },
+        {
+          "id": "q35",
+          "subject": "Community Medicine",
+          "question": "Under the Integrated Child Development Services (ICDS) scheme, the functionary responsible for delivering services at the Anganwadi centre is the:",
+          "options": ["Auxiliary Nurse Midwife (ANM)", "Anganwadi Worker (AWW)", "Accredited Social Health Activist (ASHA)", "Multipurpose Health Worker (MPW)"],
+          "answer": 1,
+          "explanation": "The Anganwadi Worker (AWW) is the key grassroots functionary of the ICDS scheme, delivering the six services (supplementary nutrition, immunization, health check-up, referral, nutrition/health education, and pre-school non-formal education) to children under 6, and pregnant/lactating mothers."
+        },
+        {
+          "id": "q36",
+          "subject": "Community Medicine",
+          "question": "According to the Indian Public Health Standards, the population norm for establishing one Primary Health Centre (PHC) in a plain area is approximately:",
+          "options": ["3,000 population", "5,000 population", "30,000 population", "100,000 population"],
+          "answer": 2,
+          "explanation": "A Primary Health Centre (PHC) serves about 30,000 population in plain areas (20,000 in hilly/tribal/difficult areas). A Sub-centre covers ~5,000 (3,000 in hilly areas) and a Community Health Centre covers ~120,000 (80,000 in hilly areas)."
+        }
+      ]
+    }
+  ]
+}

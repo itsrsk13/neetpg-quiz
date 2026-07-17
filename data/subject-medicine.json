@@ -1,0 +1,303 @@
+{
+  "id": "subject-medicine",
+  "title": "Subject Practice — Medicine",
+  "category": "subject",
+  "subject": "Medicine",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Medicine",
+      "questions": [
+        {
+          "id": "q1",
+          "subject": "Medicine",
+          "question": "A 58-year-old man presents with crushing retrosternal chest pain for 2 hours. ECG shows ST elevation in leads II, III, and aVF with reciprocal changes in I and aVL. Which coronary artery is most likely occluded?",
+          "options": ["Left anterior descending artery", "Left circumflex artery", "Right coronary artery", "Left main coronary artery"],
+          "answer": 2,
+          "explanation": "ST elevation in II, III, aVF indicates an inferior wall MI, most commonly due to right coronary artery (RCA) occlusion in ~80% of people. The LAD supplies the anterior wall (V1-V4), the left circumflex the lateral wall (I, aVL, V5-V6), and left main occlusion causes extensive anterolateral involvement with hemodynamic collapse."
+        },
+        {
+          "id": "q2",
+          "subject": "Medicine",
+          "question": "A 30-year-old woman has an early diastolic decrescendo murmur best heard at the left sternal border, a wide pulse pressure, and head bobbing with each heartbeat. What is the most likely valvular lesion?",
+          "options": ["Aortic regurgitation", "Mitral stenosis", "Aortic stenosis", "Tricuspid regurgitation"],
+          "answer": 0,
+          "explanation": "An early diastolic decrescendo murmur with wide pulse pressure and peripheral signs (de Musset's head bobbing, water-hammer pulse) is classic for aortic regurgitation. Mitral stenosis gives a mid-diastolic rumble with opening snap; aortic stenosis a systolic ejection murmur with narrow pulse pressure; tricuspid regurgitation a pansystolic murmur increasing on inspiration."
+        },
+        {
+          "id": "q3",
+          "subject": "Medicine",
+          "question": "A 45-year-old woman reports weight gain, cold intolerance, constipation, and fatigue. TSH is elevated and free T4 is low. Anti-TPO antibodies are strongly positive. What is the most likely diagnosis?",
+          "options": ["Hashimoto thyroiditis", "Graves disease", "Subacute (de Quervain) thyroiditis", "Toxic multinodular goiter"],
+          "answer": 0,
+          "explanation": "Primary hypothyroidism (high TSH, low free T4) with strongly positive anti-TPO antibodies is diagnostic of Hashimoto (chronic autoimmune) thyroiditis, the commonest cause of hypothyroidism in iodine-sufficient areas. Graves and toxic multinodular goiter cause hyperthyroidism; de Quervain thyroiditis is painful and typically post-viral with transient hyperthyroidism."
+        },
+        {
+          "id": "q4",
+          "subject": "Medicine",
+          "question": "A 25-year-old man with type 1 diabetes presents with vomiting, deep rapid breathing, and drowsiness. Glucose 480 mg/dL, pH 7.15, bicarbonate 10 mEq/L, and ketones positive. After fluids and insulin, which electrolyte must be monitored closely as it typically falls with treatment?",
+          "options": ["Sodium", "Calcium", "Potassium", "Magnesium"],
+          "answer": 2,
+          "explanation": "In DKA total body potassium is depleted, but serum potassium may be normal or high initially due to acidosis-driven extracellular shift. Insulin drives potassium into cells and falling glucose corrects the shift, so serum potassium can drop precipitously, risking fatal arrhythmias. Potassium must be monitored and replaced; insulin is withheld if K+ is below ~3.3 mEq/L."
+        },
+        {
+          "id": "q5",
+          "subject": "Medicine",
+          "question": "A 7-year-old boy develops facial puffiness and tea-colored urine 2 weeks after a sore throat. BP is elevated, urinalysis shows RBC casts and proteinuria, and complement C3 is low. What is the most likely diagnosis?",
+          "options": ["Post-streptococcal glomerulonephritis", "Minimal change disease", "IgA nephropathy", "Membranous nephropathy"],
+          "answer": 0,
+          "explanation": "The nephritic picture (hematuria with RBC casts, hypertension, edema) 1-2 weeks after streptococcal pharyngitis with low C3 is classic post-streptococcal glomerulonephritis. IgA nephropathy causes hematuria 1-2 days after infection with normal complement; minimal change and membranous cause nephrotic syndrome without RBC casts."
+        },
+        {
+          "id": "q6",
+          "subject": "Medicine",
+          "question": "A 65-year-old smoker with COPD presents with acute breathlessness. ABG on room air: pH 7.32, PaCO2 68 mmHg, HCO3 34 mEq/L, PaO2 55 mmHg. Which acid-base disorder is present?",
+          "options": ["Chronic respiratory acidosis with partial metabolic compensation", "Acute respiratory acidosis", "Metabolic acidosis with respiratory compensation", "Respiratory alkalosis"],
+          "answer": 0,
+          "explanation": "Low pH with high PaCO2 indicates respiratory acidosis. The markedly elevated bicarbonate (34) reflects renal compensation, which takes days, indicating chronicity (acute-on-chronic). In pure acute respiratory acidosis bicarbonate rises only slightly (~1 mEq/L per 10 mmHg CO2). Metabolic acidosis would show low bicarbonate; respiratory alkalosis would show high pH with low CO2."
+        },
+        {
+          "id": "q7",
+          "subject": "Medicine",
+          "question": "A 55-year-old alcoholic man with cirrhosis develops confusion, asterixis, and a musty breath odor. There is no focal neurological deficit. Which is the most appropriate first-line therapy?",
+          "options": ["Lactulose", "Intravenous mannitol", "Neostigmine", "High-protein diet"],
+          "answer": 0,
+          "explanation": "This is hepatic encephalopathy (confusion, asterixis, fetor hepaticus). Lactulose is first-line: it acidifies the colon, traps ammonia as ammonium, and increases its excretion. Rifaximin is adjunctive. Protein should not be excessively restricted but a high-protein diet is not therapy; mannitol is for cerebral edema, and neostigmine is unrelated."
+        },
+        {
+          "id": "q8",
+          "subject": "Medicine",
+          "question": "A 22-year-old woman presents with fatigue and is found to have microcytic hypochromic anemia. Ferritin is low, TIBC is high, and transferrin saturation is reduced. What is the most likely cause?",
+          "options": ["Anemia of chronic disease", "Thalassemia trait", "Iron deficiency anemia", "Sideroblastic anemia"],
+          "answer": 2,
+          "explanation": "Low ferritin, high TIBC, and low transferrin saturation are diagnostic of iron deficiency anemia. Anemia of chronic disease shows low/normal TIBC with normal or high ferritin. Thalassemia trait has normal/high iron studies with a disproportionately low MCV and high RBC count; sideroblastic anemia shows high iron and ferritin."
+        },
+        {
+          "id": "q9",
+          "subject": "Medicine",
+          "question": "A 60-year-old man presents with fatigue and easy bruising. Blood film shows numerous myeloblasts with Auer rods. Which is the most likely diagnosis?",
+          "options": ["Chronic myeloid leukemia", "Acute lymphoblastic leukemia", "Acute myeloid leukemia", "Chronic lymphocytic leukemia"],
+          "answer": 2,
+          "explanation": "Auer rods (crystallized azurophilic granules) within myeloblasts are pathognomonic of acute myeloid leukemia. CML shows a spectrum of maturing myeloid cells with basophilia and the Philadelphia chromosome; ALL shows lymphoblasts (TdT positive) without Auer rods; CLL shows mature small lymphocytes and smudge cells."
+        },
+        {
+          "id": "q10",
+          "subject": "Medicine",
+          "question": "A 28-year-old woman presents with a malar rash, arthralgia, oral ulcers, and proteinuria. ANA is positive. Which antibody is most specific for her likely diagnosis?",
+          "options": ["Anti-Ro (SSA)", "Rheumatoid factor", "Anti-double-stranded DNA", "Anti-centromere"],
+          "answer": 2,
+          "explanation": "The clinical picture is systemic lupus erythematosus. Anti-dsDNA (and anti-Smith) antibodies are highly specific for SLE and anti-dsDNA correlates with lupus nephritis and disease activity. ANA is sensitive but not specific; anti-Ro is seen in Sjogren and subacute cutaneous lupus; anti-centromere in limited scleroderma; RF in rheumatoid arthritis."
+        },
+        {
+          "id": "q11",
+          "subject": "Medicine",
+          "question": "A 68-year-old man with atrial fibrillation suddenly develops right-sided weakness and aphasia. CT head shows no hemorrhage. He presented within 3 hours of symptom onset. What is the most appropriate acute treatment?",
+          "options": ["Intravenous alteplase (tPA)", "Aspirin only", "Warfarin", "Intravenous mannitol"],
+          "answer": 0,
+          "explanation": "An acute ischemic stroke within the therapeutic window (up to 4.5 hours) with hemorrhage excluded on CT and no contraindications is an indication for IV thrombolysis with alteplase. Aspirin is given after 24 hours; anticoagulation (warfarin/DOAC) is started later for AF stroke prevention, not acutely; mannitol treats raised intracranial pressure."
+        },
+        {
+          "id": "q12",
+          "subject": "Medicine",
+          "question": "A 35-year-old man from an endemic area presents with cough, evening fever, night sweats, and weight loss for 6 weeks. Chest X-ray shows an upper-lobe cavitary lesion. Sputum smear is acid-fast bacilli positive. Which is the standard initial intensive-phase regimen?",
+          "options": ["Isoniazid + Rifampicin only", "Rifampicin + Ethambutol + Streptomycin", "Isoniazid + Rifampicin + Pyrazinamide + Ethambutol", "Isoniazid + Ethambutol for 9 months"],
+          "answer": 2,
+          "explanation": "Newly diagnosed pulmonary TB is treated with a 2-month intensive phase of four drugs — isoniazid, rifampicin, pyrazinamide, and ethambutol (HRZE) — followed by a 4-month continuation phase of isoniazid and rifampicin. Two-drug regimens or dropping pyrazinamide/ethambutol in the intensive phase risks resistance and treatment failure."
+        },
+        {
+          "id": "q13",
+          "subject": "Medicine",
+          "question": "A 50-year-old woman presents with symmetric pain and swelling of the metacarpophalangeal and proximal interphalangeal joints with morning stiffness lasting 2 hours. Anti-CCP antibody is positive. Which joint is characteristically spared in this condition?",
+          "options": ["Wrist", "Metacarpophalangeal joints", "Distal interphalangeal joints", "Proximal interphalangeal joints"],
+          "answer": 2,
+          "explanation": "This is rheumatoid arthritis (symmetric small-joint polyarthritis, prolonged morning stiffness, anti-CCP positive). RA characteristically spares the distal interphalangeal (DIP) joints, whereas osteoarthritis and psoriatic arthritis commonly involve the DIP joints. RA typically affects the MCP, PIP, and wrist joints."
+        },
+        {
+          "id": "q14",
+          "subject": "Medicine",
+          "question": "A 40-year-old man presents with episodic severe hypertension, headache, palpitations, and profuse sweating. Plasma free metanephrines are markedly elevated. What is the definitive treatment after adequate preparation?",
+          "options": ["Beta-blocker monotherapy", "Lifelong amlodipine", "Surgical adrenalectomy after alpha-blockade", "Radioactive iodine ablation"],
+          "answer": 2,
+          "explanation": "The picture is a pheochromocytoma (episodic hypertension, headache, palpitations, sweating; elevated metanephrines). Definitive treatment is surgical resection, but the patient must first be prepared with alpha-blockade (e.g., phenoxybenzamine) followed by beta-blockade to prevent intraoperative hypertensive crisis. Beta-blockade alone is dangerous as unopposed alpha stimulation worsens hypertension."
+        },
+        {
+          "id": "q15",
+          "subject": "Medicine",
+          "question": "A 24-year-old woman has recurrent bloody diarrhea, abdominal pain, and tenesmus. Colonoscopy shows continuous inflammation extending proximally from the rectum with a friable mucosa. Biopsy shows crypt abscesses limited to the mucosa. What is the most likely diagnosis?",
+          "options": ["Crohn disease", "Ischemic colitis", "Intestinal tuberculosis", "Ulcerative colitis"],
+          "answer": 3,
+          "explanation": "Continuous inflammation starting at the rectum and extending proximally, limited to the mucosa/submucosa with crypt abscesses, is characteristic of ulcerative colitis. Crohn disease shows skip lesions, transmural inflammation, and non-caseating granulomas anywhere from mouth to anus. Ischemic colitis affects watershed areas in older patients; intestinal TB favors the ileocecal region with caseating granulomas."
+        },
+        {
+          "id": "q16",
+          "subject": "Medicine",
+          "question": "A 70-year-old man with long-standing diabetes has an eGFR of 25 mL/min/1.73m2, anemia, and hyperphosphatemia. Which mineral-bone disorder abnormality is most characteristic at this CKD stage?",
+          "options": ["Low PTH and high calcium", "Primary hyperparathyroidism", "Hypophosphatemia", "Secondary hyperparathyroidism with low calcitriol"],
+          "answer": 3,
+          "explanation": "In advanced CKD, reduced renal 1-alpha-hydroxylase lowers active vitamin D (calcitriol), and phosphate retention plus hypocalcemia drive secondary hyperparathyroidism. This causes renal osteodystrophy. Primary hyperparathyroidism has high calcium from an autonomous gland; CKD typically causes hyperphosphatemia, not hypophosphatemia, and PTH rises rather than falls."
+        },
+        {
+          "id": "q17",
+          "subject": "Medicine",
+          "question": "A 55-year-old man with a 40-pack-year smoking history has progressive dyspnea. Spirometry shows FEV1/FVC of 0.55 that does not improve significantly after bronchodilator. Which is the most likely diagnosis?",
+          "options": ["Asthma", "Idiopathic pulmonary fibrosis", "Pulmonary embolism", "Chronic obstructive pulmonary disease"],
+          "answer": 3,
+          "explanation": "A post-bronchodilator FEV1/FVC below 0.70 that is not fully reversible in a smoker indicates COPD. Asthma shows significant reversibility (FEV1 improvement of at least 12% and 200 mL after bronchodilator). Idiopathic pulmonary fibrosis is a restrictive pattern (reduced FVC with normal/high ratio); pulmonary embolism does not cause a fixed obstructive spirometry pattern."
+        },
+        {
+          "id": "q18",
+          "subject": "Medicine",
+          "question": "A 45-year-old woman presents with fatigue, pruritus, and xanthelasma. Alkaline phosphatase is markedly elevated and anti-mitochondrial antibody is positive. What is the most likely diagnosis?",
+          "options": ["Primary biliary cholangitis", "Autoimmune hepatitis", "Primary sclerosing cholangitis", "Hemochromatosis"],
+          "answer": 0,
+          "explanation": "Middle-aged woman with cholestasis (high ALP, pruritus, xanthelasma) and positive anti-mitochondrial antibody is classic for primary biliary cholangitis; ursodeoxycholic acid is first-line. Autoimmune hepatitis shows a hepatitic pattern with anti-smooth muscle/ANA antibodies; primary sclerosing cholangitis is associated with ulcerative colitis and p-ANCA with beaded bile ducts; hemochromatosis causes iron overload."
+        },
+        {
+          "id": "q19",
+          "subject": "Medicine",
+          "question": "A 30-year-old man presents with palpitations. ECG shows a short PR interval and a slurred upstroke of the QRS (delta wave). Which condition does this represent?",
+          "options": ["First-degree AV block", "Left bundle branch block", "Right bundle branch block", "Wolff-Parkinson-White syndrome"],
+          "answer": 3,
+          "explanation": "A short PR interval with a delta wave (slurred QRS upstroke) indicates pre-excitation via an accessory pathway (bundle of Kent), diagnostic of Wolff-Parkinson-White syndrome, which predisposes to AV re-entrant tachycardia. First-degree AV block has a prolonged PR without delta wave; bundle branch blocks widen the QRS with characteristic morphologies but no delta wave."
+        },
+        {
+          "id": "q20",
+          "subject": "Medicine",
+          "question": "A 60-year-old man presents with recurrent gout attacks. Between attacks, which urate-lowering drug acts by inhibiting xanthine oxidase and is first-line for chronic management?",
+          "options": ["Colchicine", "Probenecid", "Indomethacin", "Allopurinol"],
+          "answer": 3,
+          "explanation": "Allopurinol is a xanthine oxidase inhibitor and the first-line urate-lowering therapy for chronic gout prophylaxis. Colchicine and indomethacin (an NSAID) treat acute attacks and are used as bridging prophylaxis but do not lower urate. Probenecid is a uricosuric agent used when xanthine oxidase inhibitors are not tolerated."
+        },
+        {
+          "id": "q21",
+          "subject": "Medicine",
+          "question": "A 50-year-old man with chronic alcohol use presents with confusion, ophthalmoplegia, and ataxia. Which vitamin deficiency is responsible and must be replaced before giving glucose?",
+          "options": ["Vitamin B12 (cobalamin)", "Vitamin B6 (pyridoxine)", "Folate", "Vitamin B1 (thiamine)"],
+          "answer": 3,
+          "explanation": "The triad of confusion, ophthalmoplegia, and ataxia is Wernicke encephalopathy due to thiamine (B1) deficiency. Thiamine must be given before glucose, because administering glucose first can precipitate or worsen Wernicke encephalopathy by consuming remaining thiamine. B12 deficiency causes subacute combined degeneration; B6 deficiency causes neuropathy; folate deficiency causes megaloblastic anemia."
+        },
+        {
+          "id": "q22",
+          "subject": "Medicine",
+          "question": "A 26-year-old woman presents with polyuria and polydipsia. She has hypernatremia, high plasma osmolality, and low urine osmolality that does not increase after desmopressin administration. What is the diagnosis?",
+          "options": ["Central diabetes insipidus", "Primary polydipsia", "SIADH", "Nephrogenic diabetes insipidus"],
+          "answer": 3,
+          "explanation": "Diabetes insipidus presents with dilute urine despite high plasma osmolality. Failure of urine osmolality to rise after desmopressin (exogenous ADH) indicates renal resistance to ADH — nephrogenic DI. In central DI, urine osmolality rises after desmopressin. Primary polydipsia has low plasma osmolality; SIADH causes concentrated urine with hyponatremia."
+        },
+        {
+          "id": "q23",
+          "subject": "Medicine",
+          "question": "A 65-year-old man presents with back pain, fatigue, and renal impairment. Investigations show anemia, hypercalcemia, and a monoclonal spike on serum protein electrophoresis. X-ray shows lytic bone lesions. What is the most likely diagnosis?",
+          "options": ["Multiple myeloma", "Metastatic prostate cancer", "Chronic lymphocytic leukemia", "Primary hyperparathyroidism"],
+          "answer": 0,
+          "explanation": "The CRAB features — hyperCalcemia, Renal impairment, Anemia, and Bone (lytic) lesions — with a monoclonal (M) protein spike are diagnostic of multiple myeloma. Prostate metastases typically cause osteoblastic (sclerotic) lesions; CLL presents with lymphocytosis and lymphadenopathy; primary hyperparathyroidism causes hypercalcemia but not a monoclonal spike or lytic myeloma lesions."
+        },
+        {
+          "id": "q24",
+          "subject": "Medicine",
+          "question": "A 45-year-old man presents with severe epigastric pain radiating to the back, vomiting, and elevated serum lipase three times the upper limit of normal. What is the most common cause of this condition in adults?",
+          "options": ["Hypertriglyceridemia", "Drugs", "Autoimmune disease", "Gallstones and alcohol"],
+          "answer": 3,
+          "explanation": "This is acute pancreatitis (classic pain radiating to the back with lipase more than three times normal). Gallstones and alcohol together account for the majority (roughly 70-80%) of cases and are the two most common etiologies. Hypertriglyceridemia, drugs, and autoimmune pancreatitis are less common causes."
+        },
+        {
+          "id": "q25",
+          "subject": "Medicine",
+          "question": "A 30-year-old woman presents with recurrent thromboses and two prior miscarriages. Labs show a prolonged aPTT that does not correct with mixing study, and positive anti-cardiolipin antibodies. What is the most likely diagnosis?",
+          "options": ["Hemophilia A", "Von Willebrand disease", "Vitamin K deficiency", "Antiphospholipid syndrome"],
+          "answer": 3,
+          "explanation": "Recurrent thrombosis and pregnancy loss with a prolonged aPTT that fails to correct on mixing (indicating an inhibitor, the lupus anticoagulant) plus anti-cardiolipin antibodies is antiphospholipid syndrome. Paradoxically, despite the prolonged aPTT in vitro, patients are prothrombotic. Hemophilia and von Willebrand disease cause bleeding; vitamin K deficiency prolongs PT more than aPTT."
+        },
+        {
+          "id": "q26",
+          "subject": "Medicine",
+          "question": "A 55-year-old woman presents with progressive fatigue and paresthesias. Blood film shows macrocytic anemia with hypersegmented neutrophils. She has decreased vibration and position sense. Which deficiency is most likely?",
+          "options": ["Iron", "Folate", "Vitamin B12", "Vitamin C"],
+          "answer": 2,
+          "explanation": "Macrocytic anemia with hypersegmented neutrophils plus neurological signs (loss of vibration and proprioception from subacute combined degeneration of the dorsal columns) points to vitamin B12 deficiency. Folate deficiency causes an identical hematologic picture but does NOT cause neurological deficits. Iron deficiency causes microcytic anemia; vitamin C deficiency causes scurvy."
+        },
+        {
+          "id": "q27",
+          "subject": "Medicine",
+          "question": "A 40-year-old woman presents with heat intolerance, palpitations, weight loss, tremor, and bilateral proptosis. TSH is suppressed and free T4 elevated. TSH-receptor antibodies are positive. What is the most likely diagnosis?",
+          "options": ["Toxic adenoma", "Graves disease", "Subacute thyroiditis", "Factitious thyrotoxicosis"],
+          "answer": 1,
+          "explanation": "Hyperthyroidism with bilateral proptosis (thyroid eye disease) and positive TSH-receptor (TRAb) antibodies is diagnostic of Graves disease, an autoimmune cause of thyrotoxicosis with diffuse goiter and high radioiodine uptake. Toxic adenoma and thyroiditis do not cause eye disease; subacute thyroiditis has low uptake and is painful; factitious thyrotoxicosis has low thyroglobulin and no goiter."
+        },
+        {
+          "id": "q28",
+          "subject": "Medicine",
+          "question": "A 72-year-old man presents with syncope on exertion. Examination reveals a harsh crescendo-decrescendo systolic murmur at the right second intercostal space radiating to the carotids, with a slow-rising pulse. What is the most likely diagnosis?",
+          "options": ["Mitral regurgitation", "Aortic stenosis", "Pulmonary stenosis", "Hypertrophic cardiomyopathy"],
+          "answer": 1,
+          "explanation": "Exertional syncope with an ejection systolic murmur at the right upper sternal border radiating to the carotids and a slow-rising, low-volume pulse (pulsus parvus et tardus) is classic aortic stenosis. Mitral regurgitation gives a pansystolic murmur radiating to the axilla; the murmur of HCM decreases with squatting and increases with Valsalva; pulmonary stenosis murmur is heard at the left upper sternal border."
+        },
+        {
+          "id": "q29",
+          "subject": "Medicine",
+          "question": "A 35-year-old man presents with hemoptysis and rapidly progressive renal failure. Renal biopsy shows crescentic glomerulonephritis with linear IgG deposition along the glomerular basement membrane. What is the most likely diagnosis?",
+          "options": ["Goodpasture syndrome (anti-GBM disease)", "Granulomatosis with polyangiitis", "IgA nephropathy", "Post-streptococcal glomerulonephritis"],
+          "answer": 0,
+          "explanation": "Pulmonary hemorrhage plus rapidly progressive glomerulonephritis with LINEAR IgG deposition along the GBM is diagnostic of anti-GBM (Goodpasture) disease. Granulomatosis with polyangiitis is ANCA-associated with pauci-immune (no significant immune deposits) crescents and upper airway involvement; IgA nephropathy shows mesangial IgA; PSGN shows granular subepithelial humps."
+        },
+        {
+          "id": "q30",
+          "subject": "Medicine",
+          "question": "A 68-year-old man presents with exertional dyspnea, orthopnea, and bilateral pitting pedal edema. Echocardiography shows a left ventricular ejection fraction of 30%. Which drug class improves survival in heart failure with reduced ejection fraction?",
+          "options": ["Calcium channel blockers", "ACE inhibitors", "Digoxin", "Loop diuretics"],
+          "answer": 1,
+          "explanation": "In HFrEF, ACE inhibitors (or ARBs/ARNI), beta-blockers, mineralocorticoid receptor antagonists, and SGLT2 inhibitors reduce mortality. Loop diuretics relieve congestion symptomatically but do not improve survival; digoxin reduces hospitalizations without a mortality benefit; non-dihydropyridine calcium channel blockers are contraindicated as they are negatively inotropic."
+        },
+        {
+          "id": "q31",
+          "subject": "Medicine",
+          "question": "A 30-year-old woman presents with a 3-day history of ascending symmetrical weakness and areflexia following a diarrheal illness. CSF shows elevated protein with normal cell count. What is the most likely diagnosis?",
+          "options": ["Myasthenia gravis", "Guillain-Barre syndrome", "Multiple sclerosis", "Poliomyelitis"],
+          "answer": 1,
+          "explanation": "Acute ascending symmetric flaccid paralysis with areflexia after an infection (often Campylobacter), with albuminocytologic dissociation (high CSF protein, normal cells), is Guillain-Barre syndrome. Myasthenia gravis causes fatigable weakness with preserved reflexes; multiple sclerosis is a CNS demyelinating disorder with UMN signs; poliomyelitis causes asymmetric weakness with CSF pleocytosis."
+        },
+        {
+          "id": "q32",
+          "subject": "Medicine",
+          "question": "A 60-year-old man is admitted with community-acquired pneumonia. Which feature is part of the CURB-65 score used to assess severity and guide admission?",
+          "options": ["Heart rate above 100/min", "Confusion", "Oxygen saturation below 90%", "Temperature above 38.5C"],
+          "answer": 1,
+          "explanation": "CURB-65 comprises Confusion, Urea above 7 mmol/L, Respiratory rate 30/min or more, Blood pressure (systolic below 90 or diastolic 60 or less mmHg), and age 65 or older. Confusion is one of the five criteria. Heart rate, oxygen saturation, and temperature are not part of the CURB-65 score, though they are assessed clinically."
+        },
+        {
+          "id": "q33",
+          "subject": "Medicine",
+          "question": "A 45-year-old man presents with fatigue, hyperpigmentation, salt craving, postural hypotension, hyponatremia, and hyperkalemia. A short Synacthen (ACTH stimulation) test shows a subnormal cortisol response. What is the most likely diagnosis?",
+          "options": ["Cushing syndrome", "Primary adrenal insufficiency (Addison disease)", "Secondary adrenal insufficiency", "Conn syndrome"],
+          "answer": 1,
+          "explanation": "Hyperpigmentation (from elevated ACTH/POMC), hyponatremia, hyperkalemia, and postural hypotension with an inadequate cortisol response to ACTH indicate primary adrenal insufficiency (Addison disease). Secondary adrenal insufficiency has low ACTH so no hyperpigmentation and preserved aldosterone (no hyperkalemia). Cushing and Conn syndromes are states of hormone excess."
+        },
+        {
+          "id": "q34",
+          "subject": "Medicine",
+          "question": "A 28-year-old man presents with a painless neck mass. Lymph node biopsy reveals Reed-Sternberg cells. Which is the most likely diagnosis?",
+          "options": ["Non-Hodgkin lymphoma", "Hodgkin lymphoma", "Tuberculous lymphadenitis", "Reactive lymphadenopathy"],
+          "answer": 1,
+          "explanation": "Reed-Sternberg cells (large binucleate 'owl-eye' cells) on lymph node biopsy are the hallmark of Hodgkin lymphoma, which classically spreads contiguously and may have B symptoms. Non-Hodgkin lymphoma lacks Reed-Sternberg cells; tuberculous lymphadenitis shows caseating granulomas with Langhans giant cells; reactive nodes show preserved architecture with follicular hyperplasia."
+        },
+        {
+          "id": "q35",
+          "subject": "Medicine",
+          "question": "A 50-year-old man with type 2 diabetes has persistent albuminuria and hypertension. Which class of antihypertensive is preferred to slow progression of diabetic nephropathy?",
+          "options": ["Thiazide diuretic", "ACE inhibitor or ARB", "Beta-blocker", "Alpha-blocker"],
+          "answer": 1,
+          "explanation": "ACE inhibitors and ARBs are preferred in diabetic nephropathy because they reduce intraglomerular pressure (by dilating the efferent arteriole), decrease proteinuria, and slow progression of renal disease independent of blood pressure lowering. Thiazides, beta-blockers, and alpha-blockers lower blood pressure but lack this specific renoprotective, antiproteinuric effect."
+        },
+        {
+          "id": "q36",
+          "subject": "Medicine",
+          "question": "A 40-year-old woman presents with dry eyes, dry mouth, and bilateral parotid enlargement. Anti-Ro (SSA) and anti-La (SSB) antibodies are positive. What is the most likely diagnosis?",
+          "options": ["Systemic sclerosis", "Sjogren syndrome", "Sarcoidosis", "Systemic lupus erythematosus"],
+          "answer": 1,
+          "explanation": "The sicca symptoms (dry eyes and dry mouth) with parotid enlargement and anti-Ro (SSA)/anti-La (SSB) antibodies are diagnostic of Sjogren syndrome, an autoimmune exocrinopathy confirmed by Schirmer test and labial gland biopsy showing lymphocytic infiltration. Systemic sclerosis causes skin thickening; sarcoidosis causes non-caseating granulomas; SLE has anti-dsDNA and anti-Smith antibodies."
+        }
+      ]
+    }
+  ]
+}

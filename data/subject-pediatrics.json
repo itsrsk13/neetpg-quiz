@@ -1,0 +1,303 @@
+{
+  "id": "subject-pediatrics",
+  "title": "Subject Practice — Pediatrics",
+  "category": "subject",
+  "subject": "Pediatrics",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Pediatrics",
+      "questions": [
+        {
+          "id": "q1",
+          "subject": "Pediatrics",
+          "question": "At what age does a normal infant typically achieve the ability to sit without support?",
+          "options": ["4 months", "6 months", "9 months", "12 months"],
+          "answer": 1,
+          "explanation": "Sitting without support is achieved by about 6 months. Sitting with support begins around 5 months, and standing with support around 9 months."
+        },
+        {
+          "id": "q2",
+          "subject": "Pediatrics",
+          "question": "A 15-month-old child can walk well, scribble spontaneously, has a vocabulary of about 4-6 words, and builds a tower of 2 cubes. Which milestone is DELAYED and warrants concern?",
+          "options": ["Walking well", "Scribbling", "Tower of 2 cubes", "None of these milestones are delayed"],
+          "answer": 3,
+          "explanation": "All listed milestones are appropriate for 15 months: independent walking (12-15 mo), scribbling, tower of 2-3 cubes, and 4-6 word vocabulary are all normal. Hence no milestone is delayed."
+        },
+        {
+          "id": "q3",
+          "subject": "Pediatrics",
+          "question": "During neonatal resuscitation as per NRP guidelines, if a term baby is apneic and heart rate is 40/min despite 30 seconds of effective positive pressure ventilation with adequate chest rise, the next step is:",
+          "options": ["Continue PPV for 30 more seconds", "Give IV adrenaline immediately", "Intubate and give surfactant", "Start chest compressions coordinated with PPV"],
+          "answer": 3,
+          "explanation": "If heart rate remains below 60/min despite 30 seconds of effective PPV (with chest movement, ideally via endotracheal tube and 100% oxygen), chest compressions are started, coordinated with ventilation in a 3:1 ratio."
+        },
+        {
+          "id": "q4",
+          "subject": "Pediatrics",
+          "question": "A term neonate develops jaundice at 20 hours of life. Total serum bilirubin is rising rapidly at 0.6 mg/dL/hour, and the mother is O positive, baby A positive with a positive direct Coombs test. The most likely diagnosis is:",
+          "options": ["Physiological jaundice", "Breast milk jaundice", "Crigler-Najjar syndrome", "ABO hemolytic disease of the newborn"],
+          "answer": 3,
+          "explanation": "Jaundice within 24 hours with rapid rise, an O-mother/A-baby setup, and positive direct Coombs indicates ABO hemolytic disease. Physiological jaundice never appears before 24 hours."
+        },
+        {
+          "id": "q5",
+          "subject": "Pediatrics",
+          "question": "The single most important and effective initial step in the management of early-onset neonatal hypothermia in a delivery room in India is:",
+          "options": ["Immediate IV fluids", "Broad-spectrum antibiotics", "Phototherapy", "Kangaroo mother care / skin-to-skin contact and warm chain"],
+          "answer": 3,
+          "explanation": "Maintaining the warm chain, including skin-to-skin (kangaroo mother) care, drying, and covering the baby, is the key measure to prevent and manage neonatal hypothermia, especially in resource-limited settings."
+        },
+        {
+          "id": "q6",
+          "subject": "Pediatrics",
+          "question": "As per the National Immunization Schedule of India, the vaccines given at birth to a healthy institution-born neonate are:",
+          "options": ["BCG, OPV-0, and Hepatitis B (birth dose)", "DPT, OPV, and Hepatitis B", "BCG and Measles", "Pentavalent and Rotavirus"],
+          "answer": 0,
+          "explanation": "At birth, the Indian National Immunization Schedule recommends BCG, oral polio vaccine zero dose (OPV-0), and Hepatitis B birth dose (preferably within 24 hours)."
+        },
+        {
+          "id": "q7",
+          "subject": "Pediatrics",
+          "question": "According to the Indian National Immunization Schedule, the measles/measles-rubella (MR) first dose is given at:",
+          "options": ["6 weeks", "14 weeks", "9-12 months", "24 months"],
+          "answer": 2,
+          "explanation": "The first dose of measles-rubella (MR) vaccine is given at 9-12 months of age, with the second dose at 16-24 months in the Indian schedule."
+        },
+        {
+          "id": "q8",
+          "subject": "Pediatrics",
+          "question": "A 2-year-old presents with severe wasting, an old man's face, prominent ribs, wrinkled loose skin over the buttocks, and no edema. There is marked loss of subcutaneous fat with irritability. The most likely diagnosis is:",
+          "options": ["Kwashiorkor", "Marasmic-kwashiorkor", "Rickets", "Marasmus"],
+          "answer": 3,
+          "explanation": "Marasmus is characterized by severe wasting, loss of subcutaneous fat (baggy pants sign), an old-man/monkey facies, and NO edema. Kwashiorkor is defined by edema."
+        },
+        {
+          "id": "q9",
+          "subject": "Pediatrics",
+          "question": "The characteristic feature that distinguishes kwashiorkor from marasmus is:",
+          "options": ["Severe muscle wasting", "Loss of subcutaneous fat", "Normal serum albumin", "Bilateral pitting pedal edema"],
+          "answer": 3,
+          "explanation": "Kwashiorkor is defined by bilateral pitting edema due to hypoalbuminemia. Other features include a fatty liver, dermatosis, flag sign hair, and a relatively preserved subcutaneous fat compared to marasmus."
+        },
+        {
+          "id": "q10",
+          "subject": "Pediatrics",
+          "question": "A child presents with night blindness, conjunctival xerosis, and Bitot's spots. The deficient vitamin is:",
+          "options": ["Vitamin A", "Vitamin B12", "Vitamin C", "Vitamin D"],
+          "answer": 0,
+          "explanation": "Night blindness (earliest symptom), conjunctival xerosis, and Bitot's spots are classic features of vitamin A deficiency, which can progress to keratomalacia and blindness."
+        },
+        {
+          "id": "q11",
+          "subject": "Pediatrics",
+          "question": "A 10-month-old exclusively breastfed infant of a strict vegetarian mother presents with a bleeding tendency and megaloblastic anemia. Deficiency of which vitamin is most likely?",
+          "options": ["Vitamin C", "Vitamin E", "Niacin", "Vitamin B12 (cobalamin)"],
+          "answer": 3,
+          "explanation": "Exclusively breastfed infants of strict vegetarian (vegan) mothers are at risk of vitamin B12 deficiency, causing megaloblastic anemia and neurological features. B12 is absent in plant foods."
+        },
+        {
+          "id": "q12",
+          "subject": "Pediatrics",
+          "question": "The most common cyanotic congenital heart disease presenting BEYOND infancy (after 1 year of age) is:",
+          "options": ["Transposition of great arteries", "Tricuspid atresia", "Total anomalous pulmonary venous connection", "Tetralogy of Fallot"],
+          "answer": 3,
+          "explanation": "Tetralogy of Fallot is the most common cyanotic CHD presenting after infancy. TGA is the most common cyanotic CHD presenting in the immediate newborn period."
+        },
+        {
+          "id": "q13",
+          "subject": "Pediatrics",
+          "question": "A 3-year-old with tetralogy of Fallot has a hypercyanotic (tet) spell. The most appropriate immediate maneuver is:",
+          "options": ["Place the child in knee-chest position", "Administer intravenous furosemide", "Give sublingual nifedipine", "Perform immediate cardioversion"],
+          "answer": 0,
+          "explanation": "The knee-chest position increases systemic vascular resistance and venous return, reducing the right-to-left shunt. Oxygen, morphine, and beta-blockers/phenylephrine are additional measures."
+        },
+        {
+          "id": "q14",
+          "subject": "Pediatrics",
+          "question": "The most common congenital heart disease overall (acyanotic) is:",
+          "options": ["Atrial septal defect", "Patent ductus arteriosus", "Coarctation of aorta", "Ventricular septal defect"],
+          "answer": 3,
+          "explanation": "Ventricular septal defect is the most common congenital heart disease overall. Bicuspid aortic valve is common but often considered separately; among symptomatic CHDs, VSD leads."
+        },
+        {
+          "id": "q15",
+          "subject": "Pediatrics",
+          "question": "A child with a continuous 'machinery' murmur best heard in the left infraclavicular area and wide pulse pressure most likely has:",
+          "options": ["Ventricular septal defect", "Atrial septal defect", "Patent ductus arteriosus", "Aortic stenosis"],
+          "answer": 2,
+          "explanation": "A continuous machinery murmur in the left infraclavicular/second intercostal space with a wide pulse pressure and bounding pulses is characteristic of patent ductus arteriosus."
+        },
+        {
+          "id": "q16",
+          "subject": "Pediatrics",
+          "question": "A child with a widely fixed split S2 and an ejection systolic murmur at the left upper sternal border most likely has:",
+          "options": ["Atrial septal defect", "Patent ductus arteriosus", "Tetralogy of Fallot", "Mitral stenosis"],
+          "answer": 0,
+          "explanation": "A wide, fixed splitting of S2 is the hallmark of atrial septal defect, with a pulmonary ejection systolic murmur due to increased flow across the pulmonary valve."
+        },
+        {
+          "id": "q17",
+          "subject": "Pediatrics",
+          "question": "A 4-year-old presents with high fever for 6 days, bilateral non-purulent conjunctivitis, cracked red lips with strawberry tongue, a polymorphous rash, and cervical lymphadenopathy. The most important complication to prevent is:",
+          "options": ["Renal failure", "Hearing loss", "Coronary artery aneurysm", "Liver failure"],
+          "answer": 2,
+          "explanation": "This is Kawasaki disease. Coronary artery aneurysm is the most serious complication; timely IV immunoglobulin and aspirin reduce this risk."
+        },
+        {
+          "id": "q18",
+          "subject": "Pediatrics",
+          "question": "Koplik spots, small white spots on an erythematous base on the buccal mucosa, are pathognomonic of:",
+          "options": ["Rubella", "Chickenpox", "Measles", "Scarlet fever"],
+          "answer": 2,
+          "explanation": "Koplik spots (grains of salt on a red base on the buccal mucosa opposite the molars) are pathognomonic of measles and appear before the maculopapular rash."
+        },
+        {
+          "id": "q19",
+          "subject": "Pediatrics",
+          "question": "A previously healthy 5-year-old develops a fine, sandpaper-like erythematous rash, circumoral pallor, strawberry tongue, and pharyngitis. The causative organism is:",
+          "options": ["Group A beta-hemolytic Streptococcus", "Staphylococcus aureus", "Measles virus", "Parvovirus B19"],
+          "answer": 0,
+          "explanation": "Scarlet fever is caused by the erythrogenic toxin of Group A beta-hemolytic Streptococcus (Streptococcus pyogenes), presenting with a sandpaper rash, circumoral pallor, and strawberry tongue."
+        },
+        {
+          "id": "q20",
+          "subject": "Pediatrics",
+          "question": "According to WHO/IMNCI, a child with diarrhoea who is lethargic/unconscious, has sunken eyes, is unable to drink, and shows very slow skin pinch (returns in >2 seconds) is classified as:",
+          "options": ["No dehydration", "Some dehydration", "Severe dehydration", "Persistent diarrhoea"],
+          "answer": 2,
+          "explanation": "Two or more of lethargy/unconsciousness, sunken eyes, inability to drink, and a very slow skin pinch indicate severe dehydration, requiring IV fluids (WHO Plan C)."
+        },
+        {
+          "id": "q21",
+          "subject": "Pediatrics",
+          "question": "As per WHO recommendations, a child with acute diarrhoea should receive zinc supplementation. The dose for a child older than 6 months is:",
+          "options": ["5 mg/day for 5 days", "10 mg/day for 7 days", "20 mg/day for 10-14 days", "40 mg/day for 3 days"],
+          "answer": 2,
+          "explanation": "WHO recommends zinc 20 mg/day for 10-14 days (10 mg/day for infants under 6 months) during diarrhoea, which reduces duration, severity, and future episodes."
+        },
+        {
+          "id": "q22",
+          "subject": "Pediatrics",
+          "question": "The osmolarity of the current WHO low-osmolarity oral rehydration solution (ORS) is approximately:",
+          "options": ["245 mOsm/L", "311 mOsm/L", "150 mOsm/L", "400 mOsm/L"],
+          "answer": 0,
+          "explanation": "The WHO low-osmolarity ORS has a total osmolarity of about 245 mOsm/L (sodium 75, glucose 75 mmol/L), which is superior to the older 311 mOsm/L formulation."
+        },
+        {
+          "id": "q23",
+          "subject": "Pediatrics",
+          "question": "A 6-month-old infant presents in winter with low-grade fever, coryza, wheezing, tachypnea, and hyperinflated lungs. The most likely etiological agent is:",
+          "options": ["Respiratory syncytial virus", "Streptococcus pneumoniae", "Bordetella pertussis", "Mycobacterium tuberculosis"],
+          "answer": 0,
+          "explanation": "This clinical picture of bronchiolitis in an infant is most commonly caused by respiratory syncytial virus (RSV), typically during winter epidemics."
+        },
+        {
+          "id": "q24",
+          "subject": "Pediatrics",
+          "question": "A 2-year-old presents with a barking (seal-like) cough, inspiratory stridor, and hoarseness following an upper respiratory infection. A frontal neck radiograph shows the 'steeple sign'. The diagnosis is:",
+          "options": ["Acute epiglottitis", "Viral croup (laryngotracheobronchitis)", "Bacterial tracheitis", "Foreign body aspiration"],
+          "answer": 1,
+          "explanation": "Barking cough, inspiratory stridor, and the steeple sign (subglottic narrowing) indicate viral croup, most often caused by parainfluenza virus. Nebulized adrenaline and steroids are used in moderate-severe cases."
+        },
+        {
+          "id": "q25",
+          "subject": "Pediatrics",
+          "question": "A newborn is diagnosed with classic phenylketonuria (PKU). The essential dietary intervention is:",
+          "options": ["Phenylalanine-restricted diet", "Galactose-free diet", "High-protein diet", "Ketogenic diet"],
+          "answer": 0,
+          "explanation": "PKU results from phenylalanine hydroxylase deficiency; management is a phenylalanine-restricted diet with tyrosine supplementation to prevent intellectual disability."
+        },
+        {
+          "id": "q26",
+          "subject": "Pediatrics",
+          "question": "A neonate develops vomiting, jaundice, hepatomegaly, and E. coli sepsis after initiating breastfeeding, with reducing substances positive in urine. The most likely inborn error of metabolism is:",
+          "options": ["Phenylketonuria", "Galactosemia", "Maple syrup urine disease", "Glycogen storage disease type I"],
+          "answer": 1,
+          "explanation": "Classic galactosemia (galactose-1-phosphate uridyltransferase deficiency) presents with vomiting, jaundice, hepatomegaly, cataracts, E. coli sepsis, and urine positive for reducing substances but negative on glucose oxidase test. Treatment is a galactose-free diet."
+        },
+        {
+          "id": "q27",
+          "subject": "Pediatrics",
+          "question": "A child with intellectual disability, upslanting palpebral fissures, a single transverse palmar crease, hypotonia, and a flat nasal bridge most likely has which chromosomal abnormality?",
+          "options": ["Trisomy 13", "Trisomy 18", "Trisomy 21", "45,X monosomy"],
+          "answer": 2,
+          "explanation": "These features describe Down syndrome (trisomy 21). Associated findings include duodenal atresia, endocardial cushion (AV canal) defects, and an increased risk of leukemia and hypothyroidism."
+        },
+        {
+          "id": "q28",
+          "subject": "Pediatrics",
+          "question": "A newborn girl has lymphedema of the hands and feet, a webbed neck, and later short stature with primary amenorrhea. The karyotype most likely shows:",
+          "options": ["47,XXY", "45,X", "47,XX,+21", "46,XY"],
+          "answer": 1,
+          "explanation": "Turner syndrome (45,X) presents with congenital lymphedema, webbed neck, short stature, gonadal dysgenesis (streak ovaries), and cardiac defects such as coarctation of the aorta."
+        },
+        {
+          "id": "q29",
+          "subject": "Pediatrics",
+          "question": "The recommended duration of exclusive breastfeeding for an infant as per WHO and Indian guidelines is:",
+          "options": ["3 months", "4 months", "6 months", "12 months"],
+          "answer": 2,
+          "explanation": "Exclusive breastfeeding (no other food or water) is recommended for the first 6 months, followed by continued breastfeeding with complementary feeding up to 2 years or beyond."
+        },
+        {
+          "id": "q30",
+          "subject": "Pediatrics",
+          "question": "A preterm neonate born at 30 weeks develops respiratory distress with tachypnea, grunting, and retractions within hours of birth; a chest radiograph shows a reticulogranular ground-glass pattern with air bronchograms. The primary underlying cause is:",
+          "options": ["Meconium aspiration", "Surfactant deficiency (hyaline membrane disease)", "Congenital pneumonia", "Diaphragmatic hernia"],
+          "answer": 1,
+          "explanation": "Respiratory distress syndrome (hyaline membrane disease) in preterm infants results from surfactant deficiency, showing a ground-glass appearance with air bronchograms. Treatment includes surfactant replacement and CPAP."
+        },
+        {
+          "id": "q31",
+          "subject": "Pediatrics",
+          "question": "The anterior fontanelle normally closes by what age?",
+          "options": ["3-6 months", "6-9 months", "9-18 months", "24-30 months"],
+          "answer": 2,
+          "explanation": "The anterior fontanelle normally closes between 9 and 18 months. The posterior fontanelle closes by 6-8 weeks. Delayed closure suggests hypothyroidism, rickets, or raised intracranial pressure."
+        },
+        {
+          "id": "q32",
+          "subject": "Pediatrics",
+          "question": "A 6-month-old exclusively breastfed infant of a mother with poor sun exposure presents with craniotabes, a rachitic rosary, and widening of the wrists. The most likely deficiency is:",
+          "options": ["Vitamin C", "Vitamin D", "Vitamin K", "Vitamin B1"],
+          "answer": 1,
+          "explanation": "Nutritional rickets from vitamin D deficiency presents with craniotabes, rachitic rosary, wrist widening, and bowing of legs. Prophylactic vitamin D is recommended for breastfed infants."
+        },
+        {
+          "id": "q33",
+          "subject": "Pediatrics",
+          "question": "Injectable vitamin K is given to all newborns at birth primarily to prevent:",
+          "options": ["Neonatal sepsis", "Hemorrhagic disease of the newborn (vitamin K deficiency bleeding)", "Neonatal jaundice", "Hypoglycemia"],
+          "answer": 1,
+          "explanation": "Intramuscular vitamin K at birth prevents vitamin K deficiency bleeding (classic hemorrhagic disease of the newborn) due to low fetal stores and low levels in breast milk."
+        },
+        {
+          "id": "q34",
+          "subject": "Pediatrics",
+          "question": "A 5-year-old presents with periorbital and pedal edema, heavy proteinuria (3+), hypoalbuminemia, and hypercholesterolemia with normal blood pressure and renal function. The most common underlying histology is:",
+          "options": ["Minimal change disease", "Membranous nephropathy", "Focal segmental glomerulosclerosis", "Membranoproliferative glomerulonephritis"],
+          "answer": 0,
+          "explanation": "Minimal change disease is the most common cause of nephrotic syndrome in children and is highly responsive to corticosteroids."
+        },
+        {
+          "id": "q35",
+          "subject": "Pediatrics",
+          "question": "A 3-year-old child ingests a substance and develops drooling, dysphagia, and refusal to feed; a chest X-ray shows a coin-shaped radiopaque object in the esophagus at the level of the thoracic inlet. If it is a button (disc) battery, the appropriate action is:",
+          "options": ["Observe and repeat X-ray in 24 hours", "Emergency endoscopic removal", "Induce vomiting", "Give oral neutralizing agent"],
+          "answer": 1,
+          "explanation": "A button battery lodged in the esophagus is an emergency because it causes rapid caustic/liquefactive necrosis; it requires urgent endoscopic removal to prevent perforation and fistula."
+        },
+        {
+          "id": "q36",
+          "subject": "Pediatrics",
+          "question": "The most common cause of acute bacterial meningitis in a fully immunized child aged 2 months to 5 years is:",
+          "options": ["Group B Streptococcus", "Streptococcus pneumoniae", "Listeria monocytogenes", "Escherichia coli"],
+          "answer": 1,
+          "explanation": "Beyond the neonatal period and in children 2 months to 5 years, Streptococcus pneumoniae is the leading cause of bacterial meningitis, especially with widespread Hib vaccination reducing Haemophilus influenzae type b."
+        }
+      ]
+    }
+  ]
+}

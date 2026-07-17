@@ -1,0 +1,303 @@
+{
+  "id": "subject-pharmacology",
+  "title": "Subject Practice — Pharmacology",
+  "category": "subject",
+  "subject": "Pharmacology",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Pharmacology",
+      "questions": [
+        {
+          "id": "q1",
+          "subject": "Pharmacology",
+          "question": "A drug is eliminated such that a constant amount (rather than a constant fraction) is removed per unit time regardless of plasma concentration. This describes which kind of kinetics?",
+          "options": ["Zero-order kinetics", "First-order kinetics", "Michaelis-Menten kinetics at low concentration", "Flip-flop kinetics"],
+          "answer": 0,
+          "explanation": "Zero-order kinetics removes a constant amount per unit time (saturable enzymes/carriers). Classic examples are ethanol, phenytoin (at high doses), aspirin (high dose) and theophylline. First-order removes a constant fraction."
+        },
+        {
+          "id": "q2",
+          "subject": "Pharmacology",
+          "question": "The volume of distribution (Vd) of a drug is best increased by which property?",
+          "options": ["High plasma protein binding", "High lipid solubility with extensive tissue binding", "Large molecular size", "High water solubility and ionization"],
+          "answer": 1,
+          "explanation": "Drugs that are highly lipophilic and bind extensively to tissues (e.g., digoxin, chloroquine, tricyclic antidepressants) have a very large apparent Vd. High plasma protein binding keeps drug in plasma, lowering Vd."
+        },
+        {
+          "id": "q3",
+          "subject": "Pharmacology",
+          "question": "A partial agonist administered together with a full agonist at the same receptor will act as a:",
+          "options": ["Synergist increasing maximal response", "Chemical antagonist", "Functional antagonist by reducing the full agonist's effect", "Irreversible antagonist"],
+          "answer": 2,
+          "explanation": "A partial agonist has lower intrinsic activity; in the presence of a full agonist it occupies receptors but produces submaximal effect, thereby reducing (antagonizing) the full agonist's response. Example: pindolol at beta receptors."
+        },
+        {
+          "id": "q4",
+          "subject": "Pharmacology",
+          "question": "Which statement about a competitive (reversible) antagonist is correct?",
+          "options": ["It reduces the maximal efficacy (Emax) of the agonist", "It shifts the agonist dose-response curve to the left", "It cannot be overcome by increasing agonist concentration", "It shifts the agonist dose-response curve to the right, and Emax is preserved"],
+          "answer": 3,
+          "explanation": "A competitive antagonist produces a parallel rightward shift of the agonist dose-response curve (increased EC50) while Emax is unchanged because the block is surmountable by more agonist. Non-competitive antagonists lower Emax."
+        },
+        {
+          "id": "q5",
+          "subject": "Pharmacology",
+          "question": "Enzyme induction of hepatic cytochrome P450 is classically produced by which of the following drugs?",
+          "options": ["Rifampicin", "Cimetidine", "Ketoconazole", "Erythromycin"],
+          "answer": 0,
+          "explanation": "Rifampicin is a potent CYP inducer (also phenytoin, phenobarbitone, carbamazepine, griseofulvin, chronic alcohol). Cimetidine, ketoconazole and erythromycin are enzyme inhibitors."
+        },
+        {
+          "id": "q6",
+          "subject": "Pharmacology",
+          "question": "Which route of administration typically avoids the hepatic first-pass effect while still being non-parenteral?",
+          "options": ["Oral", "Sublingual", "Rectal (upper rectum)", "Intraportal"],
+          "answer": 1,
+          "explanation": "Sublingual absorption drains into systemic veins (bypassing the portal circulation and liver), avoiding first-pass metabolism — the basis for sublingual GTN in angina. Oral drugs undergo first pass."
+        },
+        {
+          "id": "q7",
+          "subject": "Pharmacology",
+          "question": "A patient with organophosphate poisoning presents with miosis, salivation, bronchorrhoea and muscle fasciculations. Besides atropine, which agent reactivates the inhibited enzyme?",
+          "options": ["Physostigmine", "Neostigmine", "Pralidoxime", "Pyridostigmine"],
+          "answer": 2,
+          "explanation": "Pralidoxime (2-PAM) reactivates acetylcholinesterase by removing the phosphate group, provided it is given before 'aging' of the enzyme. Atropine antagonizes muscarinic effects but does not reactivate the enzyme."
+        },
+        {
+          "id": "q8",
+          "subject": "Pharmacology",
+          "question": "Which beta-blocker has additional alpha-1 blocking activity, making it useful in heart failure and hypertensive emergencies?",
+          "options": ["Metoprolol", "Atenolol", "Bisoprolol", "Carvedilol"],
+          "answer": 3,
+          "explanation": "Carvedilol (and labetalol) blocks both beta and alpha-1 receptors, giving additional vasodilation. Carvedilol is one of the beta-blockers proven to improve survival in heart failure."
+        },
+        {
+          "id": "q9",
+          "subject": "Pharmacology",
+          "question": "Prazosin lowers blood pressure primarily by:",
+          "options": ["Selectively blocking alpha-1 adrenergic receptors", "Blocking beta-1 receptors in the heart", "Blocking both alpha-1 and alpha-2 receptors", "Stimulating central alpha-2 receptors"],
+          "answer": 0,
+          "explanation": "Prazosin is a selective alpha-1 antagonist causing arteriolar and venous dilation. First-dose postural hypotension is a notable adverse effect. Clonidine acts on central alpha-2; phenoxybenzamine blocks alpha-1 and alpha-2."
+        },
+        {
+          "id": "q10",
+          "subject": "Pharmacology",
+          "question": "A dry cough is a characteristic adverse effect of which antihypertensive class, attributed to accumulation of bradykinin?",
+          "options": ["Angiotensin receptor blockers (ARBs)", "ACE inhibitors", "Calcium channel blockers", "Thiazide diuretics"],
+          "answer": 1,
+          "explanation": "ACE inhibitors block breakdown of bradykinin, causing dry cough and rarely angioedema. ARBs act on the AT1 receptor without affecting bradykinin, so cough is uncommon and they are the usual substitute."
+        },
+        {
+          "id": "q11",
+          "subject": "Pharmacology",
+          "question": "Which antiarrhythmic drug is a Vaughan-Williams Class III agent that prolongs the action potential and QT interval and can cause thyroid and pulmonary toxicity?",
+          "options": ["Lignocaine", "Verapamil", "Amiodarone", "Flecainide"],
+          "answer": 2,
+          "explanation": "Amiodarone is predominantly Class III (K+ channel block, prolongs repolarization/QT) but has properties of all four classes. Long-term toxicities include pulmonary fibrosis, thyroid dysfunction, corneal deposits and hepatotoxicity."
+        },
+        {
+          "id": "q12",
+          "subject": "Pharmacology",
+          "question": "The mechanism of action of nitrates (e.g., glyceryl trinitrate) in angina is:",
+          "options": ["Blockade of L-type calcium channels", "Beta-1 receptor blockade", "Opening of ATP-sensitive potassium channels", "Release of nitric oxide leading to increased cyclic GMP and venodilation"],
+          "answer": 3,
+          "explanation": "Nitrates release nitric oxide, activating guanylate cyclase and raising cGMP, causing smooth muscle relaxation. Predominant venodilation reduces preload and myocardial oxygen demand. Combination with sildenafil risks severe hypotension."
+        },
+        {
+          "id": "q13",
+          "subject": "Pharmacology",
+          "question": "A patient on a loop diuretic develops which characteristic electrolyte/metabolic disturbance?",
+          "options": ["Hypokalaemia and metabolic alkalosis", "Hyperkalaemia and metabolic acidosis", "Hyponatraemia with hyperkalaemia", "Hypercalcaemia"],
+          "answer": 0,
+          "explanation": "Furosemide (loop diuretic) causes hypokalaemia, hypomagnesaemia, hypocalcaemia and hypochloraemic metabolic alkalosis, plus ototoxicity. Potassium-sparing diuretics cause hyperkalaemia and mild acidosis."
+        },
+        {
+          "id": "q14",
+          "subject": "Pharmacology",
+          "question": "Which antibiotic inhibits bacterial cell wall synthesis by binding penicillin-binding proteins and inhibiting transpeptidase (cross-linking)?",
+          "options": ["Erythromycin", "Ceftriaxone", "Ciprofloxacin", "Gentamicin"],
+          "answer": 1,
+          "explanation": "Beta-lactams such as ceftriaxone bind penicillin-binding proteins and inhibit the transpeptidation step of peptidoglycan cross-linking. Macrolides and aminoglycosides act on ribosomes; fluoroquinolones inhibit DNA gyrase/topoisomerase."
+        },
+        {
+          "id": "q15",
+          "subject": "Pharmacology",
+          "question": "The major mechanism of bacterial resistance to beta-lactam antibiotics is:",
+          "options": ["Efflux pump overexpression only", "Ribosomal methylation", "Production of beta-lactamase enzymes", "Alteration of DNA gyrase"],
+          "answer": 2,
+          "explanation": "Beta-lactamase (penicillinase/cephalosporinase, including ESBLs) hydrolyzes the beta-lactam ring and is the most common resistance mechanism. Altered PBPs (as in MRSA) is another. Clavulanic acid is a beta-lactamase inhibitor."
+        },
+        {
+          "id": "q16",
+          "subject": "Pharmacology",
+          "question": "Which antitubercular drug most characteristically causes peripheral neuropathy that is prevented by co-administering pyridoxine?",
+          "options": ["Rifampicin", "Ethambutol", "Pyrazinamide", "Isoniazid"],
+          "answer": 3,
+          "explanation": "Isoniazid interferes with pyridoxine (vitamin B6) metabolism, causing peripheral neuropathy, especially in slow acetylators. Prophylactic pyridoxine prevents it. Ethambutol characteristically causes optic neuritis."
+        },
+        {
+          "id": "q17",
+          "subject": "Pharmacology",
+          "question": "Aminoglycosides such as gentamicin exert their bactericidal effect by:",
+          "options": ["Binding the 30S ribosomal subunit causing misreading of mRNA", "Inhibiting the 50S ribosomal subunit peptidyl transferase", "Inhibiting dihydrofolate reductase", "Inhibiting RNA polymerase"],
+          "answer": 0,
+          "explanation": "Aminoglycosides bind irreversibly to the 30S ribosomal subunit, causing mRNA misreading and blocking initiation. Major toxicities are nephrotoxicity and ototoxicity. Chloramphenicol acts on the 50S subunit."
+        },
+        {
+          "id": "q18",
+          "subject": "Pharmacology",
+          "question": "Warfarin exerts its anticoagulant effect by:",
+          "options": ["Directly inhibiting thrombin", "Inhibiting vitamin K epoxide reductase, reducing synthesis of factors II, VII, IX and X", "Activating antithrombin III", "Inhibiting factor Xa directly"],
+          "answer": 1,
+          "explanation": "Warfarin inhibits vitamin K epoxide reductase (VKORC1), impairing gamma-carboxylation of clotting factors II, VII, IX, X and proteins C and S. Its effect is monitored by INR and reversed with vitamin K/FFP."
+        },
+        {
+          "id": "q19",
+          "subject": "Pharmacology",
+          "question": "Which antiplatelet agent irreversibly inhibits the P2Y12 ADP receptor on platelets?",
+          "options": ["Aspirin", "Abciximab", "Clopidogrel", "Dipyridamole"],
+          "answer": 2,
+          "explanation": "Clopidogrel (a thienopyridine prodrug) irreversibly blocks the platelet P2Y12 ADP receptor. Aspirin irreversibly inhibits COX; abciximab blocks GpIIb/IIIa; dipyridamole inhibits phosphodiesterase and adenosine uptake."
+        },
+        {
+          "id": "q20",
+          "subject": "Pharmacology",
+          "question": "The specific antidote for heparin overdose (bleeding) is:",
+          "options": ["Vitamin K", "Fresh frozen plasma", "Tranexamic acid", "Protamine sulfate"],
+          "answer": 3,
+          "explanation": "Protamine sulfate, a strongly basic protein, neutralizes the acidic heparin and is its specific antidote. Vitamin K reverses warfarin. Protamine only partially reverses low-molecular-weight heparins."
+        },
+        {
+          "id": "q21",
+          "subject": "Pharmacology",
+          "question": "Which antiepileptic drug is a first-line agent for absence seizures and acts by blocking T-type calcium channels in thalamic neurons?",
+          "options": ["Ethosuximide", "Phenytoin", "Carbamazepine", "Vigabatrin"],
+          "answer": 0,
+          "explanation": "Ethosuximide blocks thalamic T-type calcium channels and is first-line for absence (petit mal) seizures. Sodium valproate is an alternative. Phenytoin and carbamazepine can worsen absence seizures."
+        },
+        {
+          "id": "q22",
+          "subject": "Pharmacology",
+          "question": "Phenytoin, used in generalized tonic-clonic seizures, most characteristically causes which chronic adverse effect?",
+          "options": ["Weight loss", "Gingival hyperplasia", "Alopecia", "Hyperkalaemia"],
+          "answer": 1,
+          "explanation": "Phenytoin causes gingival hyperplasia, hirsutism, coarsening of facial features, megaloblastic anaemia (folate interference), and, in the fetus, fetal hydantoin syndrome. It follows zero-order kinetics at therapeutic doses."
+        },
+        {
+          "id": "q23",
+          "subject": "Pharmacology",
+          "question": "Which typical antipsychotic is most likely to cause extrapyramidal symptoms because of potent dopamine D2 receptor blockade?",
+          "options": ["Clozapine", "Quetiapine", "Haloperidol", "Olanzapine"],
+          "answer": 2,
+          "explanation": "Haloperidol, a high-potency typical antipsychotic, strongly blocks D2 receptors and causes marked extrapyramidal symptoms (dystonia, parkinsonism, akathisia, tardive dyskinesia). Atypicals like clozapine have low EPS risk."
+        },
+        {
+          "id": "q24",
+          "subject": "Pharmacology",
+          "question": "Which atypical antipsychotic requires regular white blood cell monitoring because of the risk of agranulocytosis?",
+          "options": ["Risperidone", "Aripiprazole", "Ziprasidone", "Clozapine"],
+          "answer": 3,
+          "explanation": "Clozapine, effective in treatment-resistant schizophrenia, can cause life-threatening agranulocytosis, requiring regular leukocyte counts. It also causes myocarditis, seizures, weight gain and sialorrhoea."
+        },
+        {
+          "id": "q25",
+          "subject": "Pharmacology",
+          "question": "A patient started on an SSRI who is also taking a MAO inhibitor develops hyperthermia, rigidity, myoclonus and autonomic instability. This is:",
+          "options": ["Serotonin syndrome", "Neuroleptic malignant syndrome", "Malignant hyperthermia", "Anticholinergic toxicity"],
+          "answer": 0,
+          "explanation": "Combining serotonergic drugs (SSRI + MAOI) causes serotonin syndrome: hyperthermia, autonomic instability, neuromuscular hyperactivity (clonus, hyperreflexia) and altered mental status. Management includes stopping the drugs and cyproheptadine."
+        },
+        {
+          "id": "q26",
+          "subject": "Pharmacology",
+          "question": "Which anticancer drug is a folate analogue that inhibits dihydrofolate reductase, and whose toxicity can be rescued with folinic acid (leucovorin)?",
+          "options": ["Vincristine", "Methotrexate", "Cisplatin", "Doxorubicin"],
+          "answer": 1,
+          "explanation": "Methotrexate inhibits dihydrofolate reductase, depleting reduced folates and blocking DNA synthesis. Leucovorin (folinic acid) rescue bypasses the block to protect normal cells during high-dose therapy."
+        },
+        {
+          "id": "q27",
+          "subject": "Pharmacology",
+          "question": "Cumulative dose-dependent dilated cardiomyopathy is the dose-limiting toxicity of which chemotherapeutic agent?",
+          "options": ["Bleomycin", "Cyclophosphamide", "Doxorubicin (anthracycline)", "5-Fluorouracil"],
+          "answer": 2,
+          "explanation": "Anthracyclines such as doxorubicin cause dose-dependent cardiotoxicity (dilated cardiomyopathy) via free radical generation; dexrazoxane is cardioprotective. Bleomycin causes pulmonary fibrosis; cyclophosphamide causes haemorrhagic cystitis."
+        },
+        {
+          "id": "q28",
+          "subject": "Pharmacology",
+          "question": "Vincristine, a vinca alkaloid, acts by which mechanism and causes which characteristic dose-limiting toxicity?",
+          "options": ["Stabilizes microtubules; causes myelosuppression", "Cross-links DNA; causes nephrotoxicity", "Inhibits topoisomerase II; causes cardiotoxicity", "Inhibits microtubule assembly (binds tubulin); causes peripheral neuropathy"],
+          "answer": 3,
+          "explanation": "Vinca alkaloids (vincristine, vinblastine) bind tubulin and prevent microtubule polymerization, arresting cells in metaphase. Vincristine's dose-limiting toxicity is peripheral neuropathy (with relatively little myelosuppression). Taxanes stabilize microtubules."
+        },
+        {
+          "id": "q29",
+          "subject": "Pharmacology",
+          "question": "Which oral hypoglycaemic is the first-line agent in type 2 diabetes, reduces hepatic gluconeogenesis, and carries a risk of lactic acidosis?",
+          "options": ["Metformin", "Glibenclamide", "Pioglitazone", "Sitagliptin"],
+          "answer": 0,
+          "explanation": "Metformin, a biguanide, decreases hepatic gluconeogenesis and increases peripheral insulin sensitivity without causing hypoglycaemia or weight gain. Its rare but serious adverse effect is lactic acidosis, especially in renal impairment."
+        },
+        {
+          "id": "q30",
+          "subject": "Pharmacology",
+          "question": "Sulfonylureas such as glibenclamide lower blood glucose by:",
+          "options": ["Inhibiting intestinal alpha-glucosidase", "Closing ATP-sensitive K+ channels on beta cells to stimulate insulin release", "Activating PPAR-gamma receptors", "Inhibiting DPP-4"],
+          "answer": 1,
+          "explanation": "Sulfonylureas bind the SUR1 subunit and close ATP-sensitive potassium channels on pancreatic beta cells, causing depolarization, calcium influx and insulin secretion. Main risk is hypoglycaemia; weight gain is common."
+        },
+        {
+          "id": "q31",
+          "subject": "Pharmacology",
+          "question": "Propylthiouracil in the treatment of hyperthyroidism acts by:",
+          "options": ["Blocking iodide uptake by the thyroid", "Increasing TSH secretion", "Inhibiting thyroid peroxidase (organification) and peripheral T4-to-T3 conversion", "Destroying thyroid follicular cells"],
+          "answer": 2,
+          "explanation": "Propylthiouracil inhibits thyroid peroxidase, blocking iodine organification and coupling; it also blocks peripheral conversion of T4 to T3. It is preferred in the first trimester of pregnancy and in thyroid storm."
+        },
+        {
+          "id": "q32",
+          "subject": "Pharmacology",
+          "question": "The antidote for paracetamol (acetaminophen) overdose, which replenishes hepatic glutathione, is:",
+          "options": ["Naloxone", "Flumazenil", "Deferoxamine", "N-acetylcysteine"],
+          "answer": 3,
+          "explanation": "N-acetylcysteine replenishes glutathione and detoxifies the toxic metabolite NAPQI, preventing hepatic necrosis; most effective within 8 hours of ingestion. Naloxone reverses opioids, flumazenil reverses benzodiazepines, deferoxamine chelates iron."
+        },
+        {
+          "id": "q33",
+          "subject": "Pharmacology",
+          "question": "A patient with opioid overdose presents with pinpoint pupils, respiratory depression and coma. The specific antidote is:",
+          "options": ["Naloxone", "Flumazenil", "Atropine", "Physostigmine"],
+          "answer": 0,
+          "explanation": "Naloxone is a pure competitive opioid receptor antagonist that rapidly reverses respiratory depression and miosis. Its short half-life may require repeated dosing or an infusion to avoid re-narcotization."
+        },
+        {
+          "id": "q34",
+          "subject": "Pharmacology",
+          "question": "Digoxin toxicity is potentiated by which of the following electrolyte disturbances?",
+          "options": ["Hyperkalaemia", "Hypokalaemia", "Hypernatraemia", "Hyperchloraemia"],
+          "answer": 1,
+          "explanation": "Hypokalaemia (often diuretic-induced) increases digoxin binding to Na+/K+-ATPase and precipitates toxicity (arrhythmias, nausea, yellow vision). Severe toxicity is treated with digoxin-specific antibody fragments (Digibind)."
+        },
+        {
+          "id": "q35",
+          "subject": "Pharmacology",
+          "question": "Which drug is the treatment of choice for anaphylactic shock?",
+          "options": ["Intravenous hydrocortisone", "Oral antihistamine", "Intramuscular adrenaline (epinephrine)", "Intravenous atropine"],
+          "answer": 2,
+          "explanation": "Intramuscular adrenaline is the first-line, life-saving drug in anaphylaxis; its alpha and beta effects reverse hypotension, bronchospasm and mucosal oedema. Antihistamines and corticosteroids are adjuncts only."
+        },
+        {
+          "id": "q36",
+          "subject": "Pharmacology",
+          "question": "Which statement about the therapeutic index (TI) of a drug is correct?",
+          "options": ["A higher TI indicates a less safe drug", "Warfarin and digoxin have very high therapeutic indices", "TI is independent of the dose-response relationship", "TI is the ratio TD50/ED50 (or LD50/ED50); a higher value indicates a wider margin of safety"],
+          "answer": 3,
+          "explanation": "Therapeutic index = TD50/ED50 (LD50/ED50 in animals). A higher TI means a wider safety margin. Drugs like warfarin, digoxin, lithium, phenytoin and aminoglycosides have a narrow TI and need monitoring."
+        }
+      ]
+    }
+  ]
+}

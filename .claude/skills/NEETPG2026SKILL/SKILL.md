@@ -20,12 +20,24 @@ Repo root: `neetpg-quiz/` (relative to the working directory `…/ClaudeTraining
 ```
 neetpg-quiz/
   data/manifest.json        exam registry + global exam pattern
-  data/exam-01.json … exam-05.json   one file per full mock exam
+  data/exam-01.json … exam-05.json   one file per full mock exam (5 sections)
+  data/subject-*.json       one file per subject session (1 section, 36 Qs)
   js/users.js               student credentials (window.USERS array)
-  js/quiz.js                5-section engine + timers + scoring
+  js/quiz.js                N-section engine + timers + scoring
   js/review.js              result rendering + export
   README.md                 authoring & deploy docs
 ```
+
+## Two exam categories (manifest `category`)
+
+Every manifest `sets` entry has a `category`:
+- **`"full"`** — a complete mock exam: 180 questions in **5 sections A–E** of 36, 36 min each.
+- **`"subject"`** — a focused single-subject session: **1 section** of **36 questions**, 36 min.
+  These also carry a `"subject"` field (e.g. `"Medicine"`). The dashboard splits the two into
+  **Full Exams** and **Subject-wise** tabs.
+
+The quiz engine (`js/quiz.js`) handles any number of sections, so a subject session is simply a
+one-section exam file — no engine changes needed.
 
 Deployed from the `main` branch (root) → live at https://itsrsk13.github.io/neetpg-quiz/ within
 ~1 minute of a push.
@@ -99,11 +111,11 @@ subjects to emphasize, specific student ids/passwords).
 - **Students:** edit the `window.USERS` array in `js/users.js` (`{ id, password, name }`).
 
 ### 3. Validate BEFORE committing
-Run the validation script (below). It checks, for every `data/exam-*.json`:
-- valid JSON; 5 sections A–E; each question has exactly 4 options;
-- `answer` is an integer 0–3;
-- total question count matches the exam's `count` in `manifest.json`;
-- every exam listed in the manifest has a file and vice-versa.
+Run the validation script (below). It checks, for every set in the manifest (full and subject):
+- the file exists and is valid JSON;
+- the number of sections matches the set's `sections` in the manifest;
+- each question has exactly 4 options, a non-empty `question`, and `answer` an integer 0–3;
+- total question count matches the set's `count` in `manifest.json`.
 
 ```powershell
 cd neetpg-quiz
@@ -112,20 +124,21 @@ $ok = $true
 foreach ($set in $manifest.sets) {
   $path = "data/$($set.id).json"
   if (-not (Test-Path $path)) { Write-Host "MISSING FILE: $path" -ForegroundColor Red; $ok=$false; continue }
-  $exam = Get-Content $path -Raw | ConvertFrom-Json
-  $secIds = @($exam.sections.id)
-  if (($secIds -join ',') -ne 'A,B,C,D,E') { Write-Host "$($set.id): sections are '$($secIds -join ',')' (expected A,B,C,D,E)" -ForegroundColor Red; $ok=$false }
+  try { $exam = Get-Content $path -Raw | ConvertFrom-Json } catch { Write-Host "$($set.id): INVALID JSON - $_" -ForegroundColor Red; $ok=$false; continue }
+  $secCount = @($exam.sections).Count
+  if ($secCount -ne $set.sections) { Write-Host "$($set.id): $secCount sections but manifest says $($set.sections)" -ForegroundColor Red; $ok=$false }
   $total = 0
   foreach ($sec in $exam.sections) {
     foreach ($q in $sec.questions) {
       $total++
       if (@($q.options).Count -ne 4) { Write-Host "$($set.id)/$($sec.id)/$($q.id): has $(@($q.options).Count) options (expected 4)" -ForegroundColor Red; $ok=$false }
       if ($q.answer -notin 0,1,2,3) { Write-Host "$($set.id)/$($sec.id)/$($q.id): answer '$($q.answer)' out of range 0-3" -ForegroundColor Red; $ok=$false }
+      if ([string]::IsNullOrWhiteSpace($q.question)) { Write-Host "$($set.id)/$($sec.id)/$($q.id): empty question" -ForegroundColor Red; $ok=$false }
       if ([string]::IsNullOrWhiteSpace($q.explanation)) { Write-Host "$($set.id)/$($sec.id)/$($q.id): empty explanation" -ForegroundColor Yellow }
     }
   }
   if ($total -ne $set.count) { Write-Host "$($set.id): $total questions but manifest count=$($set.count)" -ForegroundColor Red; $ok=$false }
-  else { Write-Host "$($set.id): OK ($total questions)" -ForegroundColor Green }
+  else { Write-Host "$($set.id): OK ($total questions, $secCount section(s))" -ForegroundColor Green }
 }
 if ($ok) { Write-Host "`nVALIDATION PASSED" -ForegroundColor Green } else { Write-Host "`nVALIDATION FAILED — fix the above before committing" -ForegroundColor Red }
 ```

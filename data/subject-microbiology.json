@@ -1,0 +1,483 @@
+{
+  "id": "subject-microbiology",
+  "title": "Subject Practice — Microbiology",
+  "category": "subject",
+  "subject": "Microbiology",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Microbiology",
+      "questions": [
+        {
+          "id": "q1",
+          "subject": "Microbiology",
+          "question": "The Ziehl-Neelsen stain is primarily used to identify which group of organisms based on their cell wall property?",
+          "options": [
+            "Encapsulated bacteria",
+            "Spore-forming bacteria",
+            "Spirochetes",
+            "Acid-fast bacteria"
+          ],
+          "answer": 3,
+          "explanation": "The Ziehl-Neelsen (acid-fast) stain detects organisms with mycolic acid-rich cell walls such as Mycobacterium tuberculosis and M. leprae. They resist decolourisation by acid-alcohol and retain the primary carbol fuchsin stain, appearing red."
+        },
+        {
+          "id": "q2",
+          "subject": "Microbiology",
+          "question": "Loffler's serum slope is the selective/enriched medium classically used for the primary isolation of which organism?",
+          "options": [
+            "Corynebacterium diphtheriae",
+            "Bordetella pertussis",
+            "Neisseria gonorrhoeae",
+            "Vibrio cholerae"
+          ],
+          "answer": 0,
+          "explanation": "Loffler's serum slope allows rapid growth of Corynebacterium diphtheriae (within 6-8 hours) and enhances metachromatic (volutin) granule formation. Potassium tellurite medium is the selective medium; Bordet-Gengou is for B. pertussis and TCBS for V. cholerae."
+        },
+        {
+          "id": "q3",
+          "subject": "Microbiology",
+          "question": "Autoclaving achieves sterilisation. Which combination of temperature and time (holding period) is standard for a conventional autoclave?",
+          "options": [
+            "100 degrees C for 30 minutes",
+            "121 degrees C for 15 minutes at 15 psi",
+            "160 degrees C for 60 minutes",
+            "63 degrees C for 30 minutes"
+          ],
+          "answer": 1,
+          "explanation": "Standard autoclaving uses saturated steam at 121 degrees C (15 psi/1.1 kg per sq cm) for 15 minutes. 160 degrees C for 1 hour is hot air oven (dry heat); 63 degrees C for 30 minutes is holder pasteurisation."
+        },
+        {
+          "id": "q4",
+          "subject": "Microbiology",
+          "question": "Which biological indicator is used to test the efficacy of steam sterilisation (autoclave)?",
+          "options": [
+            "Bacillus atrophaeus (subtilis) spores",
+            "Clostridium tetani spores",
+            "Candida albicans",
+            "Geobacillus stearothermophilus spores"
+          ],
+          "answer": 3,
+          "explanation": "Geobacillus stearothermophilus (formerly Bacillus stearothermophilus) spores are used to validate moist heat/autoclave sterilisation. Bacillus atrophaeus (subtilis) spores are used for hot air oven and ethylene oxide sterilisation."
+        },
+        {
+          "id": "q5",
+          "subject": "Microbiology",
+          "question": "A grape-like odour and green-blue pigment (pyocyanin) on culture are characteristic of which organism?",
+          "options": [
+            "Klebsiella pneumoniae",
+            "Proteus mirabilis",
+            "Pseudomonas aeruginosa",
+            "Escherichia coli"
+          ],
+          "answer": 2,
+          "explanation": "Pseudomonas aeruginosa produces the blue-green pigment pyocyanin plus pyoverdin (fluorescein), gives a sweet grape-like/aminoacetophenone odour, and is oxidase positive. It is a common cause of burns wound and ventilator-associated infections."
+        },
+        {
+          "id": "q6",
+          "subject": "Microbiology",
+          "question": "Which toxin of Staphylococcus aureus causes staphylococcal scalded skin syndrome (SSSS) by cleaving desmoglein-1?",
+          "options": [
+            "Exfoliative (epidermolytic) toxin",
+            "Toxic shock syndrome toxin-1 (TSST-1)",
+            "Panton-Valentine leukocidin",
+            "Alpha haemolysin"
+          ],
+          "answer": 0,
+          "explanation": "Exfoliative toxins A and B are serine proteases that cleave desmoglein-1 in the stratum granulosum, producing the intraepidermal split of SSSS. TSST-1 causes toxic shock; PVL is associated with necrotising skin infections and pneumonia."
+        },
+        {
+          "id": "q7",
+          "subject": "Microbiology",
+          "question": "The Elek's gel precipitation test is used to demonstrate the toxigenicity of which organism?",
+          "options": [
+            "Clostridium tetani",
+            "Clostridium botulinum",
+            "Streptococcus pyogenes",
+            "Corynebacterium diphtheriae"
+          ],
+          "answer": 3,
+          "explanation": "Elek's test is an in-vitro immunodiffusion (gel precipitation) test detecting diphtheria exotoxin production by Corynebacterium diphtheriae. Lines of precipitation form where toxin meets antitoxin-impregnated filter paper strip."
+        },
+        {
+          "id": "q8",
+          "subject": "Microbiology",
+          "question": "A child develops post-streptococcal acute rheumatic fever. The pathogenesis is best explained by which mechanism?",
+          "options": [
+            "Direct bacterial invasion of the myocardium",
+            "Molecular mimicry between M protein and cardiac myosin",
+            "Exotoxin-mediated superantigen activity",
+            "IgE-mediated type I hypersensitivity"
+          ],
+          "answer": 1,
+          "explanation": "Rheumatic fever follows group A Streptococcus pyogenes pharyngitis. Antibodies to the M protein cross-react with cardiac myosin and other host tissues (molecular mimicry, a type II hypersensitivity mechanism), producing carditis, arthritis and chorea."
+        },
+        {
+          "id": "q9",
+          "subject": "Microbiology",
+          "question": "Which culture medium is selective for Vibrio cholerae, on which it forms yellow colonies?",
+          "options": [
+            "MacConkey agar",
+            "Wilson-Blair (BBS) medium",
+            "Lowenstein-Jensen medium",
+            "Thiosulphate-citrate-bile salt-sucrose (TCBS) agar"
+          ],
+          "answer": 3,
+          "explanation": "On TCBS agar, Vibrio cholerae ferments sucrose to produce yellow colonies, while non-sucrose fermenters like V. parahaemolyticus give green colonies. Wilson-Blair medium is for Salmonella Typhi and LJ medium for Mycobacterium tuberculosis."
+        },
+        {
+          "id": "q10",
+          "subject": "Microbiology",
+          "question": "The classic 'rice-water stool' with no blood and few leukocytes is characteristic of infection with:",
+          "options": [
+            "Shigella dysenteriae",
+            "Entamoeba histolytica",
+            "Vibrio cholerae",
+            "Enterohaemorrhagic E. coli"
+          ],
+          "answer": 2,
+          "explanation": "Vibrio cholerae produces a secretory toxin-mediated diarrhoea leading to painless, watery 'rice-water' stools flecked with mucus, without significant inflammation. Shigella and EHEC cause bloody, inflammatory dysentery."
+        },
+        {
+          "id": "q11",
+          "subject": "Microbiology",
+          "question": "Which serotype of Salmonella enterica is the classic cause of enteric (typhoid) fever and shows the Widal reaction against O and H antigens?",
+          "options": [
+            "Salmonella Typhimurium",
+            "Salmonella Enteritidis",
+            "Salmonella Typhi",
+            "Salmonella Choleraesuis"
+          ],
+          "answer": 2,
+          "explanation": "Salmonella enterica serotype Typhi causes typhoid fever; blood culture is most useful in the first week. The Widal test detects agglutinating antibodies to O (somatic) and H (flagellar) antigens, rising in the second week."
+        },
+        {
+          "id": "q12",
+          "subject": "Microbiology",
+          "question": "A patient with profuse watery diarrhoea after antibiotic use is found to have pseudomembranous colitis. The most likely organism is:",
+          "options": [
+            "Clostridioides difficile",
+            "Clostridium perfringens",
+            "Bacteroides fragilis",
+            "Enterococcus faecalis"
+          ],
+          "answer": 0,
+          "explanation": "Clostridioides difficile overgrows after broad-spectrum antibiotics disturb gut flora, producing toxins A (enterotoxin) and B (cytotoxin) that cause pseudomembranous colitis. Diagnosis is by stool GDH plus toxin/NAAT testing."
+        },
+        {
+          "id": "q13",
+          "subject": "Microbiology",
+          "question": "Which of the following is the most sensitive serological marker indicating acute hepatitis B virus infection when both HBsAg and anti-HBs are undetectable (the 'window period')?",
+          "options": [
+            "IgM anti-HBc",
+            "HBeAg",
+            "Anti-HBe",
+            "HBV DNA quantitation only"
+          ],
+          "answer": 0,
+          "explanation": "During the window period HBsAg has cleared and anti-HBs has not yet appeared. IgM anti-HBc (antibody to core antigen) is the only reliable marker of recent/acute infection in this interval. HBeAg reflects high infectivity but disappears earlier."
+        },
+        {
+          "id": "q14",
+          "subject": "Microbiology",
+          "question": "Which hepatitis virus is a defective RNA virus that requires HBsAg for its replication and transmission?",
+          "options": [
+            "Hepatitis A virus",
+            "Hepatitis C virus",
+            "Hepatitis D virus (delta agent)",
+            "Hepatitis E virus"
+          ],
+          "answer": 2,
+          "explanation": "Hepatitis D (delta) virus is a defective circular RNA virus that uses the HBsAg envelope of hepatitis B for assembly and spread. It occurs only as co-infection or superinfection with HBV and worsens the disease course."
+        },
+        {
+          "id": "q15",
+          "subject": "Microbiology",
+          "question": "Hepatitis E virus infection is particularly dangerous (high mortality) in which group?",
+          "options": [
+            "Neonates",
+            "Pregnant women, especially in the third trimester",
+            "Elderly diabetics",
+            "Immunised health-care workers"
+          ],
+          "answer": 1,
+          "explanation": "Hepatitis E, a faeco-orally transmitted RNA virus, usually causes self-limited hepatitis but leads to fulminant hepatic failure with mortality up to 20 percent in pregnant women, especially in the third trimester."
+        },
+        {
+          "id": "q16",
+          "subject": "Microbiology",
+          "question": "Which cell-surface receptor is the primary receptor used by HIV to enter CD4 T lymphocytes, along with a chemokine co-receptor?",
+          "options": [
+            "CD4 molecule",
+            "CD8 molecule",
+            "CD3 molecule",
+            "CD19 molecule"
+          ],
+          "answer": 0,
+          "explanation": "HIV gp120 binds the CD4 molecule as the primary receptor, then engages a co-receptor (CCR5 on macrophages/early infection or CXCR4 later) to allow gp41-mediated membrane fusion and entry. Loss of CD4 T cells causes immunodeficiency."
+        },
+        {
+          "id": "q17",
+          "subject": "Microbiology",
+          "question": "The confirmatory (supplemental) test traditionally used after a reactive HIV ELISA screening test is:",
+          "options": [
+            "Rapid card test",
+            "Complete blood count",
+            "Gram stain",
+            "Western blot"
+          ],
+          "answer": 3,
+          "explanation": "A reactive HIV ELISA is a screening result that must be confirmed. The Western blot detects antibodies to specific HIV proteins (e.g., p24, gp41, gp120/160) and has historically been the confirmatory test; newer algorithms use antigen/antibody combo and NAT."
+        },
+        {
+          "id": "q18",
+          "subject": "Microbiology",
+          "question": "Multinucleated giant cells with intranuclear inclusions on a Tzanck smear from a vesicle base suggest infection with:",
+          "options": [
+            "Human papillomavirus",
+            "Herpes simplex/varicella-zoster virus",
+            "Molluscum contagiosum virus",
+            "Measles virus"
+          ],
+          "answer": 1,
+          "explanation": "The Tzanck smear shows multinucleated giant cells (syncytia) with Cowdry type A intranuclear inclusions in herpes simplex and varicella-zoster infections. It cannot distinguish HSV from VZV; PCR or DFA is required for that."
+        },
+        {
+          "id": "q19",
+          "subject": "Microbiology",
+          "question": "Negri bodies, seen in the cytoplasm of neurons (especially Purkinje and hippocampal cells), are pathognomonic of infection with:",
+          "options": [
+            "Poliovirus",
+            "Japanese encephalitis virus",
+            "Herpes simplex encephalitis",
+            "Rabies virus"
+          ],
+          "answer": 3,
+          "explanation": "Negri bodies are eosinophilic cytoplasmic inclusions found in neurons in rabies. Rabies is a bullet-shaped, single-stranded RNA rhabdovirus; post-exposure prophylaxis with vaccine and immunoglobulin is essential as clinical disease is nearly always fatal."
+        },
+        {
+          "id": "q20",
+          "subject": "Microbiology",
+          "question": "Which respiratory virus is the most common cause of bronchiolitis in infants and can be detected by rapid antigen testing of nasopharyngeal secretions?",
+          "options": [
+            "Respiratory syncytial virus (RSV)",
+            "Rhinovirus",
+            "Adenovirus",
+            "Parainfluenza virus"
+          ],
+          "answer": 0,
+          "explanation": "Respiratory syncytial virus is the leading cause of bronchiolitis and pneumonia in infants under 2 years. It forms syncytia in culture; palivizumab (monoclonal antibody) is used for prophylaxis in high-risk infants."
+        },
+        {
+          "id": "q21",
+          "subject": "Microbiology",
+          "question": "Antigenic shift in influenza virus, which can cause pandemics, results from:",
+          "options": [
+            "Point mutations in the haemagglutinin gene",
+            "Reassortment of segmented genome producing a novel HA/NA combination",
+            "Recombination of viral capsid proteins",
+            "Loss of the neuraminidase gene"
+          ],
+          "answer": 1,
+          "explanation": "Influenza A has a segmented RNA genome; antigenic shift is a major, abrupt change from reassortment of gene segments (e.g., between human and avian strains) generating a novel HA/NA subtype and pandemics. Antigenic drift is minor point mutation causing epidemics."
+        },
+        {
+          "id": "q22",
+          "subject": "Microbiology",
+          "question": "India ink preparation of cerebrospinal fluid showing a capsulated budding yeast is diagnostic of meningitis due to:",
+          "options": [
+            "Candida albicans",
+            "Histoplasma capsulatum",
+            "Aspergillus fumigatus",
+            "Cryptococcus neoformans"
+          ],
+          "answer": 3,
+          "explanation": "India ink negative staining reveals the thick polysaccharide capsule of Cryptococcus neoformans as a clear halo around budding yeast. Cryptococcal antigen (CrAg) latex agglutination is more sensitive. It classically causes meningitis in AIDS patients."
+        },
+        {
+          "id": "q23",
+          "subject": "Microbiology",
+          "question": "Broad, aseptate hyphae with wide-angle (right-angle, ~90 degree) branching seen in tissue of a diabetic ketoacidosis patient with rhino-orbital disease indicate:",
+          "options": [
+            "Mucormycosis (zygomycosis)",
+            "Aspergillosis",
+            "Candidiasis",
+            "Dermatophytosis"
+          ],
+          "answer": 0,
+          "explanation": "Mucormycosis (Rhizopus, Mucor) shows broad, aseptate (coenocytic) ribbon-like hyphae with wide-angle branching and angioinvasion, causing rhino-orbito-cerebral disease in diabetic ketoacidosis. Aspergillus has septate hyphae with acute-angle (45 degree) branching."
+        },
+        {
+          "id": "q24",
+          "subject": "Microbiology",
+          "question": "A dimorphic fungus causing 'rose gardener's disease' with nodular lymphangitis after a thorn prick is:",
+          "options": [
+            "Sporothrix schenckii",
+            "Blastomyces dermatitidis",
+            "Coccidioides immitis",
+            "Malassezia furfur"
+          ],
+          "answer": 0,
+          "explanation": "Sporothrix schenckii is a thermally dimorphic fungus introduced by traumatic implantation (thorns, sphagnum moss) causing subcutaneous nodules that ulcerate and spread along lymphatics (nodular lymphangitis) - classic 'rose gardener's disease'."
+        },
+        {
+          "id": "q25",
+          "subject": "Microbiology",
+          "question": "Which Plasmodium species causes malignant tertian malaria with the highest mortality and is associated with cerebral malaria?",
+          "options": [
+            "Plasmodium vivax",
+            "Plasmodium ovale",
+            "Plasmodium falciparum",
+            "Plasmodium malariae"
+          ],
+          "answer": 2,
+          "explanation": "Plasmodium falciparum causes malignant tertian malaria; infected RBCs cytoadhere (knobs, PfEMP-1) and sequester in cerebral microvasculature causing cerebral malaria and severe complications. P. vivax and P. ovale form dormant hypnozoites causing relapses."
+        },
+        {
+          "id": "q26",
+          "subject": "Microbiology",
+          "question": "Which Plasmodium species form dormant hypnozoites in the liver, causing true relapses of malaria?",
+          "options": [
+            "P. falciparum and P. malariae",
+            "P. vivax and P. ovale",
+            "P. falciparum only",
+            "P. malariae only"
+          ],
+          "answer": 1,
+          "explanation": "Plasmodium vivax and P. ovale form hypnozoites - dormant liver-stage forms that reactivate weeks to months later causing relapses. Radical cure requires primaquine (after checking G6PD status) to eradicate hypnozoites. P. falciparum and P. malariae have no hypnozoites."
+        },
+        {
+          "id": "q27",
+          "subject": "Microbiology",
+          "question": "A flask-shaped ulcer in the colon with trophozoites containing ingested red blood cells is diagnostic of:",
+          "options": [
+            "Giardia lamblia",
+            "Balantidium coli",
+            "Cryptosporidium parvum",
+            "Entamoeba histolytica"
+          ],
+          "answer": 3,
+          "explanation": "Entamoeba histolytica causes amoebic colitis with characteristic flask-shaped ulcers; erythrophagocytosis (ingested RBCs within the trophozoite) distinguishes pathogenic E. histolytica from the commensal E. dispar. It can spread to cause amoebic liver abscess."
+        },
+        {
+          "id": "q28",
+          "subject": "Microbiology",
+          "question": "The largest tapeworm infecting humans, acquired by eating raw/undercooked freshwater fish and causing vitamin B12 deficiency, is:",
+          "options": [
+            "Taenia solium",
+            "Taenia saginata",
+            "Diphyllobothrium latum",
+            "Hymenolepis nana"
+          ],
+          "answer": 2,
+          "explanation": "Diphyllobothrium latum (fish tapeworm), the largest human cestode, is acquired from raw freshwater fish. It competes for vitamin B12, causing megaloblastic anaemia. Taenia solium (pork) can cause cysticercosis; T. saginata is the beef tapeworm."
+        },
+        {
+          "id": "q29",
+          "subject": "Microbiology",
+          "question": "Which helminth infection is diagnosed by the perianal cellophane tape (Graham's) test to detect eggs?",
+          "options": [
+            "Ascaris lumbricoides",
+            "Ancylostoma duodenale",
+            "Enterobius vermicularis (pinworm)",
+            "Trichuris trichiura"
+          ],
+          "answer": 2,
+          "explanation": "Enterobius vermicularis females migrate to the perianal skin at night to lay eggs, causing pruritus ani. The NIH cellophane/adhesive tape swab applied to the perianal region in the morning collects the characteristic D-shaped (flattened one side) eggs."
+        },
+        {
+          "id": "q30",
+          "subject": "Microbiology",
+          "question": "Which immunoglobulin class is the first antibody produced in a primary immune response and is the most efficient activator of the classical complement pathway?",
+          "options": [
+            "IgG",
+            "IgM",
+            "IgA",
+            "IgE"
+          ],
+          "answer": 1,
+          "explanation": "IgM, a pentamer with 10 antigen-binding sites, is the first antibody produced in the primary response and, due to its multiple Fc regions, is the most efficient at fixing complement via the classical pathway. IgG predominates in the secondary response."
+        },
+        {
+          "id": "q31",
+          "subject": "Microbiology",
+          "question": "A positive Mantoux (tuberculin) skin test represents which type of hypersensitivity reaction?",
+          "options": [
+            "Type I (immediate, IgE-mediated)",
+            "Type II (cytotoxic, antibody-mediated)",
+            "Type III (immune complex-mediated)",
+            "Type IV (delayed, cell-mediated)"
+          ],
+          "answer": 3,
+          "explanation": "The tuberculin reaction is a type IV delayed-type hypersensitivity mediated by sensitised CD4 Th1 cells and macrophages, peaking at 48-72 hours with induration. Type I is anaphylaxis, type II is cytotoxic, and type III involves immune complexes (e.g., Arthus reaction)."
+        },
+        {
+          "id": "q32",
+          "subject": "Microbiology",
+          "question": "Which of the following vaccines is a live attenuated vaccine?",
+          "options": [
+            "Hepatitis B vaccine",
+            "Inactivated polio vaccine (Salk)",
+            "BCG vaccine",
+            "Tetanus toxoid"
+          ],
+          "answer": 2,
+          "explanation": "BCG (Bacille Calmette-Guerin) is a live attenuated strain of Mycobacterium bovis. Hepatitis B is a recombinant subunit vaccine, Salk IPV is inactivated (killed), and tetanus toxoid is an inactivated toxin (toxoid). Live vaccines are generally contraindicated in pregnancy and severe immunodeficiency."
+        },
+        {
+          "id": "q33",
+          "subject": "Microbiology",
+          "question": "The Weil-Felix reaction, used in the serodiagnosis of rickettsial infections, is based on cross-reacting antigens shared with strains of:",
+          "options": [
+            "Proteus species (OX-19, OX-2, OX-K)",
+            "Escherichia coli",
+            "Salmonella species",
+            "Klebsiella species"
+          ],
+          "answer": 0,
+          "explanation": "The Weil-Felix test is a heterophile agglutination test using Proteus strains OX-19, OX-2 and OX-K, whose lipopolysaccharides share antigens with rickettsiae. It is nonspecific and largely replaced by specific serology/PCR, but remains useful in resource-limited settings."
+        },
+        {
+          "id": "q34",
+          "subject": "Microbiology",
+          "question": "Which stain is most appropriate for detecting Pneumocystis jirovecii cysts in a bronchoalveolar lavage or induced sputum specimen?",
+          "options": [
+            "Gram stain",
+            "Gomori methenamine silver (GMS) stain",
+            "Ziehl-Neelsen stain",
+            "Albert's stain"
+          ],
+          "answer": 1,
+          "explanation": "Pneumocystis jirovecii cysts are demonstrated with silver stains such as Gomori methenamine silver (GMS) or toluidine blue, and trophozoites with Giemsa; immunofluorescence and PCR are more sensitive. It causes pneumonia in AIDS patients with low CD4 counts."
+        },
+        {
+          "id": "q35",
+          "subject": "Microbiology",
+          "question": "According to Spaulding's classification, a surgical instrument that enters sterile tissue is categorised as a 'critical item' and must undergo:",
+          "options": [
+            "Low-level disinfection",
+            "Intermediate-level disinfection",
+            "Sterilisation",
+            "Simple cleaning with detergent only"
+          ],
+          "answer": 2,
+          "explanation": "In Spaulding's classification, critical items (those entering sterile tissue or the vascular system, e.g., surgical instruments) require sterilisation. Semicritical items (contacting mucosa) need high-level disinfection, and noncritical items (intact skin contact) need low-level disinfection."
+        },
+        {
+          "id": "q36",
+          "subject": "Microbiology",
+          "question": "The single most effective measure to prevent hospital-acquired (nosocomial) infections is:",
+          "options": [
+            "Prophylactic broad-spectrum antibiotics for all patients",
+            "Hand hygiene",
+            "Routine environmental fogging of wards",
+            "Universal use of sterile gowns by visitors"
+          ],
+          "answer": 1,
+          "explanation": "Hand hygiene (hand washing or alcohol-based hand rub, per WHO's 'Five Moments') is the single most important and cost-effective measure to prevent transmission of healthcare-associated infections. Indiscriminate antibiotic prophylaxis promotes resistance rather than preventing infection."
+        }
+      ]
+    }
+  ]
+}

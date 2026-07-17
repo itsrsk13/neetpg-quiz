@@ -1,0 +1,303 @@
+{
+  "id": "subject-surgery",
+  "title": "Subject Practice — Surgery",
+  "category": "subject",
+  "subject": "Surgery",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Surgery",
+      "questions": [
+        {
+          "id": "q1",
+          "subject": "Surgery",
+          "question": "A 22-year-old man presents with 18 hours of periumbilical pain that has migrated to the right iliac fossa, along with anorexia and low-grade fever. He has maximal tenderness at a point one-third of the way from the anterior superior iliac spine to the umbilicus. What is this classic point of maximal tenderness called?",
+          "options": ["Murphy's point", "Boas's point", "Mackenzie's point", "McBurney's point"],
+          "answer": 3,
+          "explanation": "McBurney's point lies one-third of the distance from the anterior superior iliac spine to the umbilicus and marks the classic site of maximal tenderness in acute appendicitis. Murphy's point relates to the gallbladder, and Boas's sign is hyperaesthesia below the right scapula in cholecystitis."
+        },
+        {
+          "id": "q2",
+          "subject": "Surgery",
+          "question": "During palpation of the left iliac fossa in a patient with suspected appendicitis, pressure elicits pain in the right iliac fossa. Which eponymous sign does this describe?",
+          "options": ["Rovsing's sign", "Psoas sign", "Obturator sign", "Cope's sign"],
+          "answer": 0,
+          "explanation": "Rovsing's sign is pain referred to the right iliac fossa when the left iliac fossa is palpated, suggesting peritoneal irritation from appendicitis. The psoas and obturator signs test for a retrocaecal or pelvic appendix, respectively."
+        },
+        {
+          "id": "q3",
+          "subject": "Surgery",
+          "question": "A 45-year-old woman with a groin swelling has a hernia that lies below and lateral to the pubic tubercle. It is more common in females and carries a high risk of strangulation. What is the most likely diagnosis?",
+          "options": ["Direct inguinal hernia", "Indirect inguinal hernia", "Femoral hernia", "Obturator hernia"],
+          "answer": 2,
+          "explanation": "A femoral hernia lies below and lateral to the pubic tubercle, is commoner in females, and has a narrow rigid neck (femoral ring) giving the highest risk of strangulation among groin hernias. Inguinal hernias lie above and medial to the pubic tubercle."
+        },
+        {
+          "id": "q4",
+          "subject": "Surgery",
+          "question": "In an indirect inguinal hernia, the sac emerges through the deep inguinal ring. What is the anatomical relationship of the deep ring to the inferior epigastric vessels?",
+          "options": ["Medial to the inferior epigastric vessels", "Directly anterior to the vessels", "Directly posterior to the vessels", "Lateral to the inferior epigastric vessels"],
+          "answer": 3,
+          "explanation": "The deep (internal) inguinal ring lies lateral to the inferior epigastric vessels, so an indirect hernia protrudes lateral to these vessels. A direct hernia bulges through Hesselbach's triangle, medial to the inferior epigastric vessels."
+        },
+        {
+          "id": "q5",
+          "subject": "Surgery",
+          "question": "A 58-year-old woman notices a firm, painless, irregular lump in the upper outer quadrant of her right breast with skin dimpling. Which quadrant is the most common site for breast carcinoma?",
+          "options": ["Upper inner quadrant", "Lower outer quadrant", "Upper outer quadrant", "Central (subareolar) region"],
+          "answer": 2,
+          "explanation": "Approximately half of breast carcinomas arise in the upper outer quadrant, which contains the greatest volume of breast tissue and the axillary tail of Spence. Skin dimpling results from tethering of Cooper's ligaments by the tumour."
+        },
+        {
+          "id": "q6",
+          "subject": "Surgery",
+          "question": "A patient with breast cancer is found to have skin oedema with prominent hair follicles giving an orange-peel appearance. What is the pathophysiological basis of this 'peau d'orange' sign?",
+          "options": ["Dermal lymphatic obstruction by tumour", "Invasion of the pectoralis major muscle", "Retraction of the nipple by fibrosis", "Direct ulceration of the overlying skin"],
+          "answer": 0,
+          "explanation": "Peau d'orange is caused by cutaneous lymphatic obstruction from tumour infiltration, producing dermal oedema tethered at hair follicles, which creates the pitted orange-peel appearance. It indicates locally advanced disease."
+        },
+        {
+          "id": "q7",
+          "subject": "Surgery",
+          "question": "A 60-year-old woman undergoes axillary lymph node clearance for breast cancer. Postoperatively she has winging of the scapula. Which nerve was most likely injured?",
+          "options": ["Thoracodorsal nerve", "Intercostobrachial nerve", "Lateral pectoral nerve", "Long thoracic nerve of Bell"],
+          "answer": 3,
+          "explanation": "The long thoracic nerve of Bell supplies serratus anterior; its injury during axillary dissection causes winging of the scapula. The thoracodorsal nerve supplies latissimus dorsi, and the intercostobrachial nerve, if damaged, causes sensory loss over the medial arm."
+        },
+        {
+          "id": "q8",
+          "subject": "Surgery",
+          "question": "A 35-year-old woman has a thyroid nodule. Which single investigation is the most reliable for distinguishing benign from malignant thyroid nodules?",
+          "options": ["Thyroid ultrasound", "Radioisotope thyroid scan", "Fine-needle aspiration cytology", "Serum thyroglobulin level"],
+          "answer": 2,
+          "explanation": "Fine-needle aspiration cytology is the most accurate first-line investigation for evaluating a thyroid nodule and is the single best test to differentiate benign from malignant lesions. Ultrasound guides the biopsy but cannot give a definitive diagnosis."
+        },
+        {
+          "id": "q9",
+          "subject": "Surgery",
+          "question": "After a total thyroidectomy, a patient develops perioral tingling, carpopedal spasm and a positive Chvostek's sign within 24 hours. What is the most likely cause?",
+          "options": ["Recurrent laryngeal nerve injury", "Thyroid storm", "Tracheomalacia", "Hypocalcaemia from parathyroid injury"],
+          "answer": 3,
+          "explanation": "Inadvertent removal or devascularisation of the parathyroid glands causes hypocalcaemia, producing perioral paraesthesia, carpopedal spasm, and positive Chvostek's and Trousseau's signs. Recurrent laryngeal nerve injury instead causes hoarseness or airway problems."
+        },
+        {
+          "id": "q10",
+          "subject": "Surgery",
+          "question": "A patient with primary hyperparathyroidism has an elevated serum calcium and PTH. Which is the most common underlying cause?",
+          "options": ["Parathyroid carcinoma", "Four-gland hyperplasia", "Ectopic PTH secretion", "Solitary parathyroid adenoma"],
+          "answer": 3,
+          "explanation": "A solitary parathyroid adenoma accounts for about 80-85% of primary hyperparathyroidism. Four-gland hyperplasia is next most common, while parathyroid carcinoma is rare (about 1%)."
+        },
+        {
+          "id": "q11",
+          "subject": "Surgery",
+          "question": "A 65-year-old man from Japan presents with epigastric pain, weight loss and early satiety. Endoscopy shows a gastric carcinoma. Enlargement of which node classically indicates metastatic spread to the left supraclavicular fossa?",
+          "options": ["Virchow's node", "Sister Mary Joseph nodule", "Irish node", "Cloquet's node"],
+          "answer": 0,
+          "explanation": "Virchow's node is the left supraclavicular lymph node; its enlargement (Troisier's sign) reflects metastatic gastric carcinoma via the thoracic duct. Sister Mary Joseph nodule is a periumbilical metastasis, and Irish node is a left axillary node."
+        },
+        {
+          "id": "q12",
+          "subject": "Surgery",
+          "question": "A 68-year-old man presents with change in bowel habit, iron deficiency anaemia and a mass in the left iliac fossa. Which tumour marker is most useful for monitoring recurrence after resection of colorectal carcinoma?",
+          "options": ["CA 19-9", "Alpha-fetoprotein", "Carcinoembryonic antigen (CEA)", "CA 125"],
+          "answer": 2,
+          "explanation": "Carcinoembryonic antigen is used to monitor for recurrence and response after colorectal cancer resection; a rising CEA suggests relapse. It is not useful for screening due to poor specificity. CA 19-9 is more associated with pancreatic cancer."
+        },
+        {
+          "id": "q13",
+          "subject": "Surgery",
+          "question": "A patient with a family history of colon cancer is found to have hundreds of adenomatous polyps carpeting the colon on colonoscopy. Which gene mutation is responsible for this condition?",
+          "options": ["APC gene", "RET proto-oncogene", "BRCA1 gene", "VHL gene"],
+          "answer": 0,
+          "explanation": "Familial adenomatous polyposis is caused by mutation of the APC tumour suppressor gene on chromosome 5q21, producing hundreds to thousands of colonic adenomas with near-certain progression to carcinoma if untreated. RET mutations cause MEN 2 and medullary thyroid cancer."
+        },
+        {
+          "id": "q14",
+          "subject": "Surgery",
+          "question": "A 55-year-old man with long-standing gastro-oesophageal reflux develops progressive dysphagia to solids. Barrett's oesophagus predisposes to which type of oesophageal carcinoma?",
+          "options": ["Squamous cell carcinoma", "Small cell carcinoma", "Leiomyosarcoma", "Adenocarcinoma"],
+          "answer": 3,
+          "explanation": "Barrett's oesophagus (intestinal metaplasia of the lower oesophagus from chronic reflux) is the main risk factor for oesophageal adenocarcinoma, which typically arises in the lower third. Squamous cell carcinoma is associated with smoking, alcohol and involves the upper two-thirds."
+        },
+        {
+          "id": "q15",
+          "subject": "Surgery",
+          "question": "A 40-year-old obese, multiparous woman presents with right upper quadrant pain radiating to the shoulder tip after fatty meals. On examination, palpation of the right subcostal region during inspiration causes catch of breath and arrest of inspiration. This sign is:",
+          "options": ["Boas's sign", "Murphy's sign", "Courvoisier's sign", "Cullen's sign"],
+          "answer": 1,
+          "explanation": "Murphy's sign is arrest of inspiration during deep palpation of the right subcostal region due to acute cholecystitis. Courvoisier's law relates to a palpable, non-tender gallbladder in painless jaundice, and Cullen's sign is periumbilical bruising in pancreatitis."
+        },
+        {
+          "id": "q16",
+          "subject": "Surgery",
+          "question": "A 70-year-old man presents with painless progressive jaundice and a palpable, non-tender distended gallbladder. According to Courvoisier's law, this presentation suggests that the cause is unlikely to be:",
+          "options": ["Carcinoma of the head of the pancreas", "Periampullary carcinoma", "Gallstones (chronic cholecystitis)", "Cholangiocarcinoma of the distal bile duct"],
+          "answer": 2,
+          "explanation": "Courvoisier's law states that in the presence of painless jaundice, a palpable non-tender gallbladder is unlikely to be due to stones, because chronic gallstone disease fibroses and shrinks the gallbladder. It instead suggests malignant distal biliary obstruction such as pancreatic head cancer."
+        },
+        {
+          "id": "q17",
+          "subject": "Surgery",
+          "question": "A 50-year-old man with severe epigastric pain radiating to the back and raised serum amylase is diagnosed with acute pancreatitis. Which is the most common cause of acute pancreatitis worldwide?",
+          "options": ["Alcohol", "Hypertriglyceridaemia", "ERCP", "Gallstones"],
+          "answer": 3,
+          "explanation": "Gallstones are the most common cause of acute pancreatitis overall, followed by alcohol. A stone impacted at the ampulla of Vater obstructs pancreatic outflow, triggering premature enzyme activation and autodigestion."
+        },
+        {
+          "id": "q18",
+          "subject": "Surgery",
+          "question": "Which of the following is NOT one of the components used in the Modified Glasgow (Imrie) criteria for scoring severity of acute pancreatitis?",
+          "options": ["Serum calcium", "Arterial PaO2", "Blood urea", "Serum amylase level"],
+          "answer": 3,
+          "explanation": "The Glasgow/Imrie criteria use PaO2, age, WBC, calcium, urea, LDH, albumin and glucose (PANCREAS mnemonic). The absolute serum amylase level correlates poorly with severity and is not part of prognostic scoring, only diagnosis."
+        },
+        {
+          "id": "q19",
+          "subject": "Surgery",
+          "question": "A trauma patient arrives in the emergency department. According to ATLS principles, what is the first priority in the primary survey?",
+          "options": ["Establishing large-bore IV access and fluids", "Airway maintenance with cervical spine protection", "Assessment of disability (GCS)", "Exposure and environmental control"],
+          "answer": 1,
+          "explanation": "ATLS primary survey follows the ABCDE sequence, and the first priority is Airway maintenance with cervical spine protection. Breathing, Circulation, Disability and Exposure follow in order."
+        },
+        {
+          "id": "q20",
+          "subject": "Surgery",
+          "question": "A young adult in a road traffic accident has muffled heart sounds, distended neck veins and hypotension. Which life-threatening condition should be identified during the primary survey?",
+          "options": ["Cardiac tamponade", "Tension pneumothorax", "Massive haemothorax", "Flail chest"],
+          "answer": 0,
+          "explanation": "Beck's triad of muffled heart sounds, distended neck veins (raised JVP) and hypotension indicates cardiac tamponade. Tension pneumothorax also causes raised JVP and hypotension but with tracheal deviation, hyperresonance and absent breath sounds on the affected side."
+        },
+        {
+          "id": "q21",
+          "subject": "Surgery",
+          "question": "A previously healthy 25-year-old trauma patient has a heart rate of 120/min, systolic BP of 100 mmHg, narrowed pulse pressure, and anxiety. According to ATLS, which class of haemorrhagic shock does this represent?",
+          "options": ["Class I", "Class II", "Class III", "Class IV"],
+          "answer": 1,
+          "explanation": "Class II haemorrhage (15-30% blood loss, roughly 750-1500 mL) causes tachycardia over 100, decreased pulse pressure from a rise in diastolic pressure, and mild anxiety, but systolic pressure is usually maintained. Hypotension typically indicates Class III (over 30% loss) or greater."
+        },
+        {
+          "id": "q22",
+          "subject": "Surgery",
+          "question": "A 30-year-old man sustains 40% total body surface area burns. Which formula is most widely used to calculate the fluid requirement in the first 24 hours?",
+          "options": ["Parkland formula", "Holliday-Segar formula", "Brooke formula (original)", "Muir and Barclay formula"],
+          "answer": 0,
+          "explanation": "The Parkland formula estimates first 24-hour fluid needs as 4 mL x body weight (kg) x %TBSA burned of Ringer's lactate, with half given in the first 8 hours from the time of the burn. It is the most widely used resuscitation formula."
+        },
+        {
+          "id": "q23",
+          "subject": "Surgery",
+          "question": "Using the 'rule of nines' in an adult, an entire circumferential burn of one whole lower limb represents approximately what percentage of total body surface area?",
+          "options": ["9%", "18%", "27%", "36%"],
+          "answer": 1,
+          "explanation": "In the adult rule of nines, each entire lower limb represents 18% of total body surface area (9% anterior and 9% posterior). The head and each upper limb are 9% each, and the anterior and posterior trunk are 18% each."
+        },
+        {
+          "id": "q24",
+          "subject": "Surgery",
+          "question": "A burns patient has a wound that is red, blanching, painful and has blisters, healing within about two weeks without scarring. What depth of burn does this describe?",
+          "options": ["Superficial (epidermal) burn", "Superficial partial-thickness burn", "Deep partial-thickness burn", "Full-thickness burn"],
+          "answer": 1,
+          "explanation": "A superficial partial-thickness burn involves the epidermis and superficial dermis, is red and moist with blisters, blanches on pressure, is very painful, and heals in about two weeks without scarring. Full-thickness burns are painless, dry, leathery and non-blanching."
+        },
+        {
+          "id": "q25",
+          "subject": "Surgery",
+          "question": "During normal wound healing, which cell is the predominant cell type responsible for collagen synthesis during the proliferative phase?",
+          "options": ["Neutrophil", "Macrophage", "Fibroblast", "Platelet"],
+          "answer": 2,
+          "explanation": "Fibroblasts are the key cells of the proliferative phase, synthesising collagen (initially type III, later remodelled to type I) and extracellular matrix. Macrophages orchestrate the inflammatory-to-proliferative transition, while neutrophils dominate early inflammation."
+        },
+        {
+          "id": "q26",
+          "subject": "Surgery",
+          "question": "A surgeon classifies an elective open cholecystectomy for uncomplicated gallstones, without breach of the gastrointestinal or respiratory tract, as which wound class?",
+          "options": ["Clean wound", "Clean-contaminated wound", "Contaminated wound", "Dirty wound"],
+          "answer": 1,
+          "explanation": "A clean-contaminated wound involves entry into a controlled hollow viscus (biliary, GI, respiratory or genitourinary tract) without significant spillage; elective cholecystectomy falls into this class. A clean wound does not breach these tracts, while contaminated wounds involve gross spillage or acute inflammation."
+        },
+        {
+          "id": "q27",
+          "subject": "Surgery",
+          "question": "A patient develops a spreading wound infection with crepitus, foul-smelling discharge and gas in the tissues on X-ray following a contaminated injury. Which organism is the classic cause of gas gangrene?",
+          "options": ["Clostridium perfringens", "Staphylococcus aureus", "Streptococcus pyogenes", "Bacteroides fragilis"],
+          "answer": 0,
+          "explanation": "Gas gangrene (clostridial myonecrosis) is classically caused by Clostridium perfringens, an anaerobic gram-positive spore-forming rod that produces alpha-toxin (lecithinase), causing tissue necrosis and gas formation. It requires urgent debridement and penicillin."
+        },
+        {
+          "id": "q28",
+          "subject": "Surgery",
+          "question": "A 68-year-old smoker with diabetes has calf pain on walking that is relieved by rest, and reproducible at a fixed distance. This symptom of chronic lower limb arterial insufficiency is called:",
+          "options": ["Rest pain", "Intermittent claudication", "Nocturnal cramps", "Neurogenic claudication"],
+          "answer": 1,
+          "explanation": "Intermittent claudication is exercise-induced muscle pain due to peripheral arterial disease, relieved within minutes of rest and reproducible at a fixed claudication distance. Rest pain, occurring at night and relieved by dependency, indicates more severe critical limb ischaemia."
+        },
+        {
+          "id": "q29",
+          "subject": "Surgery",
+          "question": "A patient presents with a sudden painful cold pale pulseless leg. Which of the following is NOT one of the classic '6 Ps' of acute limb ischaemia?",
+          "options": ["Pallor", "Pulselessness", "Paraesthesia", "Pyrexia"],
+          "answer": 3,
+          "explanation": "The 6 Ps of acute limb ischaemia are Pain, Pallor, Pulselessness, Paraesthesia, Paralysis and Perishingly cold (Poikilothermia). Pyrexia is not a feature; paralysis and paraesthesia are late signs indicating threatened limb viability."
+        },
+        {
+          "id": "q30",
+          "subject": "Surgery",
+          "question": "A 72-year-old man is found to have an asymptomatic infrarenal abdominal aortic aneurysm on ultrasound. At what maximum diameter is elective surgical repair generally recommended in an asymptomatic patient?",
+          "options": ["Greater than or equal to 3.0 cm", "Greater than or equal to 4.0 cm", "Greater than or equal to 5.5 cm", "Greater than or equal to 7.5 cm"],
+          "answer": 2,
+          "explanation": "Elective repair of an asymptomatic abdominal aortic aneurysm is generally indicated at a maximum diameter of 5.5 cm or more, or with rapid expansion (over 1 cm/year) or symptoms, because rupture risk rises sharply beyond this size. Smaller aneurysms are monitored with surveillance."
+        },
+        {
+          "id": "q31",
+          "subject": "Surgery",
+          "question": "A patient with a bleeding duodenal ulcer is being managed. Which artery, lying posterior to the first part of the duodenum, is the classic source of major haemorrhage from a posterior duodenal ulcer?",
+          "options": ["Left gastric artery", "Splenic artery", "Gastroduodenal artery", "Superior mesenteric artery"],
+          "answer": 2,
+          "explanation": "The gastroduodenal artery runs posterior to the first part of the duodenum; erosion by a posterior duodenal ulcer produces torrential upper GI haemorrhage. The left gastric artery is more relevant to bleeding gastric ulcers on the lesser curve."
+        },
+        {
+          "id": "q32",
+          "subject": "Surgery",
+          "question": "During a difficult laparoscopic cholecystectomy, the surgeon dissects Calot's triangle. Which structure forms one of the boundaries of the triangle of Calot along with the cystic duct and the liver edge?",
+          "options": ["Common bile duct", "Cystic artery", "Common hepatic duct", "Portal vein"],
+          "answer": 2,
+          "explanation": "The triangle of Calot (cystohepatic triangle) is bounded by the cystic duct inferiorly, the common hepatic duct medially, and the inferior surface of the liver superiorly. The cystic artery is the key structure found within the triangle, not a boundary."
+        },
+        {
+          "id": "q33",
+          "subject": "Surgery",
+          "question": "A 3-day-old neonate has bilious vomiting. An upper GI contrast study shows the duodenojejunal flexure on the right side of the midline with a 'corkscrew' appearance of the duodenum. What is the diagnosis?",
+          "options": ["Hypertrophic pyloric stenosis", "Malrotation with midgut volvulus", "Duodenal atresia", "Hirschsprung's disease"],
+          "answer": 1,
+          "explanation": "Bilious vomiting in a neonate with an abnormally placed duodenojejunal flexure and a corkscrew duodenum indicates malrotation with midgut volvulus, a surgical emergency treated by Ladd's procedure. Duodenal atresia gives a 'double bubble' without distal gas, and pyloric stenosis causes non-bilious vomiting."
+        },
+        {
+          "id": "q34",
+          "subject": "Surgery",
+          "question": "A 60-year-old man presents with abdominal distension, absolute constipation, and a plain film showing a massively dilated loop resembling a 'coffee bean' or 'inverted U' arising from the pelvis. What is the most likely diagnosis?",
+          "options": ["Caecal volvulus", "Sigmoid volvulus", "Intussusception", "Gallstone ileus"],
+          "answer": 1,
+          "explanation": "Sigmoid volvulus classically produces a massively dilated sigmoid loop with the 'coffee bean' or 'inverted U' sign arising from the left pelvis on plain radiograph, causing large bowel obstruction. Initial management is endoscopic decompression with flatus tube."
+        },
+        {
+          "id": "q35",
+          "subject": "Surgery",
+          "question": "A 55-year-old woman presents with a lump in the anterior triangle of the neck that moves upwards on swallowing but not on tongue protrusion. Which structure does this movement most suggest the lump is attached to?",
+          "options": ["Thyroid gland", "Thyroglossal cyst", "Branchial cyst", "Carotid body tumour"],
+          "answer": 0,
+          "explanation": "A swelling that moves up with swallowing (owing to attachment via the pretracheal fascia to the larynx) but not with tongue protrusion is characteristic of a thyroid swelling. A thyroglossal cyst additionally moves with tongue protrusion because of its attachment to the hyoid and foramen caecum."
+        },
+        {
+          "id": "q36",
+          "subject": "Surgery",
+          "question": "A patient in the emergency department has a systolic BP of 80 mmHg, cold clammy peripheries and tachycardia after significant blood loss. What is the most appropriate initial resuscitation fluid according to ATLS?",
+          "options": ["Warmed isotonic crystalloid (e.g., Ringer's lactate)", "5% dextrose", "20% mannitol", "0.45% saline"],
+          "answer": 0,
+          "explanation": "In haemorrhagic shock, ATLS recommends initial resuscitation with warmed isotonic crystalloid such as Ringer's lactate or normal saline, followed by early blood products in severe or ongoing haemorrhage. Dextrose solutions distribute poorly in the intravascular space and are inappropriate for resuscitation."
+        }
+      ]
+    }
+  ]
+}

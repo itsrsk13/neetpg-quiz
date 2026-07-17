@@ -17,21 +17,34 @@
   </div>
 
   <div class="container">
-    <h2 class="page-title">Your Mock Exams</h2>
-    <p class="muted">Take them one at a time, at your own pace. Each exam is a full
-       NEET PG 2026-style test: <b>180 questions in 5 sections (A–E) of 36</b>, each
-       section time-bound at <b>36 minutes</b>. When a section's time ends it locks and
-       moves on — no going back, just like the real exam.</p>
+    <h2 class="page-title">Your Practice</h2>
 
     <div class="section" id="summaryBox">
       <div class="stat-row">
-        <div class="stat"><div class="n" id="sTaken">0</div><div class="l">Tests attempted</div></div>
+        <div class="stat"><div class="n" id="sTaken">0</div><div class="l">Sessions attempted</div></div>
         <div class="stat"><div class="n" id="sAvg">—</div><div class="l">Average marks</div></div>
         <div class="stat"><div class="n" id="sBest">—</div><div class="l">Best marks</div></div>
       </div>
     </div>
 
-    <div id="grid" class="grid"></div>
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-tab="full">Full Exams <span class="count" id="cFull">0</span></button>
+      <button class="tab" data-tab="subject">Subject-wise <span class="count" id="cSubject">0</span></button>
+    </div>
+
+    <div class="tabpane active" id="pane-full">
+      <p class="pane-intro">Complete NEET PG 2026-style tests: <b>180 questions in 5 sections (A–E) of 36</b>,
+        each section time-bound at <b>36 minutes</b>. When a section's time ends it locks and moves on —
+        no going back, just like the real exam.</p>
+      <div id="grid-full" class="grid"></div>
+    </div>
+
+    <div class="tabpane" id="pane-subject">
+      <p class="pane-intro">Focused single-subject practice: <b>36 high-yield questions</b> on one subject,
+        time-bound at <b>36 minutes</b>, marked <b>+4 / −1</b>. One session per subject — build strength
+        subject by subject.</p>
+      <div id="grid-subject" class="grid"></div>
+    </div>
   </div>
 
   <script src="js/users.js"></script>
@@ -43,42 +56,66 @@
       document.getElementById("whoName").textContent = "👤 " + user.name;
       if (Auth.isAdmin()) document.getElementById("adminLink").classList.remove("hidden");
 
+      // tab switching
+      var tabs = document.querySelectorAll(".tab");
+      tabs.forEach(function (t) {
+        t.addEventListener("click", function () {
+          tabs.forEach(function (x) { x.classList.remove("active"); });
+          t.classList.add("active");
+          document.querySelectorAll(".tabpane").forEach(function (p) { p.classList.remove("active"); });
+          document.getElementById("pane-" + t.getAttribute("data-tab")).classList.add("active");
+        });
+      });
+
+      function cardFor(set, best, attemptCount) {
+        var maxMarks = set.count * 4;
+        var statusHtml = best
+          ? '<span class="badge done">Best: ' + best.marks + '/' + maxMarks + '</span>'
+          : '<span class="badge new">Not attempted</span>';
+        var btnLabel = best ? "Re-take" : "Start";
+        var meta = set.category === "subject"
+          ? (set.count + ' questions &middot; ' + (set.sectionDurationMinutes || 36) + ' min &middot; +4 / −1')
+          : (set.count + ' questions &middot; ' + (set.sections || 5) + ' sections &times; ' +
+             (set.sectionDurationMinutes || 36) + ' min &middot; +4 / −1');
+
+        var card = document.createElement("div");
+        card.className = "test-card";
+        card.innerHTML =
+          '<div style="display:flex;justify-content:space-between;align-items:start;gap:8px">' +
+            '<h3>' + set.title + '</h3>' + statusHtml + '</div>' +
+          '<div class="meta">' + meta + '</div>' +
+          (attemptCount ? '<div class="meta small">Attempts: ' + attemptCount + '</div>' : '') +
+          '<div class="row">' +
+            '<a class="btn" href="quiz.html?set=' + encodeURIComponent(set.id) + '">' + btnLabel + '</a>' +
+            (best ? '<a class="btn ghost small" href="result.html?attempt=' + encodeURIComponent(best.attemptId) + '">View last</a>' : '') +
+          '</div>';
+        return card;
+      }
+
       fetch("data/manifest.json").then(function (r) { return r.json(); }).then(function (manifest) {
-        var grid = document.getElementById("grid");
+        var gridFull = document.getElementById("grid-full");
+        var gridSubject = document.getElementById("grid-subject");
         var attempts = Store.getAttempts(user.id);
         var totalMarks = 0, taken = 0, best = -Infinity;
+        var nFull = 0, nSubject = 0;
 
         manifest.sets.forEach(function (set) {
           var b = Store.getBestForSet(user.id, set.id);
           var count = attempts.filter(function (a) { return a.setId === set.id; }).length;
           if (b) { totalMarks += b.marks; taken++; if (b.marks > best) best = b.marks; }
 
-          var maxMarks = set.count * 4;
-          var statusHtml = b
-            ? '<span class="badge done">Best: ' + b.marks + '/' + maxMarks + '</span>'
-            : '<span class="badge new">Not attempted</span>';
-          var btnLabel = b ? "Re-take" : "Start Test";
-
-          var card = document.createElement("div");
-          card.className = "test-card";
-          card.innerHTML =
-            '<div style="display:flex;justify-content:space-between;align-items:start;gap:8px">' +
-              '<h3>' + set.title + '</h3>' + statusHtml + '</div>' +
-            '<div class="meta">' + set.count + ' questions &middot; ' + (set.sections || 5) +
-              ' sections &times; ' + (set.sectionDurationMinutes || 36) + ' min &middot; +4 / −1</div>' +
-            (count ? '<div class="meta small">Attempts: ' + count + '</div>' : '') +
-            '<div class="row">' +
-              '<a class="btn" href="quiz.html?set=' + encodeURIComponent(set.id) + '">' + btnLabel + '</a>' +
-              (b ? '<a class="btn ghost small" href="result.html?attempt=' + encodeURIComponent(b.attemptId) + '">View last</a>' : '') +
-            '</div>';
-          grid.appendChild(card);
+          var card = cardFor(set, b, count);
+          if (set.category === "subject") { gridSubject.appendChild(card); nSubject++; }
+          else { gridFull.appendChild(card); nFull++; }
         });
 
+        document.getElementById("cFull").textContent = nFull;
+        document.getElementById("cSubject").textContent = nSubject;
         document.getElementById("sTaken").textContent = taken;
         document.getElementById("sAvg").textContent = taken ? Math.round(totalMarks / taken) : "—";
         document.getElementById("sBest").textContent = taken ? best : "—";
       }).catch(function (e) {
-        document.getElementById("grid").innerHTML =
+        document.getElementById("grid-full").innerHTML =
           '<p class="err">Could not load tests. If you opened this file directly, ' +
           'run a local server (see README) or use the deployed site.</p>';
       });

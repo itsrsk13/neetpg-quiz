@@ -8,13 +8,28 @@
     "markCorrect": 4,
     "markWrong": -1,
     "markUnattempted": 0,
-    "note": "Each test is a full NEET PG-style exam: 180 questions in 5 sections (A-E) of 36, each section time-bound at 36 minutes. When a section's time ends it locks and moves on — no going back."
+    "note": "Full tests are complete NEET PG-style exams: 180 questions in 5 sections (A-E) of 36, each section time-bound at 36 minutes. Subject sessions are focused single-section practice: 36 questions on one subject, time-bound at 36 minutes."
   },
   "sets": [
-    { "id": "exam-01", "title": "NEET PG 2026 — Full Mock Test 1", "count": 180, "sections": 5, "sectionDurationMinutes": 36 },
-    { "id": "exam-02", "title": "NEET PG 2026 — Full Mock Test 2", "count": 180, "sections": 5, "sectionDurationMinutes": 36 },
-    { "id": "exam-03", "title": "NEET PG 2026 — Full Mock Test 3", "count": 180, "sections": 5, "sectionDurationMinutes": 36 },
-    { "id": "exam-04", "title": "NEET PG 2026 — Full Mock Test 4", "count": 180, "sections": 5, "sectionDurationMinutes": 36 },
-    { "id": "exam-05", "title": "NEET PG 2026 — Full Mock Test 5", "count": 180, "sections": 5, "sectionDurationMinutes": 36 }
+    { "id": "exam-01", "category": "full", "title": "NEET PG 2026 — Full Mock Test 1", "count": 180, "sections": 5, "sectionDurationMinutes": 36 },
+    { "id": "exam-02", "category": "full", "title": "NEET PG 2026 — Full Mock Test 2", "count": 180, "sections": 5, "sectionDurationMinutes": 36 },
+    { "id": "exam-03", "category": "full", "title": "NEET PG 2026 — Full Mock Test 3", "count": 180, "sections": 5, "sectionDurationMinutes": 36 },
+    { "id": "exam-04", "category": "full", "title": "NEET PG 2026 — Full Mock Test 4", "count": 180, "sections": 5, "sectionDurationMinutes": 36 },
+    { "id": "exam-05", "category": "full", "title": "NEET PG 2026 — Full Mock Test 5", "count": 180, "sections": 5, "sectionDurationMinutes": 36 },
+
+    { "id": "subject-medicine", "category": "subject", "subject": "Medicine", "title": "Subject Practice — Medicine", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-surgery", "category": "subject", "subject": "Surgery", "title": "Subject Practice — Surgery", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-obgyn", "category": "subject", "subject": "Obstetrics & Gynecology", "title": "Subject Practice — Obstetrics & Gynecology", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-pathology", "category": "subject", "subject": "Pathology", "title": "Subject Practice — Pathology", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-pharmacology", "category": "subject", "subject": "Pharmacology", "title": "Subject Practice — Pharmacology", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-microbiology", "category": "subject", "subject": "Microbiology", "title": "Subject Practice — Microbiology", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-community-medicine", "category": "subject", "subject": "Community Medicine", "title": "Subject Practice — Community Medicine (PSM)", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-anatomy", "category": "subject", "subject": "Anatomy", "title": "Subject Practice — Anatomy", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-physiology", "category": "subject", "subject": "Physiology", "title": "Subject Practice — Physiology", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-biochemistry", "category": "subject", "subject": "Biochemistry", "title": "Subject Practice — Biochemistry", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-pediatrics", "category": "subject", "subject": "Pediatrics", "title": "Subject Practice — Pediatrics", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-forensic-medicine", "category": "subject", "subject": "Forensic Medicine", "title": "Subject Practice — Forensic Medicine", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-ent", "category": "subject", "subject": "ENT", "title": "Subject Practice — ENT (Otorhinolaryngology)", "count": 36, "sections": 1, "sectionDurationMinutes": 36 },
+    { "id": "subject-ophthalmology", "category": "subject", "subject": "Ophthalmology", "title": "Subject Practice — Ophthalmology", "count": 36, "sections": 1, "sectionDurationMinutes": 36 }
   ]
 }
