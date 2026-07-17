@@ -149,6 +149,20 @@ th{background:var(--nb-accent);color:var(--nb-blue)}
 .tag.correct{background:#e6f5ec;color:var(--green)}
 .tag.wrong{background:#fbe6e6;color:var(--red)}
 .tag.skip{background:#eef1f4;color:#647587}
+
+/* ---- case/image questions ---- */
+.qimage{margin:12px 0;padding:0;border:1px solid var(--line);border-radius:10px;background:#f7f9fb;overflow:hidden}
+.qimage img{display:block;width:100%;max-width:560px;height:auto;margin:0 auto;background:#0f1420}
+.qimage figcaption{padding:8px 12px;border-top:1px solid var(--line);background:#fff}
+
+/* ---- set code chip & offline badge ---- */
+.code-chip{display:inline-block;font-family:"Segoe UI",monospace;font-weight:700;font-size:12px;letter-spacing:.5px;
+  background:var(--nb-accent);color:var(--nb-blue);border:1px solid #c7dbf0;border-radius:6px;padding:2px 7px}
+.badge.offline{background:#eef1f4;color:#647587;border:1px solid var(--line)}
+tr.is-offline{opacity:.6}
+.pill-online{color:var(--green);font-weight:700}
+.pill-offline{color:#647587;font-weight:700}
+.pill-ready{color:var(--amber);font-weight:700}
 .rev-opt{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line)}
 .rev-opt.ok{background:#e6f5ec;border-color:#bfe6cd}
 .rev-opt.bad{background:#fbe6e6;border-color:#f0c4c4}

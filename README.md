@@ -1,9 +1,9 @@
 # NEET PG 2026 — Practice Quiz Portal
 
 A free, static quiz website for NEET PG 2026 preparation. Students log in and practice in
-two modes — **full NEET PG-style mock exams** and **subject-wise sessions** — then immediately
-see their score plus an explanation of every mistake. Hosted on **GitHub Pages** (no server
-needed).
+three modes — **full NEET PG-style mock exams**, **subject-wise sessions**, and
+**case-scenario / image-based sets** — then immediately see their score plus an explanation
+of every mistake. Hosted on **GitHub Pages** (no server needed).
 
 **Live site:** https://itsrsk13.github.io/neetpg-quiz/
 
@@ -35,15 +35,43 @@ and full review. Subjects: Medicine, Surgery, Obstetrics & Gynecology, Pathology
 Microbiology, Community Medicine, Anatomy, Physiology, Biochemistry, Pediatrics, Forensic
 Medicine, ENT, Ophthalmology (504 questions total).
 
-The dashboard splits the two modes into **Full Exams** and **Subject-wise** tabs.
+Subjects now also include a three-level **Radiology** track (Level 1 Foundations → Level 2
+Intermediate → Level 3 Advanced).
+
+### Case & Image sessions
+
+A third **Case & Image** tab holds **case-scenario / image-based** practice in NEET PG / INICET
+style: each question is a clinical vignette built around an image (radiograph, CT, MRI,
+ultrasound, ECG, blood film, histopathology, fundus, etc.). There are **two sets of 36 questions
+per subject** across all 15 subjects, each time-bound at **36 minutes**, marked **+4 / −1**.
+
+> **Images:** the repo ships **labelled placeholder SVGs** in `images/` (one per modality). They
+> keep the feature working end-to-end; replace them with real de-identified teaching images by
+> dropping files in `images/` and pointing each question's `image` field at them.
+
+### Set codes & taking a set offline
+
+Every set has a **unique code** (e.g. `FM01`, `SW04`, `RD02`, `CI17`) shown on its card. On the
+**Admin** page (admin login) a *Test sets — codes & availability* table lists every set with its
+code, how many students have completed it, and its online/offline status. Once all students have
+completed a set you can **Take it offline by its code** — it then disappears from the student
+dashboard and cannot be started (even by direct link). You can **Bring it back online** anytime.
+The toggle is stored per-device; you can also pre-set `"offline": true` on a set in
+`data/manifest.json` to ship it hidden.
+
+The dashboard splits the modes into **Full Exams**, **Subject-wise**, and **Case & Image** tabs.
 
 ---
 
 ## Features
 
 - **Login** with IDs/passwords you hand out (`js/users.js`).
-- **Two practice modes** — 5 full mock exams and 14 subject-wise sessions, in tabbed dashboard.
-- **5 full mock exams** + **14 subject sessions**, taken one at a time at the student's pace.
+- **Three practice modes** — full mock exams, subject-wise sessions, and case/image sets, in a
+  tabbed dashboard.
+- **Image-based questions** — questions can carry an image (radiograph, CT, MRI, ECG, blood film,
+  histopathology, fundus…) rendered on the question and in the review.
+- **Unique set codes** (e.g. `CI17`) and an **admin control to take a set offline by its code**
+  once every student has completed it.
 - **Real CBT interface** — section tabs (A–E), question palette (answered / not-answered /
   marked / not-visited), live **36-min section timer** that auto-submits and locks the
   section, Save & Next, Mark for Review, Clear Response.
@@ -144,6 +172,35 @@ holding its questions.
    ```
 The same quiz engine runs it as one 36-minute timed section.
 
+**Add a case-scenario / image-based session:** identical to a subject session but with
+`"category": "case"` and each question carrying an **`image`** (path to a file in `images/`) and
+an **`imageAlt`** (text description of the finding):
+```json
+{
+  "id": "case-dermatology-1",
+  "title": "Case & Image Practice — Dermatology (Set 1)",
+  "category": "case",
+  "subject": "Dermatology",
+  "sectionDurationMinutes": 36,
+  "sections": [
+    { "id": "A", "name": "Dermatology — Case & Image (Set 1)", "questions": [
+      { "id": "q1", "subject": "Dermatology", "image": "images/clinical-photo.svg",
+        "imageAlt": "Clinical photograph of a target lesion on the forearm",
+        "question": "…", "options": ["…","…","…","…"], "answer": 1, "explanation": "…" }
+    ] }
+  ]
+}
+```
+Manifest entries carry two extra fields used across all categories:
+- **`code`** — a unique short code shown on the card and used to take the set offline (e.g. `CI31`).
+- **`offline`** — `true` ships the set hidden from students (admins can also toggle it live by code).
+```json
+{ "id": "case-dermatology-1", "code": "CI31", "offline": false, "category": "case", "subject": "Dermatology", "title": "Case & Image Practice — Dermatology (Set 1)", "count": 36, "sections": 1, "sectionDurationMinutes": 36 }
+```
+
+The quiz engine renders `image`/`imageAlt` automatically on the question and in the review; no
+code changes are needed to add image questions.
+
 Then re-deploy.
 
 ---
@@ -196,4 +253,6 @@ admin.html      all results        js/review.js   result rendering + export
                                    data/manifest.json
                                    data/exam-01..05.json      (full exams, 5 sections)
                                    data/subject-*.json         (subject sessions, 1 section)
+                                   data/case-*.json            (case/image sets, 1 section)
+                                   images/*.svg                (modality placeholder images)
 ```

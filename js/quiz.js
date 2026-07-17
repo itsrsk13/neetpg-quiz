@@ -27,14 +27,31 @@
 
   if (!examId) { window.location.href = "dashboard.html"; return; }
 
-  fetch("data/" + examId + ".json")
-    .then(function (r) { if (!r.ok) throw new Error("not found"); return r.json(); })
-    .then(function (data) { exam = data; init(); })
-    .catch(function () {
-      document.querySelector(".quiz-main").innerHTML =
-        '<p class="err">Could not load this exam. Return to the ' +
-        '<a href="dashboard.html">dashboard</a>.</p>';
-    });
+  // Refuse to open a set that has been taken offline (checked against the manifest).
+  fetch("data/manifest.json")
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (manifest) {
+      var set = manifest && (manifest.sets || []).filter(function (s) { return s.id === examId; })[0];
+      if (set && window.Store.isOffline(set)) {
+        document.querySelector(".quiz-main").innerHTML =
+          '<p class="err">This test (' + (set.code || examId) + ') is currently <b>offline</b>. ' +
+          'Return to the <a href="dashboard.html">dashboard</a>.</p>';
+        return;
+      }
+      loadExam();
+    })
+    .catch(loadExam);
+
+  function loadExam() {
+    fetch("data/" + examId + ".json")
+      .then(function (r) { if (!r.ok) throw new Error("not found"); return r.json(); })
+      .then(function (data) { exam = data; init(); })
+      .catch(function () {
+        document.querySelector(".quiz-main").innerHTML =
+          '<p class="err">Could not load this exam. Return to the ' +
+          '<a href="dashboard.html">dashboard</a>.</p>';
+      });
+  }
 
   function init() {
     document.getElementById("setTitle").textContent = exam.title;
@@ -118,6 +135,19 @@
     document.getElementById("qPos").textContent = "Question " + (i + 1) + " of " + sec.questions.length;
     document.getElementById("qSubject").textContent = q.subject || "";
     document.getElementById("qText").textContent = q.question;
+
+    var fig = document.getElementById("qImage");
+    if (q.image) {
+      var img = document.getElementById("qImageImg");
+      img.src = q.image;
+      img.alt = q.imageAlt || "Case image";
+      var cap = document.getElementById("qImageCap");
+      cap.textContent = q.imageAlt || "";
+      cap.style.display = q.imageAlt ? "" : "none";
+      fig.hidden = false;
+    } else {
+      fig.hidden = true;
+    }
 
     var opts = document.getElementById("options");
     opts.innerHTML = "";
@@ -232,6 +262,7 @@
         else { wrong++; marks -= 1; bySubject[subj].wrong++; bySubject[subj].marks -= 1; bySection[sec.id].wrong++; bySection[sec.id].marks -= 1; }
         answers.push({
           section: sec.id, qId: q.id, subject: subj, question: q.question, options: q.options,
+          image: q.image || "", imageAlt: q.imageAlt || "",
           chosen: chosen, correct: q.answer, isCorrect: isCorrect, explanation: q.explanation || ""
         });
       });

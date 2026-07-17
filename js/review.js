@@ -88,6 +88,12 @@
             '<span class="tag ' + tagCls + '">' + tagTxt + '</span></div>';
     html += '<div class="qtext" style="font-size:15px;margin:8px 0">' + esc(ans.question) + '</div>';
 
+    if (ans.image) {
+      html += '<figure class="qimage"><img src="' + esc(ans.image) + '" alt="' + esc(ans.imageAlt) + '">' +
+              (ans.imageAlt ? '<figcaption class="muted small">' + esc(ans.imageAlt) + '</figcaption>' : '') +
+              '</figure>';
+    }
+
     ans.options.forEach(function (opt, oi) {
       var cls = "rev-opt";
       var mark = "";

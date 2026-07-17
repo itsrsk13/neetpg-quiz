@@ -67,12 +67,39 @@
            Math.floor(Math.random() * 1e6).toString(36);
   }
 
+  /* ---- set availability (take a set offline by its code) ----
+     Stored as { "<CODE>": true|false } in localStorage. An entry overrides
+     the manifest's own `offline` flag, so an admin can take a set offline
+     (e.g. once every student has completed it) or bring it back online
+     without redeploying. */
+  var OFF_KEY = "neetpg_offline_v1";
+  function getOfflineMap() {
+    try { return JSON.parse(localStorage.getItem(OFF_KEY)) || {}; }
+    catch (e) { return {}; }
+  }
+  function setOfflineForCode(code, offline) {
+    if (!code) return;
+    var map = getOfflineMap();
+    map[code] = !!offline;
+    localStorage.setItem(OFF_KEY, JSON.stringify(map));
+  }
+  /* Effective offline state: admin override (by code) wins, else manifest flag. */
+  function isOffline(set) {
+    if (!set) return false;
+    var map = getOfflineMap();
+    if (set.code && Object.prototype.hasOwnProperty.call(map, set.code)) return !!map[set.code];
+    return !!set.offline;
+  }
+
   window.Store = {
     saveAttempt: saveAttempt,
     getAttempts: getAttempts,
     getAttemptById: getAttemptById,
     getBestForSet: getBestForSet,
     getAllAttemptsFlat: getAllAttemptsFlat,
-    genId: genId
+    genId: genId,
+    getOfflineMap: getOfflineMap,
+    setOfflineForCode: setOfflineForCode,
+    isOffline: isOffline
   };
 })();

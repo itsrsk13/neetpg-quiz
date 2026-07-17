@@ -26,6 +26,16 @@
       </p>
       <button class="btn small" id="expAll">Export all results (CSV)</button>
     </div>
+
+    <div class="section hidden" id="setMgmtBox">
+      <h3 class="page-title" style="font-size:17px">Test sets — codes &amp; availability</h3>
+      <p class="muted small" style="margin-top:0">Each set has a unique <b>code</b> (e.g. <code>CI01</code>).
+        When every student has completed a set you can <b>take it offline</b> by its code — it then disappears
+        from the student dashboard and can no longer be started. You can bring it back online any time.
+        (Completion is counted from attempts stored on <b>this device</b>.)</p>
+      <div id="setMgmtWrap"><p class="muted">Loading…</p></div>
+    </div>
+
     <div class="section">
       <h3 class="page-title" style="font-size:17px">All attempts on this device</h3>
       <div id="tableWrap"><p class="muted">Loading…</p></div>
@@ -80,6 +90,62 @@
         document.body.appendChild(link); link.click(); document.body.removeChild(link);
         URL.revokeObjectURL(url);
       });
+
+      /* ---- Set codes & availability (admins only) ---- */
+      if (Auth.isAdmin()) {
+        var roster = (window.USERS || []).filter(function (u) { return u.id !== "admin"; });
+        document.getElementById("setMgmtBox").classList.remove("hidden");
+
+        fetch("data/manifest.json").then(function (r) { return r.json(); }).then(function (manifest) {
+          renderSetMgmt(manifest.sets || []);
+        }).catch(function () {
+          document.getElementById("setMgmtWrap").innerHTML =
+            '<p class="err">Could not load manifest. Run a local server or use the deployed site.</p>';
+        });
+
+        function completedCount(setId) {
+          return roster.filter(function (u) {
+            return all.some(function (a) { return a.studentId === u.id && a.setId === setId; });
+          }).length;
+        }
+
+        function renderSetMgmt(sets) {
+          var wrap = document.getElementById("setMgmtWrap");
+          if (!sets.length) { wrap.innerHTML = '<p class="muted">No sets defined.</p>'; return; }
+          var n = roster.length;
+          var h = '<table><thead><tr><th>Code</th><th>Test</th><th>Category</th>' +
+                  '<th>Completed</th><th>Status</th><th>Action</th></tr></thead><tbody>';
+          sets.forEach(function (set) {
+            var offline = Store.isOffline(set);
+            var done = completedCount(set.id);
+            var ready = !offline && n > 0 && done >= n;
+            var statusHtml = offline
+              ? '<span class="pill-offline">● Offline</span>'
+              : (ready ? '<span class="pill-ready">● All done — ready</span>' : '<span class="pill-online">● Online</span>');
+            var btn = '<button class="btn small ' + (offline ? 'secondary' : 'red') +
+                      '" data-code="' + esc(set.code || "") + '" data-offline="' + (offline ? 1 : 0) + '">' +
+                      (offline ? 'Bring online' : 'Take offline') + '</button>';
+            h += '<tr class="' + (offline ? 'is-offline' : '') + '">' +
+                 '<td><span class="code-chip">' + esc(set.code || "—") + '</span></td>' +
+                 '<td>' + esc(set.title) + '</td>' +
+                 '<td>' + esc(set.category || "") + '</td>' +
+                 '<td>' + done + ' / ' + n + '</td>' +
+                 '<td>' + statusHtml + '</td>' +
+                 '<td>' + (set.code ? btn : '<span class="muted small">no code</span>') + '</td></tr>';
+          });
+          h += '</tbody></table>';
+          wrap.innerHTML = h;
+
+          wrap.querySelectorAll("button[data-code]").forEach(function (b) {
+            b.addEventListener("click", function () {
+              var code = b.getAttribute("data-code");
+              var isOffline = b.getAttribute("data-offline") === "1";
+              Store.setOfflineForCode(code, !isOffline);
+              renderSetMgmt(sets);
+            });
+          });
+        }
+      }
     }
   </script>
 </body>
