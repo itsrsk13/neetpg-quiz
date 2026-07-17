@@ -14,5 +14,7 @@ window.USERS = [
   { id: "student1",  password: "neet1",        name: "Student One" },
   { id: "student2",  password: "neet2",        name: "Student Two" },
   { id: "student3",  password: "neet3",        name: "Student Three" },
+  { id: "aish",      password: "aish@2026",     name: "Aish" },
+  { id: "praveen",   password: "praveen@2026",  name: "Praveen" },
   { id: "demo",      password: "demo",         name: "Demo Student" }
 ];
